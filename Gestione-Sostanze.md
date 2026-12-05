@@ -1,0 +1,108 @@
+🇬🇧 [English version](Management-Substances) · [Torna alla panoramica](App-di-gestione)
+
+# Sostanze
+
+Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco.
+
+La schermata funziona come quella degli [Oggetti](Gestione-Oggetti). Questa pagina spiega le differenze; per stampare, ristampare e disattivare le copie, vedi la pagina degli Oggetti.
+
+Prima di creare le sostanze, creare almeno un **tipo di sostanza** (vedi sotto) e una **rarità**. Le rarità sono condivise con gli oggetti e si gestiscono nella schermata [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità). La schermata si apre con **Sostanze** nell'elenco di navigazione.
+
+![La schermata Sostanze](images/it/substances-1-list.png)
+
+## Ruoli
+
+Ogni sostanza ha uno di quattro **ruoli**, dato dal suo tipo. Il ruolo decide cosa accettano e cosa producono i banchi di lavoro del gioco.
+
+| Ruolo | Cos'è | Ricetta |
+| --- | --- | --- |
+| **Ingrediente** | Un elemento di base usato per creare gli altri tre. | Nessuna |
+| **Medicinale** | Qualcosa di benefico, per esempio ripristina la salute o cura una condizione. | Ingredienti |
+| **Tossina** | Qualcosa di dannoso, come un veleno. | Ingredienti |
+| **Droga** | Un potenziamento temporaneo che ha un costo quando svanisce. | Ingredienti |
+
+Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia timer né cambia i valori dei personaggi.
+
+## I controlli
+
+| Controllo | A cosa serve |
+| --- | --- |
+| **Tipi di sostanza** | Apre l'elenco dei tipi di sostanza. |
+| Casella del tipo | Mostra solo le sostanze di un tipo, oppure **Tutti i tipi**. |
+| Casella di ricerca e **Cerca** | Trova le sostanze per testo nel nome, nella descrizione o nell'effetto. |
+| **Mostra archiviate** | Mostra anche le sostanze archiviate. |
+| Elenco delle sostanze | 50 sostanze per pagina, per nome, ognuna con il suo tipo. Tenere premuto **Ctrl** o **Maiusc** per selezionarne diverse da stampare. |
+| **Nuova sostanza** / **Modifica** / **Clona** / **Archivia** | Come per gli [oggetti](Gestione-Oggetti#i-controlli). |
+| **Copie di ogni sostanza**, **Anteprima cartellini**, **Stampa cartellini** | Stampano i cartellini delle sostanze selezionate (vedi [Stampare i cartellini delle sostanze](#stampare-i-cartellini-delle-sostanze)). |
+| **Dettagli** (a destra) | La sostanza selezionata: tipo, ruolo, rarità, modo d'uso, efficacia, costo, scadenza, descrizione, effetto e immagine. |
+| **Ricetta** | Gli ingredienti necessari, con la loro quantità, e i pulsanti **Aggiungi ingrediente**, **Cambia quantità** e **Rimuovi ingrediente**. Solo per medicinali, tossine e droghe. |
+| **Stampe** e **Copie** | Le copie stampate, come per gli [oggetti](Gestione-Oggetti#disattivare-una-copia). |
+
+![Ricetta, stampe e copie di una sostanza](images/it/substances-2-details-bottom.png)
+
+## Tipi di sostanza
+
+1. Fare clic su **Tipi di sostanza**. L'elenco mostra ogni tipo con il suo ruolo.
+
+   ![La finestra Tipi di sostanza](images/it/substances-3-types.png)
+
+2. Fare clic su **Nuovo tipo di sostanza**.
+3. Scrivere il **Nome** e scegliere il **Ruolo**. **Il ruolo non si potrà cambiare in seguito**: per spostare delle sostanze in un altro ruolo, creare un nuovo tipo.
+
+   ![La finestra Nuovo tipo di sostanza](images/it/substances-4-new-type.png)
+
+4. Fare clic su **Salva**.
+
+**Rinomina**, **Archivia** e **Ripristina** funzionano come per i [tipi di oggetto](Gestione-Oggetti#tipi-di-oggetto-e-rarità).
+
+## Creare una sostanza
+
+1. Fare clic su **Nuova sostanza**.
+2. Scrivere il **Nome** (fino a 64 caratteri, unico).
+3. Scegliere il **Tipo** (il suo ruolo è indicato tra parentesi) e la **Rarità**.
+4. Scegliere il **Modo d'uso**: Inerte, Contatto, Ingestione, Inalazione o Iniezione.
+5. Scrivere l'**Efficacia** (un numero intero da 0 a 999) e il **Costo** (0 per nessun prezzo).
+6. Gli altri campi sono facoltativi: **Scade il**, **Descrizione**, **Effetto** e **Immagine** (non stampata sul cartellino).
+
+   ![La finestra Nuova sostanza](images/it/substances-5-new.png)
+
+7. Per un medicinale, una tossina o una droga, scorrere fino a **Ricetta** e aggiungere gli ingredienti:
+   1. Fare clic su **Aggiungi ingrediente**.
+   2. Cercare l'ingrediente, fare clic su di esso e scrivere la **Quantità** (da 1 a 99).
+
+      ![La finestra Aggiungi ingrediente](images/it/substances-7-add-ingredient.png)
+
+   3. Fare clic su **Salva**. Ripetere per ogni ingrediente.
+
+   ![La ricetta di una nuova sostanza](images/it/substances-6-new-bottom.png)
+
+8. Fare clic su **Salva**.
+
+Regole per le ricette:
+
+- In una ricetta possono esserci solo ingredienti, fino a 20 diversi.
+- Se un ingrediente è già nella ricetta, cambiarne la quantità invece di aggiungerlo di nuovo.
+- Due sostanze non possono avere esattamente la stessa ricetta. Le ricette vuote sono ammesse.
+
+## Modificare una sostanza
+
+Selezionare la sostanza e fare clic su **Modifica**. Il tipo si può cambiare solo con un altro tipo dello stesso ruolo.
+
+![La finestra Modifica sostanza](images/it/substances-8-edit.png)
+
+Per cambiare la ricetta di una sostanza già salvata, usare **Aggiungi ingrediente**, **Cambia quantità** e **Rimuovi ingrediente** sotto **Ricetta** nella schermata principale.
+
+**Clona** funziona come per gli [oggetti](Gestione-Oggetti#clonare-un-oggetto): cambiare il nome, e cambiare la ricetta se ne ha una.
+
+## Stampare i cartellini delle sostanze
+
+La stampa funziona come per gli [oggetti](Gestione-Oggetti#stampare-i-cartellini-degli-oggetti): selezionare le sostanze, scrivere le **Copie di ogni sostanza**, fare clic su **Stampa cartellini** e confermare.
+
+![Conferma della stampa](images/it/substances-9-print-confirm.png)
+
+Ci sono due tipi di cartellino, e **una stampa può contenerne un solo tipo**:
+
+- **Cartellino ingrediente**: il fronte mostra "Ingrediente", il nome, il codice QR e il modo d'uso; il retro mostra il tipo, la descrizione e la data di scadenza.
+- **Cartellino sostanza** (medicinali, tossine e droghe): il fronte mostra "Sostanza", il codice QR e il modo d'uso, **ma non il nome**, così i giocatori devono identificarla nel gioco. Il retro mostra nome, tipo, descrizione, effetto, efficacia e data di scadenza.
+
+Quindi stampare separatamente gli ingredienti e le altre sostanze. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).
