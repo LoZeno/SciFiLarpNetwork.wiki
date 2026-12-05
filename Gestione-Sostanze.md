@@ -103,6 +103,11 @@ La stampa funziona come per gli [oggetti](Gestione-Oggetti#stampare-i-cartellini
 Ci sono due tipi di cartellino, e **una stampa può contenerne un solo tipo**:
 
 - **Cartellino ingrediente**: il fronte mostra "Ingrediente", il nome, il codice QR e il modo d'uso; il retro mostra il tipo, la descrizione e la data di scadenza.
+
+  ![Un esempio di cartellino ingrediente](images/it/substances-10-ingredient-card.png)
+
 - **Cartellino sostanza** (medicinali, tossine e droghe): il fronte mostra "Sostanza", il codice QR e il modo d'uso, **ma non il nome**, così i giocatori devono identificarla nel gioco. Il retro mostra nome, tipo, descrizione, effetto, efficacia e data di scadenza.
+
+  ![Un esempio di cartellino sostanza](images/it/substances-11-substance-card.png)
 
 Quindi stampare separatamente gli ingredienti e le altre sostanze. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).

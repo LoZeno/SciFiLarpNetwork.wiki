@@ -103,6 +103,11 @@ Printing works as for [items](Management-Items#print-item-cards): select the sub
 There are two kinds of card, and **one print can contain only one kind**:
 
 - **Ingredient card**: the front shows "Ingredient", the name, the QR code and the use mode; the back shows the type, the description and the expiry date.
+
+  ![A sample ingredient card](images/en/substances-10-ingredient-card.png)
+
 - **Substance card** (medicines, toxins and drugs): the front shows "Substance", the QR code and the use mode, **but not the name**, so players must identify it in the game. The back shows the name, type, description, effect, efficacy and expiry date.
+
+  ![A sample substance card](images/en/substances-11-substance-card.png)
 
 So print ingredients and the other substances separately. To print everything for an event at once, use [Event printing](Management-Event-Printing).
