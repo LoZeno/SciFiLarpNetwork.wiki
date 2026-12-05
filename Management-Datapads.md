@@ -101,4 +101,6 @@ To remove a folder or file, select it, click **Remove** and confirm. A folder ca
 
 Printing works as for [items](Management-Items#print-item-cards). The front of the card shows "Datapad", the name, the QR code and the access code; the back shows the description. Folders, files and levels are not printed.
 
+![A sample datapad card](images/en/datapads-9-card-sample.png)
+
 Printed copies always show the datapad's current files, so you can change the files after printing. To print everything for an event at once, use [Event printing](Management-Event-Printing).

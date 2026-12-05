@@ -101,4 +101,6 @@ Per rimuovere una cartella o un file, selezionarlo, fare clic su **Rimuovi** e c
 
 La stampa funziona come per gli [oggetti](Gestione-Oggetti#stampare-i-cartellini-degli-oggetti). Il fronte del cartellino mostra "Datapad", il nome, il codice QR e il codice di accesso; il retro mostra la descrizione. Cartelle, file e livelli non vengono stampati.
 
+![Un esempio di cartellino datapad](images/it/datapads-9-card-sample.png)
+
 Le copie stampate mostrano sempre i file attuali del datapad, quindi si possono cambiare i file dopo la stampa. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).
