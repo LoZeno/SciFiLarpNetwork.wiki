@@ -138,6 +138,8 @@ Rules:
 
 A print can make up to 200 cards. Each A4 page has four cards: the front shows the type, the name and the QR code; the back shows the description, the effect, the charges and the expiry date.
 
+![Sample item cards, front on the left and back on the right](images/en/items-12-card-sample.png)
+
 If the PDF does not open, the copies are made anyway: select their print under **Prints** and click **Reprint whole print**.
 
 To print the items for a whole event together with substances and datapads, use [Event printing](Management-Event-Printing). To change how the cards look, see [Card templates](Management-Card-Templates).

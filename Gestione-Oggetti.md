@@ -138,6 +138,8 @@ Regole:
 
 Una stampa può creare fino a 200 cartellini. Ogni pagina A4 ha quattro cartellini: il fronte mostra tipo, nome e codice QR; il retro mostra descrizione, effetto, cariche e data di scadenza.
 
+![Esempi di cartellini degli oggetti, fronte a sinistra e retro a destra](images/it/items-12-card-sample.png)
+
 Se il PDF non si apre, le copie vengono create comunque: selezionare la loro stampa sotto **Stampe** e fare clic su **Ristampa tutta la stampa**.
 
 Per stampare gli oggetti di un intero evento insieme a sostanze e datapad, usare [Stampe eventi](Gestione-Stampe-eventi). Per cambiare l'aspetto dei cartellini, vedi [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).
