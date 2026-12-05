@@ -14,7 +14,7 @@ You need [characters](Management-Players-and-Characters) to assign conditions to
 | --- | --- |
 | Search box and **Search** | Finds characters by name or number. |
 | **Show archived** | Also shows archived characters. |
-| **Back to the player's characters** | Leaves the search and shows every character again. |
+| **Show all characters** | Leaves the search and shows every character again. |
 | **Characters** list | 50 characters per page, each with number and player. Click one to see their conditions. |
 | **Previous** / **Next** | Moves between pages. |
 | **Conditions** list | The conditions of the selected character, with the date they were assigned. Archived conditions are marked. |

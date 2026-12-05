@@ -14,7 +14,7 @@ Servono dei [personaggi](Gestione-Giocatori-e-personaggi) a cui assegnare le con
 | --- | --- |
 | Casella di ricerca e **Cerca** | Trova i personaggi per nome o numero. |
 | **Mostra archiviati** | Mostra anche i personaggi archiviati. |
-| **Torna ai personaggi del giocatore** | Esce dalla ricerca e mostra di nuovo tutti i personaggi. |
+| **Mostra tutti i personaggi** | Esce dalla ricerca e mostra di nuovo tutti i personaggi. |
 | Elenco **Personaggi** | 50 personaggi per pagina, ognuno con numero e giocatore. Fare clic su uno per vederne le condizioni. |
 | **Precedente** / **Successiva** | Passa da una pagina all'altra. |
 | Elenco **Condizioni** | Le condizioni del personaggio selezionato, con la data in cui sono state assegnate. Le condizioni archiviate sono indicate. |
