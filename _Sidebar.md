@@ -38,3 +38,4 @@
 - [Datapad](Gestione-Datapad)
 - [Condizioni](Gestione-Condizioni)
 - [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
+- [Glossario](Glossario)
