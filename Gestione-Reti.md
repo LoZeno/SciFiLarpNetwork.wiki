@@ -29,8 +29,8 @@ Se nessuna rete è predefinita, un avviso sopra l'elenco chiede di sceglierne un
 1. Fare clic su **Nuova**. Si apre la finestra Nuova rete.
 2. Scrivere il **Codice**: da 1 a 32 caratteri tra lettere minuscole, cifre e trattini, per esempio `core-worlds`. **Il codice non potrà essere modificato.**
 3. Scrivere il **Nome** e, se si vuole, una **Descrizione** (fino a 2.000 caratteri).
-4. Scegliere un **Tema**: Blu, Rosso, Verde, Giallo, Ambra, Grigio o Viola. Il tema stabilisce i colori e lo sfondo che i giocatori vedono su questa rete.
-5. Per usare un'immagine di sfondo propria, fare clic su **Scegli immagine…** e scegliere un file PNG, JPEG o WebP (fino a 2 MB e 4096 × 4096 pixel). Sostituisce lo sfondo del tema. **Rimuovi immagine** torna allo sfondo del tema.
+4. Scegliere un **Tema**: Blu, Rosso, Verde, Giallo, Ambra, Grigio o Viola (vedere [I temi](#i-temi)). Un quadratino accanto a ogni nome mostra i colori del tema. Il tema stabilisce i colori e lo sfondo che i giocatori vedono su questa rete, e la finestra mostra quello sfondo sotto **Immagine di sfondo**.
+5. Per usare un'immagine di sfondo propria, fare clic su **Scegli immagine…** e scegliere un file PNG, JPEG o WebP (fino a 2 MB e 4096 × 4096 pixel). Sostituisce lo sfondo del tema, e la finestra mostra la propria immagine al suo posto. **Rimuovi immagine** torna allo sfondo del tema.
 
    ![La finestra Nuova rete](images/it/networks-3-new.png)
 
@@ -39,11 +39,23 @@ Se nessuna rete è predefinita, un avviso sopra l'elenco chiede di sceglierne un
 ## Modificare una rete
 
 1. Selezionare la rete nell'elenco.
-2. Fare clic su **Modifica**. Si può cambiare tutto tranne il codice, che è visibile ma non modificabile. Se la rete ha un'immagine di sfondo propria, la finestra ne mostra un'anteprima.
+2. Fare clic su **Modifica**. Si può cambiare tutto tranne il codice, che è visibile ma non modificabile. La finestra mostra l'immagine di sfondo propria della rete, o lo sfondo del tema se non ne ha una.
 
    ![La finestra Modifica rete](images/it/networks-4-edit.png)
 
 3. Fare clic su **Salva**.
+
+## I temi
+
+Ogni tema ha un'immagine di sfondo: una piastra di metallo, una griglia colorata e un disco con un emblema. Una rete senza un'immagine di sfondo propria mostra l'immagine del suo tema, così una rete nuova appare finita fin dall'inizio.
+
+| Tema | Emblema sul disco |
+| --- | --- |
+| Blu | Una stella a quattro punte |
+| Rosso | Una fenice ad ali spiegate |
+| Verde | Una ruota dentata massiccia |
+| Giallo | Tre ottagoni uno dentro l'altro |
+| Ambra, Grigio, Viola | Una stella a quattro punte, come il Blu, nei propri colori |
 
 ## Scegliere la rete predefinita
 

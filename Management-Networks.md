@@ -29,8 +29,8 @@ If no network is the default, a warning above the list tells you to choose one.
 1. Click **New**. The New network dialog opens.
 2. Type the **Code**: 1 to 32 lower-case letters, digits and hyphens, for example `core-worlds`. **The code cannot be changed later.**
 3. Type the **Name** and, if you want, a **Description** (up to 2,000 characters).
-4. Choose a **Theme**: Blue, Red, Green, Yellow, Amber, Grey or Purple. The theme sets the colours and the background that players see on this network.
-5. If you want your own background picture, click **Choose image…** and pick a PNG, JPEG or WebP file (up to 2 MB and 4096 × 4096 pixels). It replaces the theme's background. **Remove image** goes back to the theme's background.
+4. Choose a **Theme**: Blue, Red, Green, Yellow, Amber, Grey or Purple (see [The themes](#the-themes)). A small square beside each name shows the theme's colours. The theme sets the colours and the background that players see on this network, and the dialog shows that background under **Background image**.
+5. If you want your own background picture, click **Choose image…** and pick a PNG, JPEG or WebP file (up to 2 MB and 4096 × 4096 pixels). It replaces the theme's background, and the dialog shows your picture instead. **Remove image** goes back to the theme's background.
 
    ![The New network dialog](images/en/networks-3-new.png)
 
@@ -39,11 +39,23 @@ If no network is the default, a warning above the list tells you to choose one.
 ## Change a network
 
 1. Select the network in the list.
-2. Click **Edit**. You can change everything except the code, which is shown but cannot be typed in. If the network has its own background image, the dialog shows a preview.
+2. Click **Edit**. You can change everything except the code, which is shown but cannot be typed in. The dialog shows the network's own background image, or the theme's background if it has none.
 
    ![The Edit network dialog](images/en/networks-4-edit.png)
 
 3. Click **Save**.
+
+## The themes
+
+Each theme has a background picture: a metal plate, a coloured grid and a disc with an emblem. A network without its own background image shows its theme's picture, so a new network looks finished from the start.
+
+| Theme | Emblem on the disc |
+| --- | --- |
+| Blue | A four-pointed star |
+| Red | A phoenix with its wings spread |
+| Green | A heavy cogwheel |
+| Yellow | Three nested octagons |
+| Amber, Grey, Purple | A four-pointed star, like Blue, in their own colours |
 
 ## Choose the default network
 
