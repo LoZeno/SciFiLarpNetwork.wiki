@@ -1,0 +1,245 @@
+🇬🇧 [English version](Glossary) · [Home](Home)
+
+# Glossario
+
+Le parole che si incontrano in questa wiki e nelle applicazioni, in ordine alfabetico. Il glossario copre solo ciò che è già pronto: le nuove parole si aggiungono quando sono pronte le loro funzioni.
+
+### Abilità
+
+Qualcosa che un personaggio può apprendere, come l'hacking o il pronto soccorso. Un personaggio acquista le abilità con i punti esperienza, tramite le sue [attitudini](#attitudine).
+
+Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
+### Amministratore
+
+Un account che può vedere e modificare tutto nell'app di gestione, compresi gli altri account. C'è sempre almeno un amministratore.
+
+Vedi: [App di gestione](App-di-gestione#amministratori-e-lettori) · [Account amministratore](Gestione-Account-amministratore) · [Accesso](Gestione-Accesso)
+
+### Archiviare
+
+Nasconde dagli elenchi e dalle nuove scelte qualcosa che non si usa più, senza eliminarlo. **Ripristina** lo rimette.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) · [Attitudini e abilità](Gestione-Attitudini-e-abilita#archiviare-unattitudine-o-unabilità) · [Eventi](Gestione-Eventi) · [Oggetti](Gestione-Oggetti) · [Sostanze](Gestione-Sostanze) · [Datapad](Gestione-Datapad) · [Condizioni](Gestione-Condizioni)
+
+### Attitudine
+
+Un gruppo di abilità, come una professione o una scuola. Un personaggio sceglie fino a 5 attitudini e acquista le abilità tramite esse.
+
+Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
+### Cartella
+
+Un gruppo con un nome di file e altre cartelle in un datapad, mostrato ad albero.
+
+Vedi: [Datapad](Gestione-Datapad#aggiungere-cartelle-e-file)
+
+### Codice di accesso
+
+Il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
+
+Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Componente
+
+Un oggetto di cui è fatto un altro oggetto, con una quantità. Per esempio, una pistola fatta di una cella di energia e due bobine di focalizzazione.
+
+Vedi: [Oggetti](Gestione-Oggetti#componenti)
+
+### Condizione
+
+Uno stato di gioco che un personaggio può avere, come una malattia, un'infezione, un impianto o una ferita. Si descrive nel catalogo delle condizioni, poi si assegna ai personaggi.
+
+Vedi: [Condizioni](Gestione-Condizioni)
+
+### Copia
+
+Un cartellino stampato di un oggetto, una sostanza o un datapad, con il proprio codice QR. Una copia si può disattivare, per esempio quando è esaurita, e riattivare.
+
+Vedi: [Oggetti](Gestione-Oggetti#disattivare-una-copia) · [Sostanze](Gestione-Sostanze) · [Datapad](Gestione-Datapad) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Datapad
+
+Un tablet o un terminale di gioco che contiene dei file, organizzati in [cartelle](#cartella). I giocatori lo aprono scansionando il suo cartellino o digitando il suo [codice di accesso](#codice-di-accesso).
+
+Vedi: [Datapad](Gestione-Datapad) · [Libreria multimediale](Gestione-Libreria-multimediale) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Difficoltà di hacking
+
+Quanto è difficile hackerare nel gioco un datapad o una notizia. Per un datapad, 0 vuol dire che non è protetto.
+
+Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Notizie](Gestione-Notizie#scrivere-una-nuova-notizia)
+
+### Evento
+
+Un raduno LARP, per esempio un fine settimana, fatto di [giorni](#giorno-dellevento). Quando si chiude l'evento, i personaggi iscritti ricevono i loro punti esperienza.
+
+Vedi: [Eventi](Gestione-Eventi) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Giocatore
+
+Una persona reale che partecipa al gioco. Un giocatore può avere più personaggi.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi)
+
+### Giorno dell'evento
+
+Un giorno di un evento. I personaggi vengono iscritti ai giorni in cui giocano, e ogni giorno può dare i propri punti esperienza.
+
+Vedi: [Eventi](Gestione-Eventi#aggiungere-i-giorni)
+
+### Hack a parte
+
+Una cartella o un file di un datapad il cui [livello di cifratura](#livello-di-cifratura) è più alto di quello di ciò che lo contiene, quindi richiede un hack a parte per aprirlo. L'albero lo indica con **[hack a parte]**; ciò che contiene si apre insieme a esso, tranne i livelli ancora più alti.
+
+Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
+
+### Identificativo QR
+
+Il codice stampato come codice QR sul cartellino di un personaggio, usato per trovare il personaggio. Dare a un personaggio un nuovo identificativo QR fa smettere di funzionare il vecchio cartellino.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#nuovo-identificativo-qr)
+
+### Indicatore della scheda
+
+Un valore proprio, per esempio "Robustezza", che un'abilità conferisce. Non ha effetti nel gioco: il cartellino del personaggio stampa solo quante abilità del personaggio lo hanno.
+
+Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita#indicatori-della-scheda) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#stampare-i-cartellini-dei-personaggi)
+
+### Indicatore di gioco
+
+Un indicatore fisso di un'abilità che sblocca una funzione del gioco per il personaggio, per esempio **Accesso all'hacking** o **Migliora l'hacking**.
+
+Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita#indicatori-di-gioco)
+
+### Ingrediente
+
+Una sostanza con il [ruolo](#ruolo-della-sostanza) di ingrediente: un elemento di base per le ricette di medicinali, tossine e droghe. Gli ingredienti si stampano su cartellini ingrediente a parte.
+
+Vedi: [Sostanze](Gestione-Sostanze#ruoli) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Lettore
+
+Un account che può solo consultare i dati nell'app di gestione. Un lettore può comunque vedere l'anteprima dei cartellini ed esportarli.
+
+Vedi: [App di gestione](App-di-gestione#amministratori-e-lettori) · [Account amministratore](Gestione-Account-amministratore)
+
+### Libreria multimediale
+
+Le immagini e i video mostrati nelle notizie, nei messaggi e nei file dei datapad. Ognuno si carica una volta e si può usare in molti testi.
+
+Vedi: [Libreria multimediale](Gestione-Libreria-multimediale)
+
+### Lista di stampa
+
+Cosa stampare per un evento: oggetti, sostanze e datapad, con quante copie di ciascuno. Un solo clic stampa tutta la lista.
+
+Vedi: [Stampe eventi](Gestione-Stampe-eventi#preparare-la-lista-di-stampa)
+
+### Livello di cifratura
+
+Il livello di protezione di una cartella o di un file di un datapad. Un livello più alto di quello di ciò che lo contiene richiede un [hack a parte](#hack-a-parte).
+
+Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
+
+### Messaggio
+
+Un messaggio di gioco da un personaggio a uno o più personaggi. Gli organizzatori possono leggere tutti i messaggi e inviarne a nome di qualsiasi personaggio.
+
+Vedi: [Messaggi](Gestione-Messaggi)
+
+### Modello dei cartellini
+
+Il file Typst che decide l'aspetto di un tipo di cartellino stampato. Ogni tipo di cartellino ha un modello predefinito, che si può sostituire con uno proprio.
+
+Vedi: [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
+
+### Notizia
+
+Un testo pubblicato sul notiziario di una rete. I giocatori possono leggerlo tra la sua ora di inizio e quella di fine.
+
+Vedi: [Notizie](Gestione-Notizie)
+
+### Oggetto
+
+Un oggetto del gioco, come un'arma o uno strumento, con un [tipo di oggetto](#tipo-di-oggetto) e una [rarità](#rarità). Ogni cartellino stampato di un oggetto è una [copia](#copia) con il proprio codice QR.
+
+Vedi: [Oggetti](Gestione-Oggetti) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Personaggio
+
+Una persona immaginaria interpretata da un [giocatore](#giocatore). Un personaggio appartiene sempre alla [rete predefinita](#rete-predefinita), può appartenere a un'altra rete, ed è Attivo, Ritirato o Morto.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) · [Eventi](Gestione-Eventi) · [Messaggi](Gestione-Messaggi) · [Condizioni](Gestione-Condizioni)
+
+### Prerequisito
+
+Un'abilità che un personaggio deve già avere prima di acquistarne un'altra. I prerequisiti sono fatti di gruppi: il personaggio deve soddisfare ogni gruppo, con una qualsiasi abilità di ciascun gruppo.
+
+Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita#prerequisiti)
+
+### Punti esperienza
+
+I punti che un personaggio guadagna, soprattutto alla chiusura di un evento, e spende per acquistare abilità.
+
+Vedi: [Eventi](Gestione-Eventi#chiudere-levento) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
+### Punti liberi
+
+I punti esperienza di un personaggio meno il costo delle abilità acquistate. Un'abilità si può acquistare solo con abbastanza punti liberi.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
+### Rarità
+
+Quanto è raro un oggetto o una sostanza, per esempio Comune o Rara. Ogni gioco sceglie le proprie rarità e il loro ordine.
+
+Vedi: [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità) · [Sostanze](Gestione-Sostanze)
+
+### Rete
+
+Una rete informatica di gioco della propria ambientazione, per esempio una per ogni governo o fazione. Ha un nome, un tema e un codice che non cambia mai.
+
+Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie)
+
+### Rete predefinita
+
+La rete a cui ogni personaggio appartiene sempre. Deve essere attiva, e non si può disattivare finché un'altra rete non diventa predefinita.
+
+Vedi: [Reti](Gestione-Reti#scegliere-la-rete-predefinita) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#aggiungere-un-personaggio)
+
+### Ricetta
+
+Gli ingredienti, con le loro quantità, che formano un medicinale, una tossina o una droga.
+
+Vedi: [Sostanze](Gestione-Sostanze#creare-una-sostanza)
+
+### Ruolo della sostanza
+
+Uno dei quattro tipi fissi di sostanza: ingrediente, medicinale, tossina o droga. Il ruolo viene dal [tipo di sostanza](#tipo-di-sostanza) e decide se la sostanza ha una ricetta e su quale cartellino si stampa.
+
+Vedi: [Sostanze](Gestione-Sostanze#ruoli)
+
+### Sostanza
+
+Un materiale chimico del gioco: un ingrediente, un medicinale, una tossina o una droga. Ogni cartellino stampato di una sostanza è una [copia](#copia) con il proprio codice QR.
+
+Vedi: [Sostanze](Gestione-Sostanze) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Statistica
+
+Un valore proprio che ogni personaggio ha, per esempio "Salute" o "Grado". È un numero o un testo, e viene stampato sul cartellino del personaggio.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#statistiche-dei-personaggi)
+
+### Tipo di oggetto
+
+Un nome che ogni gioco sceglie per ordinare gli oggetti, per esempio Arma o Strumento.
+
+Vedi: [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità)
+
+### Tipo di sostanza
+
+Un nome che ogni gioco sceglie per ordinare le sostanze. Ogni tipo ha un [ruolo](#ruolo-della-sostanza), che non si potrà cambiare in seguito.
+
+Vedi: [Sostanze](Gestione-Sostanze#tipi-di-sostanza)
