@@ -15,9 +15,11 @@ Installation guides will come when the web app and the installer are ready.
 ## English
 
 - [Management app user guide](Management-App)
+- [Glossary](Glossary)
 
 ## Italiano
 
 Sci-Fi LARP Network è una "rete intergalattica" per i giochi di ruolo dal vivo (LARP) di fantascienza. Gli organizzatori la usano per gestire le reti di gioco, i personaggi, i loro messaggi e le notizie, e gli oggetti, le sostanze e i datapad da stampare per ogni evento.
 
 - [Guida all'app di gestione](App-di-gestione)
+- [Glossario](Glossario)
