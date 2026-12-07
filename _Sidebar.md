@@ -18,6 +18,7 @@
 - [Datapads](Management-Datapads)
 - [Conditions](Management-Conditions)
 - [Card templates](Management-Card-Templates)
+- [Glossary](Glossary)
 
 **🇮🇹 App di gestione**
 
