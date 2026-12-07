@@ -1,0 +1,245 @@
+🇮🇹 [Versione italiana](Glossario) · [Home](Home)
+
+# Glossary
+
+The words you meet in this wiki and in the applications, in alphabetical order. The glossary only covers what is built so far: new words are added when their features are ready.
+
+### Access code
+
+The code players type to open a datapad without scanning its card: 6 to 16 letters and numbers. It is printed on the datapad card.
+
+See: [Datapads](Management-Datapads#create-a-datapad) · [Event printing](Management-Event-Printing)
+
+### Administrator
+
+An account that can see and change everything in the Management app, including the other accounts. There is always at least one administrator.
+
+See: [Management app](Management-App#administrators-and-readers) · [Administrator accounts](Management-Administrator-Accounts) · [Signing in](Management-Sign-In)
+
+### Archive
+
+Hides something that is no longer used from the lists and from new choices, without deleting it. **Unarchive** brings it back.
+
+See: [Players and Characters](Management-Players-and-Characters) · [Talents and skills](Management-Talents-and-Skills#archive-a-talent-or-skill) · [Events](Management-Events) · [Items](Management-Items) · [Substances](Management-Substances) · [Datapads](Management-Datapads) · [Conditions](Management-Conditions)
+
+### Card flag
+
+Your own value, for example "Toughness", that a skill gives. It has no effect in the game: the character card only prints how many of the character's skills have it.
+
+See: [Talents and skills](Management-Talents-and-Skills#card-flags) · [Players and Characters](Management-Players-and-Characters#print-character-cards)
+
+### Card template
+
+The Typst file that decides how one kind of printed card looks. Every kind of card has a default template, which you can replace with your own.
+
+See: [Card templates](Management-Card-Templates)
+
+### Character
+
+A fictional person played by a [player](#player). A character always belongs to the [default network](#default-network), can belong to one other network, and is Active, Retired or Dead.
+
+See: [Players and Characters](Management-Players-and-Characters) · [Events](Management-Events) · [Messages](Management-Messages) · [Conditions](Management-Conditions)
+
+### Component
+
+An item that another item is made of, with a quantity. For example, a pistol made of a power cell and two focusing coils.
+
+See: [Items](Management-Items#components)
+
+### Condition
+
+An in-game state a character can have, such as a disease, an infection, an implant or an injury. You describe it in the condition catalog, then assign it to characters.
+
+See: [Conditions](Management-Conditions)
+
+### Copy
+
+One printed card of an item, substance or datapad, with its own QR code. A copy can be deactivated, for example when it is used up, and turned back on.
+
+See: [Items](Management-Items#deactivate-a-copy) · [Substances](Management-Substances) · [Datapads](Management-Datapads) · [Event printing](Management-Event-Printing)
+
+### Datapad
+
+An in-game tablet or terminal that holds files, organised in [folders](#folder). Players open it by scanning its card or by typing its [access code](#access-code).
+
+See: [Datapads](Management-Datapads) · [Media library](Management-Media-Library) · [Event printing](Management-Event-Printing)
+
+### Default network
+
+The network that every character always belongs to. It must be enabled, and it cannot be disabled until another network becomes the default.
+
+See: [Networks](Management-Networks#choose-the-default-network) · [Players and Characters](Management-Players-and-Characters#add-a-character)
+
+### Encryption level
+
+The protection level of a folder or file in a datapad. A level higher than the level of what contains it makes the folder or file a [gate](#gate).
+
+See: [Datapads](Management-Datapads#encryption-levels-and-hacking)
+
+### Event
+
+One LARP gathering, for example a weekend, made of [event days](#event-day). When you close the event, the registered characters get their experience points.
+
+See: [Events](Management-Events) · [Event printing](Management-Event-Printing)
+
+### Event day
+
+One day of an event. Characters are registered for the days they play, and each day can give its own experience points.
+
+See: [Events](Management-Events#add-the-days)
+
+### Experience points
+
+The points a character earns, mostly when an event closes, and spends to buy skills.
+
+See: [Events](Management-Events#close-the-event) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
+### Folder
+
+A named group of files and other folders in a datapad, shown as a tree.
+
+See: [Datapads](Management-Datapads#add-folders-and-files)
+
+### Free points
+
+A character's experience points minus the cost of the skills it bought. A skill can only be bought with enough free points.
+
+See: [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
+### Game flag
+
+A fixed flag on a skill that unlocks a feature of the game for the character, for example **Access Hacking** or **Improves Hacking**.
+
+See: [Talents and skills](Management-Talents-and-Skills#game-flags)
+
+### Gate
+
+A folder or file in a datapad whose [encryption level](#encryption-level) is higher than the level of what contains it, so it needs its own hack to open. The tree marks it with **[own hack]**; what is inside opens with it, except higher gates.
+
+See: [Datapads](Management-Datapads#encryption-levels-and-hacking)
+
+### Hacking difficulty
+
+How hard it is to hack a datapad or a news story in the game. For a datapad, 0 means it is not protected.
+
+See: [Datapads](Management-Datapads#create-a-datapad) · [News](Management-News#write-a-new-story)
+
+### Ingredient
+
+A substance with the ingredient [role](#substance-role): a building block for the recipes of medicines, toxins and drugs. Ingredients are printed on their own ingredient cards.
+
+See: [Substances](Management-Substances#roles) · [Event printing](Management-Event-Printing)
+
+### Item
+
+An object of the game, such as a weapon or a tool, with an [item type](#item-type) and a [rarity](#rarity). Each printed card of an item is a [copy](#copy) with its own QR code.
+
+See: [Items](Management-Items) · [Event printing](Management-Event-Printing)
+
+### Item type
+
+A name your game chooses to sort items, for example Weapon or Tool.
+
+See: [Items](Management-Items#item-types-and-rarities)
+
+### Media library
+
+The pictures and videos shown in news stories, messages and datapad files. Each one is uploaded once and can be used in many texts.
+
+See: [Media library](Management-Media-Library)
+
+### Message
+
+An in-game message from one character to one or more characters. Organisers can read every message and send messages in the name of any character.
+
+See: [Messages](Management-Messages)
+
+### Network
+
+An in-game computer network of your setting, for example one for each government or faction. It has a name, a theme and a code that never changes.
+
+See: [Networks](Management-Networks) · [News](Management-News)
+
+### News story
+
+A text published on the news feed of one network. Players can read it between its start and end time.
+
+See: [News](Management-News)
+
+### Player
+
+A real person who takes part in your game. One player can have many characters.
+
+See: [Players and Characters](Management-Players-and-Characters)
+
+### Prerequisite
+
+A skill a character must already have before buying another skill. Prerequisites are made of groups: the character needs every group, and any one skill from each group.
+
+See: [Talents and skills](Management-Talents-and-Skills#prerequisites)
+
+### Print list
+
+What to print for one event: items, substances and datapads, with how many copies of each. One click prints the whole list.
+
+See: [Event printing](Management-Event-Printing#build-the-print-list)
+
+### QR identifier
+
+The code printed as a QR code on a character card, used to find the character. Giving a character a new QR identifier makes the old card stop working.
+
+See: [Players and Characters](Management-Players-and-Characters#new-qr-identifier)
+
+### Rarity
+
+How rare an item or a substance is, for example Common or Rare. Your game chooses its rarities and their order.
+
+See: [Items](Management-Items#item-types-and-rarities) · [Substances](Management-Substances)
+
+### Reader
+
+An account that can only look at the data in the Management app. A reader can still preview and export cards.
+
+See: [Management app](Management-App#administrators-and-readers) · [Administrator accounts](Management-Administrator-Accounts)
+
+### Recipe
+
+The ingredients, with their quantities, that make a medicine, a toxin or a drug.
+
+See: [Substances](Management-Substances#create-a-substance)
+
+### Skill
+
+Something a character can learn, such as hacking or first aid. A character buys skills with experience points, through its [talents](#talent).
+
+See: [Talents and skills](Management-Talents-and-Skills) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
+### Stat
+
+Your own value that every character has, for example "Health" or "Rank". It is a number or a text, and is printed on the character card.
+
+See: [Players and Characters](Management-Players-and-Characters#character-stats)
+
+### Substance
+
+A chemical material of the game: an ingredient, a medicine, a toxin or a drug. Each printed card of a substance is a [copy](#copy) with its own QR code.
+
+See: [Substances](Management-Substances) · [Event printing](Management-Event-Printing)
+
+### Substance role
+
+One of the four fixed kinds of substance: ingredient, medicine, toxin or drug. The role comes from the [substance type](#substance-type), and decides whether the substance has a recipe and which card it is printed on.
+
+See: [Substances](Management-Substances#roles)
+
+### Substance type
+
+A name your game chooses to sort substances. Each type has one [role](#substance-role), which cannot be changed later.
+
+See: [Substances](Management-Substances#substance-types)
+
+### Talent
+
+A group of skills, like a profession or a school. A character picks up to 5 talents and buys skills through them.
+
+See: [Talents and skills](Management-Talents-and-Skills) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
