@@ -243,3 +243,9 @@ See: [Substances](Management-Substances#substance-types)
 A group of skills, like a profession or a school. A character picks up to 5 talents and buys skills through them.
 
 See: [Talents and skills](Management-Talents-and-Skills) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
+### Theme
+
+The look of a network: one of seven, Blue, Red, Green, Yellow, Amber, Grey or Purple. Each theme has its own colours and a background picture with an emblem. Players see the theme's picture when the network has no background image of its own.
+
+See: [Networks](Management-Networks#the-themes)

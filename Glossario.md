@@ -232,6 +232,12 @@ Un valore proprio che ogni personaggio ha, per esempio "Salute" o "Grado". È un
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#statistiche-dei-personaggi)
 
+### Tema
+
+L'aspetto di una rete: uno fra sette, Blu, Rosso, Verde, Giallo, Ambra, Grigio o Viola. Ogni tema ha i propri colori e un'immagine di sfondo con un emblema. I giocatori vedono l'immagine del tema quando la rete non ha un'immagine di sfondo propria.
+
+Vedi: [Reti](Gestione-Reti#i-temi)
+
 ### Tipo di oggetto
 
 Un nome che ogni gioco sceglie per ordinare gli oggetti, per esempio Arma o Strumento.
