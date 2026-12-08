@@ -66,7 +66,7 @@ Per modificare un giocatore, selezionarlo e fare clic su **Modifica**.
 
 1. Selezionare il giocatore nell'elenco.
 2. Fare clic su **Nuovo** sotto l'elenco dei personaggi.
-3. Scrivere il **Nome**. Gli altri campi sono facoltativi: **Titolo**, **Specie**, **Genere**, **Tipo** e **Punti esperienza**.
+3. Scrivere il **Nome**. Gli altri campi sono facoltativi: **Titolo**, **Specie**, **Genere**, **Tipo di personaggio** e **Punti esperienza**. **Specie** e **Tipo di personaggio** suggeriscono le voci esistenti mentre si scrive; un nome nuovo crea la voce al salvataggio (vedi [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio)).
 4. Controllare **PG o PNG**. Un personaggio di un giocatore **Non-giocante** parte come **PNG**; ogni altro personaggio parte come **PG**.
 5. Sotto **Reti** si vede la rete predefinita con la sua casella. Aggiungere altre reti se il personaggio ne ha bisogno (vedi [Reti e caselle di un personaggio](#reti-e-caselle-di-un-personaggio)).
 6. Sotto **Statistiche**, scrivere il valore del personaggio per ogni statistica.
@@ -88,6 +88,8 @@ Un nuovo personaggio è sempre **Attivo**. Attitudini e abilità si assegnano do
    - **Identificativo QR**: il codice stampato sul cartellino. Qui si può solo leggere.
    - **Attitudini e abilità…**: apre le attitudini e le abilità del personaggio (vedi sotto).
 3. Fare clic su **Salva**.
+
+Se il server rifiuta il cambio di specie o di tipo di personaggio, la finestra elenca, sotto l'errore, le abilità o le attitudini che lo impediscono.
 
 ### Aggiungere una nuova statistica
 
@@ -138,7 +140,12 @@ Un personaggio usa le reti che ha: può accedere all'app web solo su quelle reti
    ![La finestra Attitudini e abilità di un personaggio](images/it/players-10-character-skills.png)
 
 3. In alto si vedono i **Punti esperienza** e i **Punti liberi** del personaggio (punti esperienza meno il costo delle abilità acquistate).
-4. **Aggiungere attitudini**: scegliere un'attitudine nella casella sotto **Attitudini** e fare clic su **Aggiungi attitudine**. Un personaggio può avere fino a 5 attitudini. **Rimuovi** toglie un'attitudine, ma solo se nessuna abilità è stata acquistata tramite essa.
+4. **Attitudini**: l'elenco inizia con le **attitudini di base** che il personaggio riceve dalla sua specie e dal suo tipo di personaggio, contrassegnate con **(Di base)**. Non hanno il pulsante **Rimuovi** e non contano nel limite.
+   - Sopra l'elenco, "Attitudini: 2 su 4" indica quante attitudini il personaggio ha scelto e quante ne può avere. Il limite viene dal tipo di personaggio, altrimenti dalla specie (vedi [Come funziona il limite di attitudini](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini)). Senza limite si legge "Attitudini: 2 (nessun limite)". Le abilità con **Concede attitudine extra** alzano il limite, e una riga come "Include 1 attitudine extra dalle abilità" indica di quanto.
+   - Per aggiungerne una, scegliere un'attitudine nella casella sotto l'elenco e fare clic su **Aggiungi attitudine**. La casella propone tutte le attitudini non archiviate; se il personaggio non soddisfa i prerequisiti dell'attitudine, **Salva** viene rifiutato e la finestra indica le attitudini che lo impediscono.
+   - **Rimuovi** toglie un'attitudine, ma solo se nessuna abilità è stata acquistata tramite essa e nessun'altra attitudine del personaggio ne ha bisogno.
+   - Se il personaggio ha più attitudini del suo limite (per esempio dopo che il limite è stato abbassato), un avviso lo segnala, e non si possono scegliere nuove attitudini finché non se ne rimuovono alcune.
+   - Se la specie o il tipo di personaggio ora dà un'attitudine di base diversa, in alto compare una riga come "La specie ora dà: Telepatia". Fare clic su **Aggiorna attitudini di base** per prendere le nuove, poi su **Salva** per memorizzarle.
 5. **Acquistare abilità**: la casella sotto **Abilità** elenca le abilità acquistabili, con l'attitudine e il costo. Sceglierne una e fare clic su **Acquista abilità**.
 6. Per ogni abilità si può cambiare:
    - **Acquistata tramite**: l'attitudine con cui l'abilità è stata acquistata.
@@ -195,7 +202,7 @@ Il vecchio codice smette subito di funzionare, quindi ristampare il cartellino.
 1. Selezionare uno o più personaggi nell'elenco. Tenere premuto **Ctrl** per sceglierne diversi, o **Maiusc** per un intervallo.
 2. Fare clic su **Anteprima cartellini** per aprire il PDF, oppure su **Esporta cartellini…** per salvarlo.
 
-Ogni pagina A4 contiene quattro cartellini. Il fronte ha i nomi, il codice QR, genere, specie e tipo. Il retro ha punti esperienza e punti liberi, indicatori della scheda, statistiche e abilità raggruppate per attitudine.
+Ogni pagina A4 contiene quattro cartellini. Il fronte ha i nomi, il codice QR, genere, specie e tipo di personaggio. Il retro ha punti esperienza e punti liberi, indicatori della scheda, statistiche e abilità raggruppate per attitudine.
 
 ![Esempio di cartellini dei personaggi](images/it/players-14-card-sample.png)
 

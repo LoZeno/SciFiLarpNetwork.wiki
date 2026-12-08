@@ -66,7 +66,7 @@ To change a player, select them and click **Edit**.
 
 1. Select the player in the list.
 2. Click **New** under the character list.
-3. Type the **Name**. The other fields are optional: **Title**, **Species**, **Gender**, **Type** and **Experience points**.
+3. Type the **Name**. The other fields are optional: **Title**, **Species**, **Gender**, **Character type** and **Experience points**. **Species** and **Character type** suggest the existing entries while you type; a new name creates the entry when you save (see [Species and character types](Management-Species-and-Character-Types)).
 4. Check **PC or NPC**. A character of a **Non-player** player starts as **NPC**; every other character starts as **PC**.
 5. Under **Networks** you see the default network with its inbox. Add other networks if the character needs them (see [Networks and inboxes of a character](#networks-and-inboxes-of-a-character)).
 6. Under **Stats**, type the character's value for each stat.
@@ -88,6 +88,8 @@ A new character is always **Active**. Its talents and skills are given afterward
    - **QR identifier**: the code printed on the card. You can only read it here.
    - **Talents and skills…**: opens the talents and skills of the character (see below).
 3. Click **Save**.
+
+If the server refuses the change of species or character type, the dialog lists, under the error, the skills or talents in the way.
 
 ### Add a new stat
 
@@ -138,7 +140,12 @@ A character uses the networks it has: it can sign in to the web app only on thos
    ![The Talents and skills window of a character](images/en/players-10-character-skills.png)
 
 3. At the top you see the character's **Experience points** and **Free points** (experience points minus the cost of the skills bought).
-4. **Add talents**: choose a talent in the box under **Talents** and click **Add talent**. A character can have up to 5 talents. **Remove** takes a talent away, but only if no skill was bought through it.
+4. **Talents**: the list starts with the **baseline talents** the character gets from its species and character type, marked **(Baseline)**. They have no **Remove** button and do not count against the limit.
+   - Above the list, "Talents: 2 of 4" tells you how many talents the character picked and how many it can have. The limit comes from the character type, or else from the species (see [How the talent limit works](Management-Species-and-Character-Types#how-the-talent-limit-works)). With no limit it reads "Talents: 2 (no limit)". Skills with **Gives Extra Talent** raise the limit, and a line such as "Includes 1 extra talent from skills" says by how much.
+   - To add one, choose a talent in the box under the list and click **Add talent**. The box offers every talent that is not archived; if the character does not meet the talent's prerequisites, **Save** is refused and the window names the talents in the way.
+   - **Remove** takes a talent away, but only if no skill was bought through it and no other talent of the character needs it.
+   - If the character has more talents than its limit (for example after its limit was lowered), a warning says so, and no new talent can be picked until you remove some.
+   - If the species or character type now gives a different baseline talent, a line such as "Species now gives: Telepathy" appears at the top. Click **Update baseline talents** to take the new ones, then **Save** to store them.
 5. **Buy skills**: the box under **Skills** lists the skills you can buy, with the talent and the cost. Choose one and click **Buy skill**.
 6. For each skill you can change:
    - **Bought through**: the talent the skill was bought through.
@@ -195,7 +202,7 @@ The old code stops working at once, so print the card again.
 1. Select one or more characters in the list. Hold **Ctrl** to pick several, or **Shift** to pick a range.
 2. Click **Preview cards** to open the PDF, or **Export cards…** to save it.
 
-Each A4 page holds four cards. The front has the names, the QR code, gender, species and type. The back has experience and free points, card flags, stats and skills grouped by talent.
+Each A4 page holds four cards. The front has the names, the QR code, gender, species and character type. The back has experience and free points, card flags, stats and skills grouped by talent.
 
 ![Sample character cards](images/en/players-14-card-sample.png)
 
