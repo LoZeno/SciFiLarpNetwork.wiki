@@ -140,19 +140,20 @@ Un personaggio usa le reti che ha: può accedere all'app web solo su quelle reti
    ![La finestra Attitudini e abilità di un personaggio](images/it/players-10-character-skills.png)
 
 3. In alto si vedono i **Punti esperienza** e i **Punti liberi** del personaggio (punti esperienza meno il costo delle abilità acquistate).
-4. **Attitudini**: l'elenco inizia con le **attitudini di base** che il personaggio riceve dalla sua specie e dal suo tipo di personaggio, contrassegnate con **(Di base)**. Non hanno il pulsante **Rimuovi** e non contano nel limite.
-   - Sopra l'elenco, "Attitudini: 2 su 4" indica quante attitudini il personaggio ha scelto e quante ne può avere. Il limite viene dal tipo di personaggio, altrimenti dalla specie (vedi [Come funziona il limite di attitudini](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini)). Senza limite si legge "Attitudini: 2 (nessun limite)". Le abilità con **Concede attitudine extra** alzano il limite, e una riga come "Include 1 attitudine extra dalle abilità" indica di quanto.
+4. **Attitudini**: l'elenco inizia con l'**attitudine di base** che il personaggio riceve dal suo tipo di personaggio, contrassegnata con **(Di base)**. Non ha il pulsante **Rimuovi** e non conta nel limite.
+   - Sopra l'elenco, "Attitudini: 2 su 4" indica quante attitudini il personaggio ha scelto e quante ne può avere. Il limite viene dal tipo di personaggio (vedi [Come funziona il limite di attitudini](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini)). Senza limite si legge "Attitudini: 2 (nessun limite)". Le abilità con **Concede attitudine extra**, acquistate o di base, alzano il limite, e una riga come "Include 1 attitudine extra dalle abilità" indica di quanto.
    - Per aggiungerne una, scegliere un'attitudine nella casella sotto l'elenco e fare clic su **Aggiungi attitudine**. La casella propone tutte le attitudini non archiviate; se il personaggio non soddisfa i prerequisiti dell'attitudine, **Salva** viene rifiutato e la finestra indica le attitudini che lo impediscono.
    - **Rimuovi** toglie un'attitudine, ma solo se nessuna abilità è stata acquistata tramite essa e nessun'altra attitudine del personaggio ne ha bisogno.
    - Se il personaggio ha più attitudini del suo limite (per esempio dopo che il limite è stato abbassato), un avviso lo segnala, e non si possono scegliere nuove attitudini finché non se ne rimuovono alcune.
-   - Se la specie o il tipo di personaggio ora dà un'attitudine di base diversa, in alto compare una riga come "La specie ora dà: Telepatia". Fare clic su **Aggiorna attitudini di base** per prendere le nuove, poi su **Salva** per memorizzarle.
-5. **Acquistare abilità**: la casella sotto **Abilità** elenca le abilità acquistabili, con l'attitudine e il costo. Sceglierne una e fare clic su **Acquista abilità**.
-6. Per ogni abilità si può cambiare:
+   - Se il tipo di personaggio ora dà un'attitudine di base diversa, o la specie abilità di base diverse, in alto compare una riga come "Il tipo di personaggio ora dà: Pilota" o "La specie ora dà: Pensiero logico, Forza ×2". Fare clic su **Aggiorna attitudini e abilità di base** per prendere le nuove, poi su **Salva** per memorizzarle.
+5. **Abilità di base**: sotto **Abilità**, "Abilità di base da Vulcaniano" elenca le abilità che il personaggio riceve gratis dalla sua specie, contrassegnate con **(Di base)** e con quante volte le riceve. Non hanno il pulsante **Rimuovi**. Contano come possedute per i prerequisiti di altre abilità (vedi [Come funzionano le abilità di base](Gestione-Specie-e-tipi-di-personaggio#come-funzionano-le-abilità-di-base)).
+6. **Acquistare abilità**: la casella sotto le abilità acquistate elenca le abilità acquistabili, con l'attitudine e il costo. Sceglierne una e fare clic su **Acquista abilità**. Un'abilità di base è proposta solo se è acquistabile più volte.
+7. Per ogni abilità si può cambiare:
    - **Acquistata tramite**: l'attitudine con cui l'abilità è stata acquistata.
    - **Acquisti**: quante volte è stata acquistata, solo per le abilità acquistabili più volte.
    - **Specifiche**: una breve nota, per esempio quale lingua per un'abilità "Lingua".
    - **Rimuovi**: toglie l'abilità.
-7. Fare clic su **Salva** in questa finestra. **Riprova** ricarica i valori salvati. **Chiudi** chiude la finestra.
+8. Fare clic su **Salva** in questa finestra. **Riprova** ricarica i valori salvati. **Chiudi** chiude la finestra.
 
 La finestra controlla le regole al posto nostro: servono abbastanza punti liberi, i prerequisiti devono essere soddisfatti, e un'abilità richiesta da un'altra abilità non può essere rimossa. Se in seguito il costo di un'abilità aumenta, i punti liberi possono scendere sotto zero; la finestra allora mostra un avviso e non si possono acquistare altre abilità finché non si sistema.
 
@@ -202,7 +203,7 @@ Il vecchio codice smette subito di funzionare, quindi ristampare il cartellino.
 1. Selezionare uno o più personaggi nell'elenco. Tenere premuto **Ctrl** per sceglierne diversi, o **Maiusc** per un intervallo.
 2. Fare clic su **Anteprima cartellini** per aprire il PDF, oppure su **Esporta cartellini…** per salvarlo.
 
-Ogni pagina A4 contiene quattro cartellini. Il fronte ha i nomi, il codice QR, genere, specie e tipo di personaggio. Il retro ha punti esperienza e punti liberi, indicatori della scheda, statistiche e abilità raggruppate per attitudine.
+Ogni pagina A4 contiene quattro cartellini. Il fronte ha i nomi, il codice QR, genere, specie e tipo di personaggio. Il retro ha punti esperienza e punti liberi, indicatori della scheda, statistiche e abilità raggruppate per attitudine; le abilità di base della specie vengono per prime, sotto il nome della specie.
 
 ![Esempio di cartellini dei personaggi](images/it/players-14-card-sample.png)
 

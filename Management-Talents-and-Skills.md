@@ -49,7 +49,7 @@ A character can pick a talent only when it meets every prerequisite that is set:
 
 A character with no species does not meet a species requirement; the same goes for character types. Only species and character types that are not archived are offered; one already ticked stays after it is archived, and the dialog warns you. Create them first in [Species and character types](Management-Species-and-Character-Types).
 
-Baseline talents need no prerequisites: a character always gets the baseline talents of its species and character type.
+A baseline talent needs no prerequisites: a character always gets the baseline talent of its character type. The same goes for the baseline skills of its species.
 
 ## Create a skill
 

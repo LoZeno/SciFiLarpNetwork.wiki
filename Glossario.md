@@ -10,6 +10,12 @@ Qualcosa che un personaggio può apprendere, come l'hacking o il pronto soccorso
 
 Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
 
+### Abilità di base
+
+Un'[abilità](#abilità) che un personaggio riceve gratis dalla sua [specie](#specie), una o più volte. Non costa punti, non richiede un'[attitudine](#attitudine) né i suoi prerequisiti, e conta come posseduta per i prerequisiti di altre abilità. I personaggi mantengono le abilità di base ricevute, anche se in seguito la specie ne dà altre, finché non si fa clic su **Aggiorna attitudini e abilità di base**.
+
+Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-funzionano-le-abilità-di-base) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
 ### Amministratore
 
 Un account che può vedere e modificare tutto nell'app di gestione, compresi gli altri account. C'è sempre almeno un amministratore.
@@ -30,9 +36,9 @@ Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita) · [Giocatori e per
 
 ### Attitudine di base
 
-Un'[attitudine](#attitudine) che un personaggio riceve gratis dalla sua [specie](#specie) o dal suo [tipo di personaggio](#tipo-di-personaggio). Non conta nel [limite di attitudini](#limite-di-attitudini) e non si può rimuovere a mano. I personaggi mantengono l'attitudine di base ricevuta, anche se in seguito la specie o il tipo di personaggio ne dà un'altra, finché non si fa clic su **Aggiorna attitudini di base**.
+Un'[attitudine](#attitudine) che un personaggio riceve gratis dal suo [tipo di personaggio](#tipo-di-personaggio). Non conta nel [limite di attitudini](#limite-di-attitudini) e non si può rimuovere a mano. I personaggi mantengono l'attitudine di base ricevuta, anche se in seguito il tipo di personaggio ne dà un'altra, finché non si fa clic su **Aggiorna attitudini e abilità di base**.
 
-Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-funzionano-le-attitudini-di-base) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-si-mantengono-le-voci-di-base) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
 
 ### Cartella
 
@@ -150,7 +156,7 @@ Vedi: [Libreria multimediale](Gestione-Libreria-multimediale)
 
 ### Limite di attitudini
 
-Quante [attitudini](#attitudine) un personaggio può scegliere. Viene dal [tipo di personaggio](#tipo-di-personaggio), altrimenti dalla [specie](#specie); senza nessuno dei due, non c'è limite. Le [attitudini di base](#attitudine-di-base) non contano, e le abilità con l'[indicatore di gioco](#indicatore-di-gioco) **Concede attitudine extra** lo alzano.
+Quante [attitudini](#attitudine) un personaggio può scegliere. Viene dal [tipo di personaggio](#tipo-di-personaggio); senza un limite lì, non c'è limite. L'[attitudine di base](#attitudine-di-base) non conta, e le abilità con l'[indicatore di gioco](#indicatore-di-gioco) **Concede attitudine extra**, acquistate o [di base](#abilità-di-base), lo alzano.
 
 Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
 
@@ -276,7 +282,7 @@ Vedi: [Sostanze](Gestione-Sostanze) · [Stampe eventi](Gestione-Stampe-eventi)
 
 ### Specie
 
-Una specie di [personaggio](#personaggio) definita dagli amministratori, per esempio "Vulcaniano". Può indicare un [limite di attitudini](#limite-di-attitudini) e un'[attitudine di base](#attitudine-di-base).
+Una specie di [personaggio](#personaggio) definita dagli amministratori, per esempio "Vulcaniano". Può dare [abilità di base](#abilità-di-base).
 
 Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#aggiungere-un-personaggio)
 

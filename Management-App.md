@@ -23,7 +23,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [Administrator accounts](Management-Administrator-Accounts) | Who can sign in to the Management app, and what they can do |
 | [Players and Characters](Management-Players-and-Characters) | The real people, their characters, character stats and character cards |
 | [Talents and skills](Management-Talents-and-Skills) | The skills characters can learn, grouped into talents |
-| [Species and character types](Management-Species-and-Character-Types) | The species and character types of characters, with their talent limits and baseline talents |
+| [Species and character types](Management-Species-and-Character-Types) | The species of characters, with their baseline skills, and the character types, with their talent limits and baseline talents |
 | [Networks](Management-Networks) | The in-game networks (for example, one per faction or government) |
 | [Events](Management-Events) | Event days, registered characters and experience points |
 | [Event printing](Management-Event-Printing) | Everything to print for one event, in one go |
@@ -45,7 +45,7 @@ Some data needs other data first. For example, a character can only buy a skill 
 2. Add the other organisers in [Administrator accounts](Management-Administrator-Accounts).
 3. Create the [Networks](Management-Networks) and choose the default one. Characters always belong to the default network.
 4. Create the talents and skills in [Talents and skills](Management-Talents-and-Skills).
-5. Create the species and character types, with their talent limits and baseline talents, in [Species and character types](Management-Species-and-Character-Types). Then add the species and character type prerequisites to the talents that need them.
+5. Create the species, with their baseline skills, and the character types, with their talent limits and baseline talents, in [Species and character types](Management-Species-and-Character-Types). Then add the species and character type prerequisites to the talents that need them.
 6. Create the players and their characters in [Players and Characters](Management-Players-and-Characters). Then give each character talents and skills.
 7. Create the [Conditions](Management-Conditions) and give them to characters.
 8. Create the [Events](Management-Events), add their days and register the characters.

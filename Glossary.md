@@ -22,11 +22,17 @@ Hides something that is no longer used from the lists and from new choices, with
 
 See: [Players and Characters](Management-Players-and-Characters) · [Talents and skills](Management-Talents-and-Skills#archive-a-talent-or-skill) · [Events](Management-Events) · [Items](Management-Items) · [Substances](Management-Substances) · [Datapads](Management-Datapads) · [Conditions](Management-Conditions)
 
+### Baseline skill
+
+A [skill](#skill) a character gets for free from its [species](#species), once or more. It costs no points, needs no [talent](#talent) and none of its prerequisites, and counts as owned for the prerequisites of other skills. Characters keep the baseline skills they got, even if the species later gives others, until you click **Update baseline talents and skills**.
+
+See: [Species and character types](Management-Species-and-Character-Types#how-baseline-skills-work) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
 ### Baseline talent
 
-A [talent](#talent) a character gets for free from its [species](#species) or [character type](#character-type). It does not count against the [talent limit](#talent-limit) and cannot be removed by hand. Characters keep the baseline talent they got, even if the species or character type later gives another one, until you click **Update baseline talents**.
+A [talent](#talent) a character gets for free from its [character type](#character-type). It does not count against the [talent limit](#talent-limit) and cannot be removed by hand. Characters keep the baseline talent they got, even if the character type later gives another one, until you click **Update baseline talents and skills**.
 
-See: [Species and character types](Management-Species-and-Character-Types#how-baseline-talents-work) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+See: [Species and character types](Management-Species-and-Character-Types#how-baselines-are-kept) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
 
 ### Card flag
 
@@ -264,7 +270,7 @@ See: [Talents and skills](Management-Talents-and-Skills) · [Players and Charact
 
 ### Species
 
-An administrator-defined species of [character](#character), for example "Vulcan". It can set a [talent limit](#talent-limit) and a [baseline talent](#baseline-talent).
+An administrator-defined species of [character](#character), for example "Vulcan". It can give [baseline skills](#baseline-skill).
 
 See: [Species and character types](Management-Species-and-Character-Types) · [Players and Characters](Management-Players-and-Characters#add-a-character)
 
@@ -300,7 +306,7 @@ See: [Talents and skills](Management-Talents-and-Skills) · [Players and Charact
 
 ### Talent limit
 
-How many [talents](#talent) a character can pick. It comes from the [character type](#character-type), or else from the [species](#species); with neither, there is no limit. [Baseline talents](#baseline-talent) do not count, and skills with the [game flag](#game-flag) **Gives Extra Talent** raise it.
+How many [talents](#talent) a character can pick. It comes from the [character type](#character-type); without a limit there, there is no limit. The [baseline talent](#baseline-talent) does not count, and skills with the [game flag](#game-flag) **Gives Extra Talent**, bought or [baseline](#baseline-skill), raise it.
 
 See: [Species and character types](Management-Species-and-Character-Types#how-the-talent-limit-works) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
 

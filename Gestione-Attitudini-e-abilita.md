@@ -49,7 +49,7 @@ Un personaggio può scegliere un'attitudine solo se soddisfa ogni prerequisito i
 
 Un personaggio senza specie non soddisfa un requisito di specie; lo stesso vale per i tipi di personaggio. Sono proposti solo le specie e i tipi di personaggio non archiviati; uno già spuntato resta anche dopo l'archiviazione, e la finestra lo segnala. Crearli prima in [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio).
 
-Le attitudini di base non hanno bisogno di prerequisiti: un personaggio riceve sempre le attitudini di base della sua specie e del suo tipo di personaggio.
+Un'attitudine di base non ha bisogno di prerequisiti: un personaggio riceve sempre l'attitudine di base del suo tipo di personaggio. Lo stesso vale per le abilità di base della sua specie.
 
 ## Creare un'abilità
 

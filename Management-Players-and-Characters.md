@@ -140,19 +140,20 @@ A character uses the networks it has: it can sign in to the web app only on thos
    ![The Talents and skills window of a character](images/en/players-10-character-skills.png)
 
 3. At the top you see the character's **Experience points** and **Free points** (experience points minus the cost of the skills bought).
-4. **Talents**: the list starts with the **baseline talents** the character gets from its species and character type, marked **(Baseline)**. They have no **Remove** button and do not count against the limit.
-   - Above the list, "Talents: 2 of 4" tells you how many talents the character picked and how many it can have. The limit comes from the character type, or else from the species (see [How the talent limit works](Management-Species-and-Character-Types#how-the-talent-limit-works)). With no limit it reads "Talents: 2 (no limit)". Skills with **Gives Extra Talent** raise the limit, and a line such as "Includes 1 extra talent from skills" says by how much.
+4. **Talents**: the list starts with the **baseline talent** the character gets from its character type, marked **(Baseline)**. It has no **Remove** button and does not count against the limit.
+   - Above the list, "Talents: 2 of 4" tells you how many talents the character picked and how many it can have. The limit comes from the character type (see [How the talent limit works](Management-Species-and-Character-Types#how-the-talent-limit-works)). With no limit it reads "Talents: 2 (no limit)". Skills with **Gives Extra Talent**, bought or baseline, raise the limit, and a line such as "Includes 1 extra talent from skills" says by how much.
    - To add one, choose a talent in the box under the list and click **Add talent**. The box offers every talent that is not archived; if the character does not meet the talent's prerequisites, **Save** is refused and the window names the talents in the way.
    - **Remove** takes a talent away, but only if no skill was bought through it and no other talent of the character needs it.
    - If the character has more talents than its limit (for example after its limit was lowered), a warning says so, and no new talent can be picked until you remove some.
-   - If the species or character type now gives a different baseline talent, a line such as "Species now gives: Telepathy" appears at the top. Click **Update baseline talents** to take the new ones, then **Save** to store them.
-5. **Buy skills**: the box under **Skills** lists the skills you can buy, with the talent and the cost. Choose one and click **Buy skill**.
-6. For each skill you can change:
+   - If the character type now gives a different baseline talent, or the species different baseline skills, a line such as "Character type now gives: Pilot" or "Species now gives: Logical thinking, Strength ×2" appears at the top. Click **Update baseline talents and skills** to take the new ones, then **Save** to store them.
+5. **Baseline skills**: under **Skills**, "Baseline skills from Vulcan" lists the skills the character gets for free from its species, marked **(Baseline)** and with how many times it gets them. They have no **Remove** button. They count as owned for the prerequisites of other skills (see [How baseline skills work](Management-Species-and-Character-Types#how-baseline-skills-work)).
+6. **Buy skills**: the box under the bought skills lists the skills you can buy, with the talent and the cost. Choose one and click **Buy skill**. A baseline skill is offered only if it can be bought more than once.
+7. For each skill you can change:
    - **Bought through**: the talent the skill was bought through.
    - **Purchases**: how many times it was bought, only for skills that can be bought more than once.
    - **Specifics**: a short note, for example which language for a "Language" skill.
    - **Remove**: takes the skill away.
-7. Click **Save** in this window. **Retry** reloads the saved values. **Close** closes the window.
+8. Click **Save** in this window. **Retry** reloads the saved values. **Close** closes the window.
 
 The window checks the rules for you: there must be enough free points, the prerequisites must be met, and a skill needed by another skill cannot be removed. If the cost of a skill goes up later, the free points can drop below zero; the window then shows a warning and no more skills can be bought until you fix it.
 
@@ -202,7 +203,7 @@ The old code stops working at once, so print the card again.
 1. Select one or more characters in the list. Hold **Ctrl** to pick several, or **Shift** to pick a range.
 2. Click **Preview cards** to open the PDF, or **Export cards…** to save it.
 
-Each A4 page holds four cards. The front has the names, the QR code, gender, species and character type. The back has experience and free points, card flags, stats and skills grouped by talent.
+Each A4 page holds four cards. The front has the names, the QR code, gender, species and character type. The back has experience and free points, card flags, stats and skills grouped by talent; the species' baseline skills come first, under the species name.
 
 ![Sample character cards](images/en/players-14-card-sample.png)
 
