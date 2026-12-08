@@ -67,12 +67,13 @@ To change a player, select them and click **Edit**.
 1. Select the player in the list.
 2. Click **New** under the character list.
 3. Type the **Name**. The other fields are optional: **Title**, **Species**, **Gender**, **Type** and **Experience points**.
-4. Under **Networks** you see the default network, which is always included. If the character also belongs to another network, choose it in **Other network**.
-5. Under **Stats**, type the character's value for each stat.
+4. Check **PC or NPC**. A character of a **Non-player** player starts as **NPC**; every other character starts as **PC**.
+5. Under **Networks** you see the default network with its inbox. Add other networks if the character needs them (see [Networks and inboxes of a character](#networks-and-inboxes-of-a-character)).
+6. Under **Stats**, type the character's value for each stat.
 
    ![The New character dialog](images/en/players-7-new-character-bottom.png)
 
-6. Click **Save**.
+7. Click **Save**.
 
 A new character is always **Active**. Its talents and skills are given afterwards, by editing it.
 
@@ -100,6 +101,34 @@ Stats are your own values for every character, for example "Health" or "Rank". T
 3. Click **Save**.
 
 The new stat is added to **every** character, and the value you typed becomes the starting value for all of them. Then change it on each character as needed.
+
+## Networks and inboxes of a character
+
+A character uses the networks it has: it can sign in to the web app only on those networks. On each network it can also have an **inbox**, the address where it receives messages on that network. You set both in the character dialog, under **Networks**.
+
+![The networks and inboxes of a character](images/en/players-15-character-networks.png)
+
+### PC or NPC
+
+- A **PC** (player character) always has the default network. Its default network row has no **Remove** button.
+- An **NPC** (non-player character) can be without the default network: click **Remove** on its row. It can get it back with **Add network**.
+- Changing an NPC without the default network to PC gives it the default network again.
+- An NPC with no networks at all shows the note *No networks: this character has no inbox and cannot sign in.*
+
+### Networks
+
+- Each row shows the network, the **Inbox** checkbox, the **Inbox name** and **Remove**.
+- To add a network, choose it in the box at the bottom of the list and click **Add network**. Disabled networks cannot be added.
+- **Remove** takes the network away from the character and closes its inbox there.
+- A network other than the default one is a **group network**. Most settings need only the default network and, at most, one group network for each character. With more than one group network, an amber warning reminds you: *Use more than one group network only if your setting really plays on it.* It does not stop you from saving.
+
+### Inboxes
+
+- Tick **Inbox** to give the character an inbox on that network. A new character starts with an inbox on the default network. When you add its first group network, the inbox moves there: the group network's inbox is ticked and the default one is unticked, unless you changed the default inbox yourself. Later group networks start without an inbox.
+- With more than one inbox, an amber warning reminds you: *Use more than one inbox only if your setting really plays on it.* It does not stop you from saving.
+- The **Inbox name** is 3 to 32 characters: lower-case letters a to z, digits, `-`, `.` and `_`, with no spaces. The dialog suggests a name made from the character name, for example `vex-tarn` for "Vex Tarn", until you type your own. Two inboxes in the same network cannot have the same name.
+- You can type the name while **Inbox** is ticked, or when the inbox already exists. To rename an inbox, type the new name and click **Save**.
+- Untick **Inbox** to close an inbox. A closed inbox keeps its messages and its name, so nobody else in that network can take the name. Tick it again to reopen it.
 
 ## Talents and skills of a character
 

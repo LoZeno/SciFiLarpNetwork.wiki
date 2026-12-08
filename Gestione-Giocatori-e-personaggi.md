@@ -67,12 +67,13 @@ Per modificare un giocatore, selezionarlo e fare clic su **Modifica**.
 1. Selezionare il giocatore nell'elenco.
 2. Fare clic su **Nuovo** sotto l'elenco dei personaggi.
 3. Scrivere il **Nome**. Gli altri campi sono facoltativi: **Titolo**, **Specie**, **Genere**, **Tipo** e **Punti esperienza**.
-4. Sotto **Reti** si vede la rete predefinita, sempre inclusa. Se il personaggio appartiene anche a un'altra rete, sceglierla in **Altra rete**.
-5. Sotto **Statistiche**, scrivere il valore del personaggio per ogni statistica.
+4. Controllare **PG o PNG**. Un personaggio di un giocatore **Non-giocante** parte come **PNG**; ogni altro personaggio parte come **PG**.
+5. Sotto **Reti** si vede la rete predefinita con la sua casella. Aggiungere altre reti se il personaggio ne ha bisogno (vedi [Reti e caselle di un personaggio](#reti-e-caselle-di-un-personaggio)).
+6. Sotto **Statistiche**, scrivere il valore del personaggio per ogni statistica.
 
    ![La finestra Nuovo personaggio](images/it/players-7-new-character-bottom.png)
 
-6. Fare clic su **Salva**.
+7. Fare clic su **Salva**.
 
 Un nuovo personaggio è sempre **Attivo**. Attitudini e abilità si assegnano dopo, modificandolo.
 
@@ -100,6 +101,34 @@ Le statistiche sono valori propri per ogni personaggio, per esempio "Salute" o "
 3. Fare clic su **Salva**.
 
 La nuova statistica viene aggiunta a **ogni** personaggio, e il valore inserito diventa il valore iniziale per tutti. Poi cambiarlo su ogni personaggio come serve.
+
+## Reti e caselle di un personaggio
+
+Un personaggio usa le reti che ha: può accedere all'app web solo su quelle reti. Su ogni rete può avere anche una **casella**, l'indirizzo dove riceve i messaggi su quella rete. Entrambe si impostano nella finestra del personaggio, sotto **Reti**.
+
+![Le reti e le caselle di un personaggio](images/it/players-15-character-networks.png)
+
+### PG o PNG
+
+- Un **PG** (personaggio giocante) ha sempre la rete predefinita. La riga della rete predefinita non ha il pulsante **Rimuovi**.
+- Un **PNG** (personaggio non giocante) può essere senza la rete predefinita: fare clic su **Rimuovi** nella sua riga. Può riaverla con **Aggiungi rete**.
+- Se un PNG senza la rete predefinita diventa PG, riceve di nuovo la rete predefinita.
+- Un PNG senza alcuna rete mostra la nota *Nessuna rete: questo personaggio non ha caselle e non può accedere.*
+
+### Reti
+
+- Ogni riga mostra la rete, la casella di spunta **Casella**, il **Nome della casella** e **Rimuovi**.
+- Per aggiungere una rete, sceglierla nella casella in fondo all'elenco e fare clic su **Aggiungi rete**. Le reti disattivate non si possono aggiungere.
+- **Rimuovi** toglie la rete al personaggio e chiude la sua casella su quella rete.
+- Una rete diversa da quella predefinita è una **rete di gruppo**. Alla maggior parte delle ambientazioni bastano la rete predefinita e, al massimo, una rete di gruppo per ogni personaggio. Con più di una rete di gruppo, un avviso color ambra lo ricorda: *Usa più di una rete di gruppo solo se la tua ambientazione ci gioca davvero.* L'avviso non impedisce di salvare.
+
+### Caselle
+
+- Spuntare **Casella** per dare al personaggio una casella su quella rete. Un nuovo personaggio parte con una casella sulla rete predefinita. Quando si aggiunge la sua prima rete di gruppo, la casella passa lì: la casella della rete di gruppo viene spuntata e quella della rete predefinita tolta, a meno che non sia stata cambiata a mano. Le reti di gruppo aggiunte dopo partono senza casella.
+- Con più di una casella, un avviso color ambra lo ricorda: *Usa più di una casella solo se la tua ambientazione ci gioca davvero.* L'avviso non impedisce di salvare.
+- Il **Nome della casella** ha da 3 a 32 caratteri: lettere minuscole dalla a alla z, cifre, `-`, `.` e `_`, senza spazi. La finestra propone un nome ricavato dal nome del personaggio, per esempio `vex-tarn` per "Vex Tarn", finché non se ne scrive uno proprio. Due caselle nella stessa rete non possono avere lo stesso nome.
+- Il nome si può scrivere mentre **Casella** è spuntata, o quando la casella esiste già. Per rinominare una casella, scrivere il nuovo nome e fare clic su **Salva**.
+- Togliere la spunta da **Casella** chiude la casella. Una casella chiusa conserva i messaggi e il nome, quindi nessun altro in quella rete può prendere quel nome. Spuntarla di nuovo la riapre.
 
 ## Attitudini e abilità di un personaggio
 
