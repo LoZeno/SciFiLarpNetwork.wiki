@@ -4,7 +4,7 @@
 
 **Networks** are the in-game computer networks of your setting: for example one for each government, faction or planet. Characters belong to networks, news stories are published on a network, and players choose a network when they use the web app.
 
-One network is the **default network**. Every character always belongs to it, and can also belong to one other network. Create the networks and choose the default one **before** you create characters. Open the screen with **Networks** in the navigation list.
+One network is the **default network**. Every PC always has it, and so does every NPC that was not removed from it. Characters can also have other networks, called **group networks** (see [Networks and inboxes of a character](Management-Players-and-Characters#networks-and-inboxes-of-a-character)). Create the networks and choose the default one **before** you create characters. Open the screen with **Networks** in the navigation list.
 
 ![The Networks screen](images/en/networks-1-list.png)
 
@@ -17,7 +17,7 @@ One network is the **default network**. Every character always belongs to it, an
 | Network list | Every network, with its code in square brackets. The default network is marked **(Default)**. |
 | **New** | Creates a network. |
 | **Edit** | Opens the selected network for changes. |
-| **Make default** | Makes the selected network the default one. The old default stops being the default. |
+| **Make default** | Makes the selected network the default one. The old default stops being the default, but characters with an open inbox in it keep it as a group network. |
 | **Disable** / **Enable** | Disables the selected network, or enables it again. |
 
 If no network is the default, a warning above the list tells you to choose one.
@@ -65,6 +65,8 @@ Each theme has a background picture: a metal plate, a coloured grid and a disc w
    ![Confirming the new default network](images/en/networks-5-make-default.png)
 
 The default network must be enabled.
+
+Every PC, and every NPC that has the default network, now has the new default network. Changing the default never closes an inbox: a character with an open inbox in the old default keeps that network as a group network, with its inbox and messages. The confirmation tells you how many characters keep it, for example *3 characters keep the current default as a group network, so their inboxes stay open.* When there are none, it does not mention them.
 
 ## Disable or enable a network
 

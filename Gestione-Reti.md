@@ -4,7 +4,7 @@
 
 Le **reti** sono le reti informatiche di gioco della propria ambientazione: per esempio una per ogni governo, fazione o pianeta. I personaggi appartengono alle reti, le notizie vengono pubblicate su una rete, e i giocatori scelgono una rete quando usano l'app web.
 
-Una rete è la **rete predefinita**. Ogni personaggio vi appartiene sempre, e può appartenere anche a un'altra rete. Creare le reti e scegliere quella predefinita **prima** di creare i personaggi. La schermata si apre con **Reti** nell'elenco di navigazione.
+Una rete è la **rete predefinita**. Ogni PG la ha sempre, e così ogni PNG da cui non è stata tolta. I personaggi possono avere anche altre reti, dette **reti di gruppo** (vedi [Reti e caselle di un personaggio](Gestione-Giocatori-e-personaggi#reti-e-caselle-di-un-personaggio)). Creare le reti e scegliere quella predefinita **prima** di creare i personaggi. La schermata si apre con **Reti** nell'elenco di navigazione.
 
 ![La schermata Reti](images/it/networks-1-list.png)
 
@@ -17,7 +17,7 @@ Una rete è la **rete predefinita**. Ogni personaggio vi appartiene sempre, e pu
 | Elenco delle reti | Tutte le reti, con il codice tra parentesi quadre. La rete predefinita è indicata con **(Predefinita)**. |
 | **Nuova** | Crea una rete. |
 | **Modifica** | Apre la rete selezionata per modificarla. |
-| **Imposta come predefinita** | Rende predefinita la rete selezionata. La vecchia rete predefinita smette di esserlo. |
+| **Imposta come predefinita** | Rende predefinita la rete selezionata. La vecchia rete predefinita smette di esserlo, ma i personaggi con una casella aperta in essa la mantengono come rete di gruppo. |
 | **Disattiva** / **Attiva** | Disattiva la rete selezionata, o la riattiva. |
 
 Se nessuna rete è predefinita, un avviso sopra l'elenco chiede di sceglierne una.
@@ -65,6 +65,8 @@ Ogni tema ha un'immagine di sfondo: una piastra di metallo, una griglia colorata
    ![Conferma della nuova rete predefinita](images/it/networks-5-make-default.png)
 
 La rete predefinita deve essere attiva.
+
+Ogni PG, e ogni PNG che ha la rete predefinita, ora ha la nuova rete predefinita. Cambiare la rete predefinita non chiude mai una casella: un personaggio con una casella aperta nella vecchia rete predefinita mantiene quella rete come rete di gruppo, con la sua casella e i suoi messaggi. La conferma indica quanti personaggi la mantengono, per esempio *3 personaggi mantengono l'attuale rete predefinita come rete di gruppo, così le loro caselle restano aperte.* Se non ce ne sono, non li nomina.
 
 ## Disattivare o attivare una rete
 
