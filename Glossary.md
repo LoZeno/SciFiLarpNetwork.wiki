@@ -36,7 +36,7 @@ See: [Card templates](Management-Card-Templates)
 
 ### Character
 
-A fictional person played by a [player](#player). A character always belongs to the [default network](#default-network), can belong to one other network, and is Active, Retired or Dead.
+A fictional person played by a [player](#player). A character is a [PC](#pc) or an [NPC](#npc), has the [default network](#default-network) and possibly [group networks](#group-network) with their [inboxes](#inbox), and is Active, Retired or Dead.
 
 See: [Players and Characters](Management-Players-and-Characters) · [Events](Management-Events) · [Messages](Management-Messages) · [Conditions](Management-Conditions)
 
@@ -66,7 +66,7 @@ See: [Datapads](Management-Datapads) · [Media library](Management-Media-Library
 
 ### Default network
 
-The network that every character always belongs to. It must be enabled, and it cannot be disabled until another network becomes the default.
+The network that every [PC](#pc) always has, and every [NPC](#npc) unless it was removed from it. It must be enabled, and it cannot be disabled until another network becomes the default.
 
 See: [Networks](Management-Networks#choose-the-default-network) · [Players and Characters](Management-Players-and-Characters#add-a-character)
 
@@ -118,11 +118,23 @@ A folder or file in a datapad whose [encryption level](#encryption-level) is hig
 
 See: [Datapads](Management-Datapads#encryption-levels-and-hacking)
 
+### Group network
+
+A network that a character has besides the [default network](#default-network). Most settings need at most one for each character; use more only if your setting plays on it.
+
+See: [Players and Characters](Management-Players-and-Characters#networks-and-inboxes-of-a-character) · [Networks](Management-Networks#choose-the-default-network)
+
 ### Hacking difficulty
 
 How hard it is to hack a datapad or a news story in the game. For a datapad, 0 means it is not protected.
 
 See: [Datapads](Management-Datapads#create-a-datapad) · [News](Management-News#write-a-new-story)
+
+### Inbox
+
+A character's address on one network, where it receives messages on that network. A character has at most one inbox on each network. Its name is 3 to 32 lower-case letters, digits, `-`, `.` and `_`, and is unique within the network. A closed inbox keeps its messages and its name.
+
+See: [Players and Characters](Management-Players-and-Characters#inboxes)
 
 ### Ingredient
 
@@ -165,6 +177,18 @@ See: [Networks](Management-Networks) · [News](Management-News)
 A text published on the news feed of one network. Players can read it between its start and end time.
 
 See: [News](Management-News)
+
+### NPC
+
+A non-player character: a [character](#character) the organizers use for the story. Unlike a [PC](#pc), an NPC can be without the [default network](#default-network), or without any network.
+
+See: [Players and Characters](Management-Players-and-Characters#pc-or-npc)
+
+### PC
+
+A player character: a [character](#character) played by a participant. A PC always has the [default network](#default-network).
+
+See: [Players and Characters](Management-Players-and-Characters#pc-or-npc)
 
 ### Player
 

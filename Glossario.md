@@ -34,6 +34,12 @@ Un gruppo con un nome di file e altre cartelle in un datapad, mostrato ad albero
 
 Vedi: [Datapad](Gestione-Datapad#aggiungere-cartelle-e-file)
 
+### Casella
+
+L'indirizzo di un personaggio su una rete, dove riceve i messaggi su quella rete. Un personaggio ha al massimo una casella per rete. Il suo nome ha da 3 a 32 caratteri tra lettere minuscole, cifre, `-`, `.` e `_`, ed è unico nella rete. Una casella chiusa conserva i messaggi e il nome.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#caselle)
+
 ### Codice di accesso
 
 Il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
@@ -168,9 +174,21 @@ Vedi: [Oggetti](Gestione-Oggetti) · [Stampe eventi](Gestione-Stampe-eventi)
 
 ### Personaggio
 
-Una persona immaginaria interpretata da un [giocatore](#giocatore). Un personaggio appartiene sempre alla [rete predefinita](#rete-predefinita), può appartenere a un'altra rete, ed è Attivo, Ritirato o Morto.
+Una persona immaginaria interpretata da un [giocatore](#giocatore). Un personaggio è un [PG](#pg) o un [PNG](#png), ha la [rete predefinita](#rete-predefinita) ed eventualmente [reti di gruppo](#rete-di-gruppo) con le loro [caselle](#casella), ed è Attivo, Ritirato o Morto.
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) · [Eventi](Gestione-Eventi) · [Messaggi](Gestione-Messaggi) · [Condizioni](Gestione-Condizioni)
+
+### PG
+
+Un personaggio giocante: un [personaggio](#personaggio) interpretato da un partecipante. Un PG ha sempre la [rete predefinita](#rete-predefinita).
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#pg-o-png)
+
+### PNG
+
+Un personaggio non giocante: un [personaggio](#personaggio) che gli organizzatori usano per la storia. A differenza di un [PG](#pg), un PNG può essere senza la [rete predefinita](#rete-predefinita), o senza alcuna rete.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#pg-o-png)
 
 ### Prerequisito
 
@@ -202,9 +220,15 @@ Una rete informatica di gioco della propria ambientazione, per esempio una per o
 
 Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie)
 
+### Rete di gruppo
+
+Una rete che un personaggio ha oltre alla [rete predefinita](#rete-predefinita). Alla maggior parte delle ambientazioni ne basta al massimo una per personaggio; usarne di più solo se la propria ambientazione ci gioca.
+
+Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#reti-e-caselle-di-un-personaggio) · [Reti](Gestione-Reti#scegliere-la-rete-predefinita)
+
 ### Rete predefinita
 
-La rete a cui ogni personaggio appartiene sempre. Deve essere attiva, e non si può disattivare finché un'altra rete non diventa predefinita.
+La rete che ogni [PG](#pg) ha sempre, e ogni [PNG](#png) a meno che non gli sia stata tolta. Deve essere attiva, e non si può disattivare finché un'altra rete non diventa predefinita.
 
 Vedi: [Reti](Gestione-Reti#scegliere-la-rete-predefinita) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#aggiungere-un-personaggio)
 
