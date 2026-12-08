@@ -136,6 +136,12 @@ A character's address on one network, where it receives messages on that network
 
 See: [Players and Characters](Management-Players-and-Characters#inboxes)
 
+### Inbox address
+
+How players write an [inbox](#inbox): `#`, the inbox name, `@`, and the [network](#network) code, for example `#vex-tarn@core-planets`. Upper and lower case do not matter. The Management app shows an inbox with the character's number and name before its address, for example `2 - Vex Tarn [#vex-tarn@core-planets]`.
+
+See: [Messages](Management-Messages#how-inboxes-are-shown)
+
 ### Ingredient
 
 A substance with the ingredient [role](#substance-role): a building block for the recipes of medicines, toxins and drugs. Ingredients are printed on their own ingredient cards.
@@ -162,7 +168,7 @@ See: [Media library](Management-Media-Library)
 
 ### Message
 
-An in-game message from one character to one or more characters. Organisers can read every message and send messages in the name of any character.
+An in-game message from one character's [inbox](#inbox) to the inboxes of one or more characters. A recipient gets it only when its inbox is open and the two characters share a network; otherwise the recipient is [not delivered](#not-delivered). Organisers can read every message and send messages in the name of any character.
 
 See: [Messages](Management-Messages)
 
@@ -177,6 +183,12 @@ See: [Networks](Management-Networks) · [News](Management-News)
 A text published on the news feed of one network. Players can read it between its start and end time.
 
 See: [News](Management-News)
+
+### Not delivered
+
+A recipient that a [message](#message) did not reach: an unknown inbox, a closed inbox, an archived character, or a character with no network in common with the sender. Whether a recipient is reached is decided once, when the message is sent. Players are never told; organisers see the address marked **Not delivered**.
+
+See: [Messages](Management-Messages#who-receives-a-message)
 
 ### NPC
 

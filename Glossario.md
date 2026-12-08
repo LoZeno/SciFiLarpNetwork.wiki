@@ -118,6 +118,12 @@ Un indicatore fisso di un'abilità che sblocca una funzione del gioco per il per
 
 Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita#indicatori-di-gioco)
 
+### Indirizzo della casella
+
+Come i giocatori scrivono una [casella](#casella): `#`, il nome della casella, `@` e il codice della [rete](#rete), per esempio `#vex-tarn@core-planets`. Maiuscole e minuscole non contano. L'app di gestione mostra una casella con il numero e il nome del personaggio prima dell'indirizzo, per esempio `2 - Vex Tarn [#vex-tarn@core-planets]`.
+
+Vedi: [Messaggi](Gestione-Messaggi#come-sono-mostrate-le-caselle)
+
 ### Ingrediente
 
 Una sostanza con il [ruolo](#ruolo-della-sostanza) di ingrediente: un elemento di base per le ricette di medicinali, tossine e droghe. Gli ingredienti si stampano su cartellini ingrediente a parte.
@@ -150,7 +156,7 @@ Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
 
 ### Messaggio
 
-Un messaggio di gioco da un personaggio a uno o più personaggi. Gli organizzatori possono leggere tutti i messaggi e inviarne a nome di qualsiasi personaggio.
+Un messaggio di gioco dalla [casella](#casella) di un personaggio alle caselle di uno o più personaggi. Un destinatario lo riceve solo se la sua casella è aperta e i due personaggi hanno una rete in comune; altrimenti il destinatario è [non recapitato](#non-recapitato). Gli organizzatori possono leggere tutti i messaggi e inviarne a nome di qualsiasi personaggio.
 
 Vedi: [Messaggi](Gestione-Messaggi)
 
@@ -159,6 +165,12 @@ Vedi: [Messaggi](Gestione-Messaggi)
 Il file Typst che decide l'aspetto di un tipo di cartellino stampato. Ogni tipo di cartellino ha un modello predefinito, che si può sostituire con uno proprio.
 
 Vedi: [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
+
+### Non recapitato
+
+Un destinatario che un [messaggio](#messaggio) non ha raggiunto: una casella sconosciuta, una casella chiusa, un personaggio archiviato, o un personaggio senza reti in comune con il mittente. Se un destinatario è raggiunto si decide una volta sola, all'invio del messaggio. I giocatori non lo sanno mai; gli organizzatori vedono l'indirizzo segnato **Non recapitato**.
+
+Vedi: [Messaggi](Gestione-Messaggi#chi-riceve-un-messaggio)
 
 ### Notizia
 
