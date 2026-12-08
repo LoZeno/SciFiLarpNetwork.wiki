@@ -22,6 +22,12 @@ Hides something that is no longer used from the lists and from new choices, with
 
 See: [Players and Characters](Management-Players-and-Characters) · [Talents and skills](Management-Talents-and-Skills#archive-a-talent-or-skill) · [Events](Management-Events) · [Items](Management-Items) · [Substances](Management-Substances) · [Datapads](Management-Datapads) · [Conditions](Management-Conditions)
 
+### Baseline talent
+
+A [talent](#talent) a character gets for free from its [species](#species) or [character type](#character-type). It does not count against the [talent limit](#talent-limit) and cannot be removed by hand. Characters keep the baseline talent they got, even if the species or character type later gives another one, until you click **Update baseline talents**.
+
+See: [Species and character types](Management-Species-and-Character-Types#how-baseline-talents-work) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
 ### Card flag
 
 Your own value, for example "Toughness", that a skill gives. It has no effect in the game: the character card only prints how many of the character's skills have it.
@@ -39,6 +45,12 @@ See: [Card templates](Management-Card-Templates)
 A fictional person played by a [player](#player). A character is a [PC](#pc) or an [NPC](#npc), has the [default network](#default-network) and possibly [group networks](#group-network) with their [inboxes](#inbox), and is Active, Retired or Dead.
 
 See: [Players and Characters](Management-Players-and-Characters) · [Events](Management-Events) · [Messages](Management-Messages) · [Conditions](Management-Conditions)
+
+### Character type
+
+An administrator-defined kind of [character](#character), for example "Starship pilot". It can set a [talent limit](#talent-limit) and a [baseline talent](#baseline-talent). Not to be confused with the player type, or with [PC](#pc) and [NPC](#npc).
+
+See: [Species and character types](Management-Species-and-Character-Types) · [Players and Characters](Management-Players-and-Characters#add-a-character)
 
 ### Component
 
@@ -210,9 +222,9 @@ See: [Players and Characters](Management-Players-and-Characters)
 
 ### Prerequisite
 
-A skill a character must already have before buying another skill. Prerequisites are made of groups: the character needs every group, and any one skill from each group.
+A skill a character must already have before buying another skill. Prerequisites are made of groups: the character needs every group, and any one skill from each group. A [talent](#talent) can also have prerequisites: [species](#species), [character types](#character-type) and other talents.
 
-See: [Talents and skills](Management-Talents-and-Skills#prerequisites)
+See: [Talents and skills](Management-Talents-and-Skills#prerequisites) · [Talent prerequisites](Management-Talents-and-Skills#talent-prerequisites)
 
 ### Print list
 
@@ -250,6 +262,12 @@ Something a character can learn, such as hacking or first aid. A character buys 
 
 See: [Talents and skills](Management-Talents-and-Skills) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
 
+### Species
+
+An administrator-defined species of [character](#character), for example "Vulcan". It can set a [talent limit](#talent-limit) and a [baseline talent](#baseline-talent).
+
+See: [Species and character types](Management-Species-and-Character-Types) · [Players and Characters](Management-Players-and-Characters#add-a-character)
+
 ### Stat
 
 Your own value that every character has, for example "Health" or "Rank". It is a number or a text, and is printed on the character card.
@@ -279,6 +297,12 @@ See: [Substances](Management-Substances#substance-types)
 A group of skills, like a profession or a school. A character picks up to 5 talents and buys skills through them.
 
 See: [Talents and skills](Management-Talents-and-Skills) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
+
+### Talent limit
+
+How many [talents](#talent) a character can pick. It comes from the [character type](#character-type), or else from the [species](#species); with neither, there is no limit. [Baseline talents](#baseline-talent) do not count, and skills with the [game flag](#game-flag) **Gives Extra Talent** raise it.
+
+See: [Species and character types](Management-Species-and-Character-Types#how-the-talent-limit-works) · [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
 
 ### Theme
 

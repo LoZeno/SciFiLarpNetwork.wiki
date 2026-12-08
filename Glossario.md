@@ -28,6 +28,12 @@ Un gruppo di abilità, come una professione o una scuola. Un personaggio sceglie
 
 Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
 
+### Attitudine di base
+
+Un'[attitudine](#attitudine) che un personaggio riceve gratis dalla sua [specie](#specie) o dal suo [tipo di personaggio](#tipo-di-personaggio). Non conta nel [limite di attitudini](#limite-di-attitudini) e non si può rimuovere a mano. I personaggi mantengono l'attitudine di base ricevuta, anche se in seguito la specie o il tipo di personaggio ne dà un'altra, finché non si fa clic su **Aggiorna attitudini di base**.
+
+Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-funzionano-le-attitudini-di-base) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
 ### Cartella
 
 Un gruppo con un nome di file e altre cartelle in un datapad, mostrato ad albero.
@@ -142,6 +148,12 @@ Le immagini e i video mostrati nelle notizie, nei messaggi e nei file dei datapa
 
 Vedi: [Libreria multimediale](Gestione-Libreria-multimediale)
 
+### Limite di attitudini
+
+Quante [attitudini](#attitudine) un personaggio può scegliere. Viene dal [tipo di personaggio](#tipo-di-personaggio), altrimenti dalla [specie](#specie); senza nessuno dei due, non c'è limite. Le [attitudini di base](#attitudine-di-base) non contano, e le abilità con l'[indicatore di gioco](#indicatore-di-gioco) **Concede attitudine extra** lo alzano.
+
+Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
+
 ### Lista di stampa
 
 Cosa stampare per un evento: oggetti, sostanze e datapad, con quante copie di ciascuno. Un solo clic stampa tutta la lista.
@@ -204,9 +216,9 @@ Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#pg-o-png)
 
 ### Prerequisito
 
-Un'abilità che un personaggio deve già avere prima di acquistarne un'altra. I prerequisiti sono fatti di gruppi: il personaggio deve soddisfare ogni gruppo, con una qualsiasi abilità di ciascun gruppo.
+Un'abilità che un personaggio deve già avere prima di acquistarne un'altra. I prerequisiti sono fatti di gruppi: il personaggio deve soddisfare ogni gruppo, con una qualsiasi abilità di ciascun gruppo. Anche un'[attitudine](#attitudine) può avere prerequisiti: [specie](#specie), [tipi di personaggio](#tipo-di-personaggio) e altre attitudini.
 
-Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita#prerequisiti)
+Vedi: [Attitudini e abilità](Gestione-Attitudini-e-abilita#prerequisiti) · [Prerequisiti delle attitudini](Gestione-Attitudini-e-abilita#prerequisiti-delle-attitudini)
 
 ### Punti esperienza
 
@@ -262,6 +274,12 @@ Un materiale chimico del gioco: un ingrediente, un medicinale, una tossina o una
 
 Vedi: [Sostanze](Gestione-Sostanze) · [Stampe eventi](Gestione-Stampe-eventi)
 
+### Specie
+
+Una specie di [personaggio](#personaggio) definita dagli amministratori, per esempio "Vulcaniano". Può indicare un [limite di attitudini](#limite-di-attitudini) e un'[attitudine di base](#attitudine-di-base).
+
+Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#aggiungere-un-personaggio)
+
 ### Statistica
 
 Un valore proprio che ogni personaggio ha, per esempio "Salute" o "Grado". È un numero o un testo, e viene stampato sul cartellino del personaggio.
@@ -279,6 +297,12 @@ Vedi: [Reti](Gestione-Reti#i-temi)
 Un nome che ogni gioco sceglie per ordinare gli oggetti, per esempio Arma o Strumento.
 
 Vedi: [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità)
+
+### Tipo di personaggio
+
+Un tipo di [personaggio](#personaggio) definito dagli amministratori, per esempio "Pilota di astronave". Può indicare un [limite di attitudini](#limite-di-attitudini) e un'[attitudine di base](#attitudine-di-base). Da non confondere con il tipo di giocatore, né con [PG](#pg) e [PNG](#png).
+
+Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#aggiungere-un-personaggio)
 
 ### Tipo di sostanza
 
