@@ -71,7 +71,7 @@ Togliere la spunta per vedere di nuovo tutti i messaggi.
    - **Imposta come mittente** per inviare da quella casella. La casella del mittente deve essere aperta; oppure
    - **Aggiungi destinatario** per aggiungere quella casella ai destinatari.
 5. Ripetere la ricerca per ogni destinatario. Un messaggio può avere fino a 200 destinatari. Per toglierne uno, selezionarlo in **Destinatari** e fare clic su **Rimuovi destinatario**.
-6. Controllare i destinatari. Un destinatario che il messaggio non raggiungerebbe mostra il motivo sotto il nome: **Non recapitato: casella sconosciuta**, **personaggio archiviato**, **casella chiusa** o **nessuna rete in comune**. Si può inviare lo stesso: gli altri destinatari ricevono il messaggio.
+6. Controllare i destinatari. Un destinatario che il messaggio non raggiungerebbe mostra il motivo sotto il nome: **Non recapitato: personaggio archiviato**, **casella chiusa** o **nessuna rete in comune**. Si può inviare lo stesso: gli altri destinatari ricevono il messaggio.
 7. Scrivere il **Titolo**.
 8. Scrivere il **Testo**. Si può formattare con i pulsanti sopra la casella di testo e aggiungere immagini (vedi [Scrivere testo formattato](Gestione-Notizie#scrivere-testo-formattato)). L'**Anteprima** a destra mostra il messaggio come lo vedranno i giocatori.
 9. Fare clic su **Salva** per inviare il messaggio.

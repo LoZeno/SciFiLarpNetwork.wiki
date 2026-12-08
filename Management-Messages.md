@@ -71,7 +71,7 @@ Untick it to see every message again.
    - **Set as sender** to send from that inbox. The sender's inbox must be open; or
    - **Add recipient** to add that inbox to the recipients.
 5. Repeat the search for every recipient. A message can have up to 200 recipients. To take one away, select it in **Recipients** and click **Remove recipient**.
-6. Check the recipients. A recipient that the message would not reach shows why under its name: **Not delivered: unknown inbox**, **archived character**, **closed inbox** or **no network in common**. You can still send: the other recipients get the message.
+6. Check the recipients. A recipient that the message would not reach shows why under its name: **Not delivered: archived character**, **closed inbox** or **no network in common**. You can still send: the other recipients get the message.
 7. Type the **Title**.
 8. Type the **Text**. You can format it with the buttons above the text box and add pictures (see [Writing formatted text](Management-News#writing-formatted-text)). The **Preview** on the right shows the message as players will see it.
 9. Click **Save** to send the message.
