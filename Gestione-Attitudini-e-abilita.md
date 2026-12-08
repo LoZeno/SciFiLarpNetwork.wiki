@@ -30,11 +30,26 @@ La schermata ha due elenchi affiancati.
 
    ![La finestra Nuova attitudine](images/it/talents-3-new-talent.png)
 
-3. Fare clic su **Salva**.
+3. Se solo alcuni personaggi possono scegliere l'attitudine, impostarne i prerequisiti (vedi sotto).
+4. Fare clic su **Salva**.
 
 Per modificare un'attitudine, selezionarla e fare clic su **Modifica**. La finestra è la stessa.
 
 ![La finestra Modifica attitudine](images/it/talents-4-edit-talent.png)
+
+### Prerequisiti delle attitudini
+
+Un personaggio può scegliere un'attitudine solo se soddisfa ogni prerequisito impostato:
+
+| Campo | Significato |
+| --- | --- |
+| **Specie richieste** | Spuntare le specie che possono scegliere l'attitudine. Non spuntare nulla per accettare qualsiasi specie. |
+| **Tipi di personaggio richiesti** | Spuntare i tipi di personaggio che possono scegliere l'attitudine. Non spuntare nulla per accettare qualsiasi tipo di personaggio. |
+| **Attitudini richieste** | Gruppi di attitudini, modificati come i [prerequisiti delle abilità](#prerequisiti): fare clic su **Aggiungi gruppo**, poi su **Aggiungi attitudine**. Il personaggio deve soddisfare ogni gruppo, con una qualsiasi attitudine di ciascun gruppo. Le attitudini di base contano. |
+
+Un personaggio senza specie non soddisfa un requisito di specie; lo stesso vale per i tipi di personaggio. Sono proposti solo le specie e i tipi di personaggio non archiviati; uno già spuntato resta anche dopo l'archiviazione, e la finestra lo segnala. Crearli prima in [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio).
+
+Le attitudini di base non hanno bisogno di prerequisiti: un personaggio riceve sempre le attitudini di base della sua specie e del suo tipo di personaggio.
 
 ## Creare un'abilità
 
@@ -70,6 +85,7 @@ Gli indicatori di gioco dicono al gioco cosa sblocca un'abilità. Vanno a coppie
 
 - Un indicatore di **accesso** (o un indicatore **Consente…**) permette al personaggio di usare quella funzione, per esempio **Accesso all'hacking**.
 - Un indicatore **Migliora…** alza il livello del personaggio in quella funzione, per esempio **Migliora l'hacking**. Ogni abilità con l'indicatore aggiunge 1, e ogni acquisto in più aggiunge 1. Conta solo se il personaggio ha anche un'abilità con l'indicatore di **accesso** corrispondente.
+- **Concede attitudine extra** alza di uno il limite di attitudini del personaggio, e ogni acquisto in più di un altro. Non richiede un indicatore di accesso (vedi [Come funziona il limite di attitudini](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini)).
 
 ### Indicatori della scheda
 

@@ -30,11 +30,26 @@ The screen has two lists side by side.
 
    ![The New talent dialog](images/en/talents-3-new-talent.png)
 
-3. Click **Save**.
+3. If only some characters may pick the talent, set its prerequisites (see below).
+4. Click **Save**.
 
 To change a talent, select it and click **Edit**. The dialog is the same.
 
 ![The Edit talent dialog](images/en/talents-4-edit-talent.png)
+
+### Talent prerequisites
+
+A character can pick a talent only when it meets every prerequisite that is set:
+
+| Field | What it means |
+| --- | --- |
+| **Required species** | Tick the species that may pick the talent. Tick nothing to accept any species. |
+| **Required character types** | Tick the character types that may pick the talent. Tick nothing to accept any character type. |
+| **Required talents** | Groups of talents, edited like the [skill prerequisites](#prerequisites): click **Add group**, then **Add talent**. The character needs every group, and any one talent from each group. Baseline talents count. |
+
+A character with no species does not meet a species requirement; the same goes for character types. Only species and character types that are not archived are offered; one already ticked stays after it is archived, and the dialog warns you. Create them first in [Species and character types](Management-Species-and-Character-Types).
+
+Baseline talents need no prerequisites: a character always gets the baseline talents of its species and character type.
 
 ## Create a skill
 
@@ -70,6 +85,7 @@ Game flags tell the game what a skill unlocks. They come in pairs:
 
 - An **Access** flag (or a **Gives** flag) lets the character use that feature at all, for example **Access Hacking**.
 - An **Improves** flag raises the character's level in that feature, for example **Improves Hacking**. Each skill with the flag adds 1, and each extra purchase adds 1 more. It only counts if the character also has a skill with the matching **Access** flag.
+- **Gives Extra Talent** raises the character's talent limit by one, and each extra purchase by one more. It needs no access flag (see [How the talent limit works](Management-Species-and-Character-Types#how-the-talent-limit-works)).
 
 ### Card flags
 
