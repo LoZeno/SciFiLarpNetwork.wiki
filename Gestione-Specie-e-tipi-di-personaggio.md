@@ -42,6 +42,8 @@ Per cambiare una specie, selezionarla e fare clic su **Modifica**. La finestra �
 
 Un'abilità archiviata dopo averla aggiunta resta nell'elenco, ma una volta rimossa non si può aggiungerla di nuovo.
 
+Allo stesso modo, se un'abilità non è più ad acquisto multiplo dopo che le è stato dato un numero maggiore di 1, si può mantenere quel numero o abbassarlo, ma non aumentarlo.
+
 ## Creare un tipo di personaggio
 
 1. Fare clic su **Nuovo** sotto **Tipi di personaggio**.

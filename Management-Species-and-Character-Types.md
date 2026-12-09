@@ -42,6 +42,8 @@ To change a species, select it and click **Edit**. The dialog is the same, fille
 
 A skill that was archived after you added it stays on the list, but once you remove it you cannot add it again.
 
+Likewise, if a skill stopped being multi-purchase after you gave it a count above 1, you can keep that count or lower it, but not raise it.
+
 ## Create a character type
 
 1. Click **New** under **Character types**.
