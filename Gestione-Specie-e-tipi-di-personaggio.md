@@ -66,7 +66,7 @@ Si può creare una voce anche dalla finestra del personaggio: scrivere un nome n
 - Il limite viene dal **tipo di personaggio**. Un personaggio senza tipo di personaggio, o il cui tipo non ha un limite, non ha limite.
 - L'attitudine di base non conta nel limite.
 - Le abilità con l'indicatore di gioco **Concede attitudine extra** alzano il limite di uno per ogni acquisto, e le abilità di base con quell'indicatore di uno per ogni volta che la specie le dà (vedi [Indicatori di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco)).
-- Se si abbassa un limite, i personaggi mantengono le loro attitudini. La loro finestra **Attitudini e abilità** mostra un avviso, e non possono scegliere nuove attitudini finché non rientrano nel limite.
+- Se si abbassa un limite, i personaggi mantengono le loro attitudini. Lo stesso vale quando un'attitudine scelta smette di essere l'attitudine di base e inizia a contare. La loro finestra **Attitudini e abilità** mostra un avviso, e non possono scegliere nuove attitudini finché non rientrano nel limite.
 
 ## Come funzionano le abilità di base
 

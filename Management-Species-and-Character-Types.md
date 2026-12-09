@@ -66,7 +66,7 @@ You can also create an entry from the character dialog: type a new name in **Spe
 - The limit comes from the **character type**. A character with no character type, or whose type has no limit, has no limit.
 - The baseline talent does not count against the limit.
 - Skills with the game flag **Gives Extra Talent** raise the limit by one for each purchase, and baseline skills with that flag by one for each time the species gives them (see [Game flags](Management-Talents-and-Skills#game-flags)).
-- If you lower a limit, characters keep their talents. Their **Talents and skills** window shows a warning, and they cannot pick new talents until they are back within the limit.
+- If you lower a limit, characters keep their talents. The same goes when a picked talent stops being the baseline talent and starts to count. Their **Talents and skills** window shows a warning, and they cannot pick new talents until they are back within the limit.
 
 ## How baseline skills work
 
