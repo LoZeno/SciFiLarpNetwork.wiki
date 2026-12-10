@@ -21,6 +21,10 @@
 - [Card templates](Management-Card-Templates)
 - [Glossary](Glossary)
 
+**🇬🇧 Web app**
+
+- [Device registration](Web-Device-Registration)
+
 **🇮🇹 App di gestione**
 
 - [Panoramica](App-di-gestione)
@@ -41,3 +45,7 @@
 - [Condizioni](Gestione-Condizioni)
 - [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
 - [Glossario](Glossario)
+
+**🇮🇹 App web**
+
+- [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
