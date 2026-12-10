@@ -19,11 +19,12 @@
 - [Datapads](Management-Datapads)
 - [Conditions](Management-Conditions)
 - [Card templates](Management-Card-Templates)
-- [Glossary](Glossary)
 
 **🇬🇧 Web app**
 
 - [Device registration](Web-Device-Registration)
+
+**🇬🇧 [Glossary](Glossary)**
 
 **🇮🇹 App di gestione**
 
@@ -44,8 +45,9 @@
 - [Datapad](Gestione-Datapad)
 - [Condizioni](Gestione-Condizioni)
 - [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
-- [Glossario](Glossario)
 
 **🇮🇹 App web**
 
 - [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+
+**🇮🇹 [Glossario](Glossario)**
