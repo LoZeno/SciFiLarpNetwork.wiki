@@ -49,6 +49,7 @@ A [disabled](Management-Networks#disable-or-enable-a-network) network stays on t
 
 ## Good to know
 
+- **Never let the browser save the administrator password on a device.** Players use these browsers. If the browser offers to save it, say no. On venue terminals, turn off password saving in the browser settings.
 - The registration is stored in the browser as a cookie. It lasts 400 days and renews every time the device is used. Clearing the browser's cookies or data, or using a private window or another browser, removes the registration: register the device again, with a new name.
 - If someone else changes the same device at the same time, the screen says so, keeps your choice and reloads: click **Save** again.
 - If the device's registration was removed, the screen says **This device's registration was removed. Register it again.**

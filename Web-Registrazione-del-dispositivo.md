@@ -49,6 +49,7 @@ Una rete [disattivata](Gestione-Reti#disattivare-o-attivare-una-rete) resta nell
 
 ## Da sapere
 
+- **Non lasciare mai che il browser salvi la password dell'amministratore su un dispositivo.** I giocatori usano questi browser. Se il browser propone di salvarla, rifiutare. Sui terminali dell'evento, disattivare il salvataggio delle password nelle impostazioni del browser.
 - La registrazione è salvata nel browser come cookie. Dura 400 giorni e si rinnova ogni volta che il dispositivo viene usato. Cancellare i cookie o i dati del browser, oppure usare una finestra privata o un altro browser, toglie la registrazione: registrare di nuovo il dispositivo, con un nuovo nome.
 - Se qualcun altro cambia lo stesso dispositivo nello stesso momento, la schermata lo dice, mantiene la scelta e ricarica: fare di nuovo clic su **Salva**.
 - Se la registrazione del dispositivo è stata rimossa, la schermata mostra **La registrazione di questo dispositivo è stata rimossa. Registralo di nuovo.**
