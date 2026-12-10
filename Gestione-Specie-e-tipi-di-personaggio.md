@@ -31,6 +31,7 @@ I lettori vedono entrambi gli elenchi ma non hanno pulsanti.
 3. Aggiungere le eventuali abilità di base: scegliere un'abilità nell'elenco in basso e fare clic su **Aggiungi abilità**. Sono proposte solo le abilità non archiviate.
    - Il numero accanto a un'abilità indica quante volte la specie la dà. Solo un'abilità acquistabile più volte può essere data più volte (da 1 a 99); per le altre resta 1.
    - **Rimuovi** toglie un'abilità dall'elenco.
+   - Un elenco lungo scorre, e la finestra si può ridimensionare. **Salva** e **Annulla** restano sempre in basso.
 
    ![La finestra Nuova specie](images/it/species-2-new.png)
 

@@ -31,6 +31,7 @@ Readers see both lists but have no buttons.
 3. Add the baseline skills, if any: choose a skill in the list at the bottom and click **Add skill**. Only skills that are not archived are offered.
    - The number next to a skill is how many times the species gives it. Only a skill that can be bought more than once can be given more than once (1 to 99); for the others it stays at 1.
    - **Remove** takes a skill off the list.
+   - A long list scrolls, and you can resize the dialog. **Save** and **Cancel** always stay at the bottom.
 
    ![The New species dialog](images/en/species-2-new.png)
 
