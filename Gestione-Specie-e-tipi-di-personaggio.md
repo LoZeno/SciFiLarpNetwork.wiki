@@ -2,7 +2,7 @@
 
 # Specie e tipi di personaggio
 
-Ogni personaggio può avere una **specie** (per esempio "Vulcaniano") e un **tipo di personaggio** (per esempio "Pilota di astronave"). Qui si gestiscono entrambi gli elenchi.
+Ogni personaggio può avere una **specie** (per esempio "Vulcaniano") e un **tipo di personaggio** (per esempio "Pilota di astronave" o "Contrabbandiere", o categorie più ampie come "Biologico" e "Droide"). Qui si gestiscono entrambi gli elenchi.
 
 - Una **specie** può dare **abilità di base**: abilità che ogni personaggio di quella specie riceve gratis, per esempio "Pensiero logico".
 - Un **tipo di personaggio** può indicare un **limite di attitudini** (quante attitudini un personaggio può scegliere) e un'**attitudine di base** (un'attitudine che ogni personaggio di quel tipo riceve gratis).
