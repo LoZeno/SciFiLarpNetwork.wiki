@@ -58,6 +58,12 @@ Il codice che i giocatori digitano per aprire un datapad senza scansionare il su
 
 Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi)
 
+### Codice di registrazione
+
+Un codice di 8 caratteri, come `ABCD-EFGH`, che un [amministratore](#amministratore) genera nell'app di gestione per registrare un [dispositivo](#dispositivo) con le [reti](#rete) scelte. Funziona una sola volta, dura 10 minuti, e viene mostrato solo quando è generato.
+
+Vedi: [Dispositivi registrati](Gestione-Dispositivi-registrati#registrare-un-nuovo-dispositivo) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+
 ### Componente
 
 Un oggetto di cui è fatto un altro oggetto, con una quantità. Per esempio, una pistola fatta di una cella di energia e due bobine di focalizzazione.
@@ -90,9 +96,9 @@ Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Notizie](Gestione-Notizi
 
 ### Dispositivo
 
-Un browser su un computer, un tablet o un telefono che i giocatori usano sul luogo dell'evento. Un [amministratore](#amministratore) lo registra con un nome e le [reti](#rete) che apre. Un dispositivo apre solo le reti attive del suo elenco.
+Un browser su un computer, un tablet o un telefono che i giocatori usano sul luogo dell'evento. Si registra con un nome e un [codice di registrazione](#codice-di-registrazione), che decide le [reti](#rete) che apre. Un dispositivo apre solo le reti attive del suo elenco.
 
-Vedi: [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+Vedi: [Registrazione del dispositivo](Web-Registrazione-del-dispositivo) · [Dispositivi registrati](Gestione-Dispositivi-registrati)
 
 ### Evento
 
@@ -254,7 +260,7 @@ Vedi: [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità) · [Sostanze](Gestio
 
 Una rete informatica di gioco della propria ambientazione, per esempio una per ogni governo o fazione. Ha un nome, un tema e un codice che non cambia mai.
 
-Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo) · [Dispositivi registrati](Gestione-Dispositivi-registrati)
 
 ### Rete di gruppo
 

@@ -90,9 +90,9 @@ See: [Networks](Management-Networks#choose-the-default-network) · [Players and 
 
 ### Device
 
-A browser on a computer, tablet or phone that players use at the venue. An [administrator](#administrator) registers it with a name and the [networks](#network) it opens. A device opens only the enabled networks on its list.
+A browser on a computer, tablet or phone that players use at the venue. It is registered with a name and a [registration code](#registration-code), which sets the [networks](#network) it opens. A device opens only the enabled networks on its list.
 
-See: [Device registration](Web-Device-Registration)
+See: [Device registration](Web-Device-Registration) · [Registered devices](Management-Registered-Devices)
 
 ### Encryption level
 
@@ -200,7 +200,7 @@ See: [Messages](Management-Messages)
 
 An in-game computer network of your setting, for example one for each government or faction. It has a name, a theme and a code that never changes.
 
-See: [Networks](Management-Networks) · [News](Management-News) · [Device registration](Web-Device-Registration)
+See: [Networks](Management-Networks) · [News](Management-News) · [Device registration](Web-Device-Registration) · [Registered devices](Management-Registered-Devices)
 
 ### News story
 
@@ -267,6 +267,12 @@ See: [Management app](Management-App#administrators-and-readers) · [Administrat
 The ingredients, with their quantities, that make a medicine, a toxin or a drug.
 
 See: [Substances](Management-Substances#create-a-substance)
+
+### Registration code
+
+An 8-character code, such as `ABCD-EFGH`, that an [administrator](#administrator) issues in the Management app to register one [device](#device) for chosen [networks](#network). It works once, lasts 10 minutes, and is shown only when it is issued.
+
+See: [Registered devices](Management-Registered-Devices#register-a-new-device) · [Device registration](Web-Device-Registration)
 
 ### Skill
 
