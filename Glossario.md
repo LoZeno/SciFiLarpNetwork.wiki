@@ -88,6 +88,12 @@ Quanto è difficile hackerare nel gioco un datapad o una notizia. Per un datapad
 
 Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Notizie](Gestione-Notizie#scrivere-una-nuova-notizia)
 
+### Dispositivo
+
+Un browser su un computer, un tablet o un telefono che i giocatori usano sul luogo dell'evento. Un [amministratore](#amministratore) lo registra con un nome e le [reti](#rete) che apre. Un dispositivo apre solo le reti attive del suo elenco.
+
+Vedi: [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+
 ### Evento
 
 Un raduno LARP, per esempio un fine settimana, fatto di [giorni](#giorno-dellevento). Quando si chiude l'evento, i personaggi iscritti ricevono i loro punti esperienza.
@@ -248,7 +254,7 @@ Vedi: [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità) · [Sostanze](Gestio
 
 Una rete informatica di gioco della propria ambientazione, per esempio una per ogni governo o fazione. Ha un nome, un tema e un codice che non cambia mai.
 
-Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie)
+Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
 
 ### Rete di gruppo
 

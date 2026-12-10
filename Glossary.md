@@ -88,6 +88,12 @@ The network that every [PC](#pc) always has, and every [NPC](#npc) unless it was
 
 See: [Networks](Management-Networks#choose-the-default-network) · [Players and Characters](Management-Players-and-Characters#add-a-character)
 
+### Device
+
+A browser on a computer, tablet or phone that players use at the venue. An [administrator](#administrator) registers it with a name and the [networks](#network) it opens. A device opens only the enabled networks on its list.
+
+See: [Device registration](Web-Device-Registration)
+
 ### Encryption level
 
 The protection level of a folder or file in a datapad. A level higher than the level of what contains it makes the folder or file a [gate](#gate).
@@ -194,7 +200,7 @@ See: [Messages](Management-Messages)
 
 An in-game computer network of your setting, for example one for each government or faction. It has a name, a theme and a code that never changes.
 
-See: [Networks](Management-Networks) · [News](Management-News)
+See: [Networks](Management-Networks) · [News](Management-News) · [Device registration](Web-Device-Registration)
 
 ### News story
 
