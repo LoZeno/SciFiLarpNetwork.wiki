@@ -25,6 +25,7 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | [Attitudini e abilità](Gestione-Attitudini-e-abilita) | Le abilità che i personaggi possono apprendere, raggruppate in attitudini |
 | [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio) | Le specie dei personaggi, con le loro abilità di base, e i tipi di personaggio, con i loro limiti di attitudini e attitudini di base |
 | [Reti](Gestione-Reti) | Le reti di gioco (per esempio una per fazione o governo) |
+| [Dispositivi registrati](Gestione-Dispositivi-registrati) | I browser che i giocatori usano sul luogo dell'evento, le reti che ognuno apre, e i codici che registrano quelli nuovi |
 | [Eventi](Gestione-Eventi) | Giorni dell'evento, personaggi iscritti e punti esperienza |
 | [Stampe eventi](Gestione-Stampe-eventi) | Tutto ciò che va stampato per un evento, in un colpo solo |
 | [Messaggi](Gestione-Messaggi) | Leggere e inviare messaggi di gioco tra personaggi |
@@ -44,14 +45,15 @@ Alcuni dati hanno bisogno di altri dati prima. Per esempio, un personaggio può 
 1. [Accedere](Gestione-Accesso) e connettersi.
 2. Aggiungere gli altri organizzatori in [Account amministratore](Gestione-Account-amministratore).
 3. Creare le [Reti](Gestione-Reti) e scegliere quella predefinita. I personaggi appartengono sempre alla rete predefinita.
-4. Creare attitudini e abilità in [Attitudini e abilità](Gestione-Attitudini-e-abilita).
-5. Creare le specie, con le loro abilità di base, e i tipi di personaggio, con i loro limiti di attitudini e attitudini di base, in [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio). Poi aggiungere i prerequisiti di specie e di tipo di personaggio alle attitudini che li richiedono.
-6. Creare i giocatori e i loro personaggi in [Giocatori e personaggi](Gestione-Giocatori-e-personaggi). Poi dare a ogni personaggio attitudini e abilità.
-7. Creare le [Condizioni](Gestione-Condizioni) e assegnarle ai personaggi.
-8. Creare gli [Eventi](Gestione-Eventi), aggiungere i giorni e iscrivere i personaggi.
-9. Preparare i contenuti di gioco: [Messaggi](Gestione-Messaggi), [Notizie](Gestione-Notizie), [Oggetti](Gestione-Oggetti), [Sostanze](Gestione-Sostanze) e [Datapad](Gestione-Datapad). Le immagini vanno nella [Libreria multimediale](Gestione-Libreria-multimediale).
-10. Se si vuole una grafica propria per i cartellini, cambiarla in [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).
-11. Prima dell'evento, stampare tutto da [Stampe eventi](Gestione-Stampe-eventi).
+4. Registrare i dispositivi che i giocatori useranno, con i codici di [Dispositivi registrati](Gestione-Dispositivi-registrati).
+5. Creare attitudini e abilità in [Attitudini e abilità](Gestione-Attitudini-e-abilita).
+6. Creare le specie, con le loro abilità di base, e i tipi di personaggio, con i loro limiti di attitudini e attitudini di base, in [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio). Poi aggiungere i prerequisiti di specie e di tipo di personaggio alle attitudini che li richiedono.
+7. Creare i giocatori e i loro personaggi in [Giocatori e personaggi](Gestione-Giocatori-e-personaggi). Poi dare a ogni personaggio attitudini e abilità.
+8. Creare le [Condizioni](Gestione-Condizioni) e assegnarle ai personaggi.
+9. Creare gli [Eventi](Gestione-Eventi), aggiungere i giorni e iscrivere i personaggi.
+10. Preparare i contenuti di gioco: [Messaggi](Gestione-Messaggi), [Notizie](Gestione-Notizie), [Oggetti](Gestione-Oggetti), [Sostanze](Gestione-Sostanze) e [Datapad](Gestione-Datapad). Le immagini vanno nella [Libreria multimediale](Gestione-Libreria-multimediale).
+11. Se si vuole una grafica propria per i cartellini, cambiarla in [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).
+12. Prima dell'evento, stampare tutto da [Stampe eventi](Gestione-Stampe-eventi).
 
 ## Amministratori e lettori
 

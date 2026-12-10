@@ -25,6 +25,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [Talents and skills](Management-Talents-and-Skills) | The skills characters can learn, grouped into talents |
 | [Species and character types](Management-Species-and-Character-Types) | The species of characters, with their baseline skills, and the character types, with their talent limits and baseline talents |
 | [Networks](Management-Networks) | The in-game networks (for example, one per faction or government) |
+| [Registered devices](Management-Registered-Devices) | The browsers players use at the venue, the networks each one opens, and the codes that register new ones |
 | [Events](Management-Events) | Event days, registered characters and experience points |
 | [Event printing](Management-Event-Printing) | Everything to print for one event, in one go |
 | [Messages](Management-Messages) | Read and send in-game messages between characters |
@@ -44,14 +45,15 @@ Some data needs other data first. For example, a character can only buy a skill 
 1. [Sign in](Management-Sign-In) and connect.
 2. Add the other organisers in [Administrator accounts](Management-Administrator-Accounts).
 3. Create the [Networks](Management-Networks) and choose the default one. Characters always belong to the default network.
-4. Create the talents and skills in [Talents and skills](Management-Talents-and-Skills).
-5. Create the species, with their baseline skills, and the character types, with their talent limits and baseline talents, in [Species and character types](Management-Species-and-Character-Types). Then add the species and character type prerequisites to the talents that need them.
-6. Create the players and their characters in [Players and Characters](Management-Players-and-Characters). Then give each character talents and skills.
-7. Create the [Conditions](Management-Conditions) and give them to characters.
-8. Create the [Events](Management-Events), add their days and register the characters.
-9. Prepare the game content: [Messages](Management-Messages), [News](Management-News), [Items](Management-Items), [Substances](Management-Substances) and [Datapads](Management-Datapads). Pictures go in the [Media library](Management-Media-Library).
-10. If you want your own card design, change it in [Card templates](Management-Card-Templates).
-11. Before the event, print everything from [Event printing](Management-Event-Printing).
+4. Register the devices players will use, with codes from [Registered devices](Management-Registered-Devices).
+5. Create the talents and skills in [Talents and skills](Management-Talents-and-Skills).
+6. Create the species, with their baseline skills, and the character types, with their talent limits and baseline talents, in [Species and character types](Management-Species-and-Character-Types). Then add the species and character type prerequisites to the talents that need them.
+7. Create the players and their characters in [Players and Characters](Management-Players-and-Characters). Then give each character talents and skills.
+8. Create the [Conditions](Management-Conditions) and give them to characters.
+9. Create the [Events](Management-Events), add their days and register the characters.
+10. Prepare the game content: [Messages](Management-Messages), [News](Management-News), [Items](Management-Items), [Substances](Management-Substances) and [Datapads](Management-Datapads). Pictures go in the [Media library](Management-Media-Library).
+11. If you want your own card design, change it in [Card templates](Management-Card-Templates).
+12. Before the event, print everything from [Event printing](Management-Event-Printing).
 
 ## Administrators and readers
 
