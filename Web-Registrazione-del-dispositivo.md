@@ -2,56 +2,52 @@
 
 # Registrazione del dispositivo
 
-I giocatori usano l'app web sui **dispositivi** preparati sul luogo dell'evento: computer, tablet e telefoni, in un browser. Prima che un browser possa mostrare l'app web, un amministratore deve **registrarlo** come dispositivo e scegliere quali [reti](Gestione-Reti) apre. Un dispositivo apre solo le reti del suo elenco, così il terminale di una fazione non può mostrare la rete di un'altra fazione.
+I giocatori usano l'app web sui **dispositivi** preparati sul luogo dell'evento: computer, tablet e telefoni, in un browser. Prima che un browser possa mostrare l'app web, deve essere **registrato** come dispositivo con un **codice di registrazione**. Il codice decide quali [reti](Gestione-Reti) apre il dispositivo. Un dispositivo apre solo le reti del suo elenco, così il terminale di una fazione non può mostrare la rete di un'altra fazione.
 
 Ogni pagina dell'app web controlla prima il dispositivo. Un browser non registrato va direttamente alla schermata **Registra questo dispositivo**.
 
 ## Registrare un dispositivo
 
-1. Aprire l'app web nel browser del dispositivo. Si apre la schermata **Registra questo dispositivo**.
-2. Un amministratore inserisce **Account amministratore** e **Password** e fa clic su **Accedi**. Solo gli [amministratori](Glossario#amministratore) possono registrare i dispositivi: un [lettore](Glossario#lettore) viene rifiutato e disconnesso subito.
+1. Nell'app di gestione, un [amministratore](Glossario#amministratore) genera un codice di registrazione con le reti che il dispositivo deve aprire. Vedere [Dispositivi registrati](Gestione-Dispositivi-registrati#registrare-un-nuovo-dispositivo).
+2. Aprire l'app web nel browser del dispositivo. Si apre la schermata **Registra questo dispositivo**.
+3. Inserire il **Codice di registrazione**, per esempio `UWT4-SYJB`. Maiuscole o minuscole, spazi e trattini non contano.
+4. Inserire il **Nome del dispositivo**: da 1 a 64 caratteri, per esempio `Chiosco dell'hangar`. Ogni dispositivo deve avere un nome diverso. Il nome non si può cambiare in seguito.
 
-   ![L'amministratore accede](images/it/device-registration-1-sign-in.png)
+   ![Il codice di registrazione e il nome del dispositivo](images/it/device-registration-1-code.png)
 
-3. Inserire il **Nome del dispositivo**: da 1 a 64 caratteri, per esempio `Terminale della stiva`. Ogni dispositivo deve avere un nome diverso. Il nome non si può cambiare in seguito.
-4. Fare clic sulle reti che il dispositivo apre. Una rete selezionata ha un segno di spunta e un bordo bianco spesso; le altre sono attenuate. Per un nuovo dispositivo la [rete predefinita](Glossario#rete-predefinita) è già selezionata. Ogni pulsante ha i colori del tema della sua rete.
-
-   ![Il nome del dispositivo e due reti selezionate](images/it/device-registration-2-form.png)
-
-5. Fare clic su **Registra**. **Registra** resta disattivato finché il dispositivo non ha un nome e almeno una rete.
-6. La schermata mostra **Dispositivo registrato.** e disconnette l'amministratore. Fare clic su **Continua** per aprire l'app web.
+5. Fare clic su **Registra**. **Registra** resta disattivato finché i due campi non sono compilati.
+6. La schermata mostra **Dispositivo registrato.** Fare clic su **Continua** per aprire l'app web.
 
    ![Il dispositivo è registrato](images/it/device-registration-3-registered.png)
 
-**Annulla** disconnette l'amministratore e torna all'accesso.
+Sul dispositivo non si digita mai un account o una password di amministratore.
 
-### Quali reti scegliere
+### Quando il codice viene rifiutato
 
-Sotto le reti la schermata dà questo consiglio:
+La schermata dice il motivo, sopra il modulo:
 
-- Tutti i **terminali pubblici** devono avere la rete predefinita.
-- I **dispositivi interni** di un gruppo devono avere solo la rete del gruppo.
-- I **dispositivi pubblici** di un gruppo devono avere la rete predefinita e quella del gruppo.
+![Un codice non valido](images/it/device-registration-2-wrong-code.png)
 
-Se non è impostata una rete predefinita, la schermata mostra **Non è impostata una rete predefinita.** Se nessuna rete è attiva, la schermata lo dice e non si può registrare il dispositivo: prima attivare una rete nell'app di gestione.
+| Messaggio | Cosa fare |
+| --- | --- |
+| **Questo codice di registrazione non è valido. Controllalo e riprova.** | Controllare che il codice non abbia errori di battitura. |
+| **Questo codice di registrazione è già stato usato o annullato. Chiedine uno nuovo a un amministratore.** | Chiedere un nuovo codice. |
+| **Questo codice di registrazione è scaduto. Chiedine uno nuovo a un amministratore.** | I codici durano 10 minuti. Chiedere un nuovo codice. |
+| **Troppi tentativi di registrazione da questo dispositivo. Attendi un minuto e riprova.** | Attendere un minuto. Un dispositivo può provare 10 codici al minuto. |
+| **Una rete selezionata non esiste più o è stata disattivata. Ricarica la schermata.** | Tutte le reti del codice sono state disattivate dopo che è stato generato. Chiedere un nuovo codice. |
 
-## Cambiare le reti di un dispositivo
+## Vedere un dispositivo registrato
 
-1. Aprire `/device-registration` nel browser di un dispositivo registrato, per esempio `http://il-tuo-server/device-registration`.
-2. Un amministratore accede. La schermata ora si chiama **Cambia le reti di questo dispositivo** e mostra il nome del dispositivo, che qui non si può cambiare.
-3. Fare clic sulle reti per selezionarle o deselezionarle, poi fare clic su **Salva**. La schermata mostra **Reti salvate.**
+Aprire `/device-registration` nel browser di un dispositivo registrato, per esempio `http://il-tuo-server/device-registration`. La schermata mostra il nome del dispositivo e le sue reti. Fare clic su **Continua** per aprire l'app web.
 
-![Le reti di un dispositivo registrato](images/it/device-registration-4-registered-device.png)
+![Un dispositivo registrato](images/it/device-registration-4-registered-device.png)
 
-**Annulla** disconnette l'amministratore e apre l'app web.
+Solo un amministratore può cambiare le reti di un dispositivo, nell'app di gestione: vedere [Cambiare le reti di un dispositivo](Gestione-Dispositivi-registrati#cambiare-le-reti-di-un-dispositivo).
 
 Una rete [disattivata](Gestione-Reti#disattivare-o-attivare-una-rete) resta nell'elenco del dispositivo, ma il dispositivo non la apre e la schermata non la mostra. Quando la rete viene riattivata, il dispositivo la apre di nuovo.
 
 ## Da sapere
 
-- **Non lasciare mai che il browser salvi la password dell'amministratore su un dispositivo.** I giocatori usano questi browser. Se il browser propone di salvarla, rifiutare. Sui terminali dell'evento, disattivare il salvataggio delle password nelle impostazioni del browser.
-- La registrazione è salvata nel browser come cookie. Dura 400 giorni e si rinnova ogni volta che il dispositivo viene usato. Cancellare i cookie o i dati del browser, oppure usare una finestra privata o un altro browser, toglie la registrazione: registrare di nuovo il dispositivo, con un nuovo nome.
-- Se qualcun altro cambia lo stesso dispositivo nello stesso momento, la schermata lo dice, mantiene la scelta e ricarica: fare di nuovo clic su **Salva**.
-- Se la registrazione del dispositivo è stata rimossa, la schermata mostra **La registrazione di questo dispositivo è stata rimossa. Registralo di nuovo.**
-- L'amministratore viene disconnesso dopo la registrazione, dopo **Annulla** e quando si lascia la schermata, così il dispositivo non resta mai con un amministratore connesso.
+- La registrazione è salvata nel browser come cookie. Dura 400 giorni e si rinnova ogni volta che il dispositivo viene usato. Cancellare i cookie o i dati del browser, oppure usare una finestra privata o un altro browser, toglie la registrazione: registrare di nuovo il dispositivo con un nuovo codice, e rimuovere quello vecchio in [Dispositivi registrati](Gestione-Dispositivi-registrati#annullare-la-registrazione-di-un-dispositivo).
+- Se la registrazione del dispositivo è stata rimossa nell'app di gestione, il dispositivo va registrato di nuovo con un nuovo codice.
 - Usare l'elenco **Lingua** in alto a destra per cambiare la lingua della schermata.
