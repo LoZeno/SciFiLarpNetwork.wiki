@@ -260,7 +260,7 @@ Vedi: [Oggetti](Gestione-Oggetti#tipi-di-oggetto-e-rarità) · [Sostanze](Gestio
 
 Una rete informatica di gioco della propria ambientazione, per esempio una per ogni governo o fazione. Ha un nome, un tema e un codice che non cambia mai.
 
-Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo) · [Dispositivi registrati](Gestione-Dispositivi-registrati)
+Vedi: [Reti](Gestione-Reti) · [Notizie](Gestione-Notizie) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo) · [Selezione della rete](Web-Selezione-della-rete) · [Dispositivi registrati](Gestione-Dispositivi-registrati)
 
 ### Rete di gruppo
 
@@ -285,6 +285,12 @@ Vedi: [Sostanze](Gestione-Sostanze#creare-una-sostanza)
 Uno dei quattro tipi fissi di sostanza: ingrediente, medicinale, tossina o droga. Il ruolo viene dal [tipo di sostanza](#tipo-di-sostanza) e decide se la sostanza ha una ricetta e su quale cartellino si stampa.
 
 Vedi: [Sostanze](Gestione-Sostanze#ruoli)
+
+### Selezione della rete
+
+La prima schermata dell'app web su un [dispositivo](#dispositivo) registrato. Mostra le [reti](#rete) attive del dispositivo, ognuna con il colore e l'immagine di sfondo del suo tema, così un giocatore può sceglierne una. Un dispositivo con una sola rete la salta.
+
+Vedi: [Selezione della rete](Web-Selezione-della-rete)
 
 ### Sostanza
 

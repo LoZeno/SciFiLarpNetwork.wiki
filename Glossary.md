@@ -200,7 +200,13 @@ See: [Messages](Management-Messages)
 
 An in-game computer network of your setting, for example one for each government or faction. It has a name, a theme and a code that never changes.
 
-See: [Networks](Management-Networks) · [News](Management-News) · [Device registration](Web-Device-Registration) · [Registered devices](Management-Registered-Devices)
+See: [Networks](Management-Networks) · [News](Management-News) · [Device registration](Web-Device-Registration) · [Network selection](Web-Network-Selection) · [Registered devices](Management-Registered-Devices)
+
+### Network selection
+
+The first screen of the web app on a registered [device](#device). It shows the device's enabled [networks](#network), each in its theme's colour and background picture, so a player can pick one. A device with only one network skips it.
+
+See: [Network selection](Web-Network-Selection)
 
 ### News story
 
