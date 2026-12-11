@@ -16,7 +16,7 @@ Every page of the web app first checks the device. A browser that is not registe
    ![The registration code and the device name](images/en/device-registration-1-code.png)
 
 5. Click **Register**. **Register** stays off until both fields are filled.
-6. The screen says **Device registered.** Click **Continue** to open the web app.
+6. The screen says **Device registered.** Click **Continue** to open [network selection](Web-Network-Selection).
 
    ![The device is registered](images/en/device-registration-3-registered.png)
 
@@ -38,7 +38,7 @@ The screen says why, above the form:
 
 ## See a registered device
 
-Open `/device-registration` in the browser of a registered device, for example `http://your-server/device-registration`. The screen shows the device's name and its networks. Click **Continue** to open the web app.
+Open `/device-registration` in the browser of a registered device, for example `http://your-server/device-registration`. The screen shows the device's name and its networks. Click **Continue** to open [network selection](Web-Network-Selection).
 
 ![A registered device](images/en/device-registration-4-registered-device.png)
 

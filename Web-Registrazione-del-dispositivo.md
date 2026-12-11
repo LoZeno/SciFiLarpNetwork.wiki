@@ -16,7 +16,7 @@ Ogni pagina dell'app web controlla prima il dispositivo. Un browser non registra
    ![Il codice di registrazione e il nome del dispositivo](images/it/device-registration-1-code.png)
 
 5. Fare clic su **Registra**. **Registra** resta disattivato finché i due campi non sono compilati.
-6. La schermata mostra **Dispositivo registrato.** Fare clic su **Continua** per aprire l'app web.
+6. La schermata mostra **Dispositivo registrato.** Fare clic su **Continua** per aprire la [selezione della rete](Web-Selezione-della-rete).
 
    ![Il dispositivo è registrato](images/it/device-registration-3-registered.png)
 
@@ -38,7 +38,7 @@ La schermata dice il motivo, sopra il modulo:
 
 ## Vedere un dispositivo registrato
 
-Aprire `/device-registration` nel browser di un dispositivo registrato, per esempio `http://il-tuo-server/device-registration`. La schermata mostra il nome del dispositivo e le sue reti. Fare clic su **Continua** per aprire l'app web.
+Aprire `/device-registration` nel browser di un dispositivo registrato, per esempio `http://il-tuo-server/device-registration`. La schermata mostra il nome del dispositivo e le sue reti. Fare clic su **Continua** per aprire la [selezione della rete](Web-Selezione-della-rete).
 
 ![Un dispositivo registrato](images/it/device-registration-4-registered-device.png)
 
