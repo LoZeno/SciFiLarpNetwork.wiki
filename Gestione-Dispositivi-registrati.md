@@ -48,7 +48,7 @@ Fare clic su **Annulla codice** accanto al codice. A un dispositivo che prova il
 
 ## Cambiare le reti di un dispositivo
 
-1. Fare clic su **Modifica reti** nella riga del dispositivo.
+1. Fare clic su **Modifica reti** sotto il dispositivo.
 2. Fare clic sulle reti per selezionarle o deselezionarle. Deve restarne selezionata almeno una.
 
    ![Il cambio delle reti di un dispositivo](images/it/devices-4-edit-networks.png)
@@ -59,7 +59,7 @@ La schermata del dispositivo mostra le nuove reti la prossima volta che si apre.
 
 ## Annullare la registrazione di un dispositivo
 
-1. Fare clic su **Annulla registrazione** nella riga del dispositivo.
+1. Fare clic su **Annulla registrazione** sotto il dispositivo.
 2. Confermare.
 
    ![La conferma dell'annullamento della registrazione](images/it/devices-5-unregister.png)

@@ -48,7 +48,7 @@ Click **Cancel code** beside it. A device that tries the code is told it was alr
 
 ## Change a device's networks
 
-1. Click **Edit networks** on the device's row.
+1. Click **Edit networks** under the device.
 2. Click networks to select or clear them. At least one must stay selected.
 
    ![Changing a device's networks](images/en/devices-4-edit-networks.png)
@@ -59,7 +59,7 @@ The device's own screen shows the new networks the next time it opens. A [disabl
 
 ## Unregister a device
 
-1. Click **Unregister** on the device's row.
+1. Click **Unregister** under the device.
 2. Confirm.
 
    ![Confirming that a device is unregistered](images/en/devices-5-unregister.png)
