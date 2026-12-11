@@ -21,6 +21,7 @@ C'è una riga per ogni tipo di cartellino:
 | **Cartellini degli ingredienti** | I cartellini delle [sostanze](Gestione-Sostanze#stampare-i-cartellini-delle-sostanze) con il ruolo di ingrediente. |
 | **Cartellini delle sostanze** | I cartellini di medicinali, tossine e droghe. |
 | **Cartellini dei datapad** | I cartellini dei [datapad](Gestione-Datapad#stampare-i-cartellini-dei-datapad). |
+| **Tessere di accesso** | Le [tessere di accesso alla rete](Gestione-Eventi#stampare-le-tessere-di-accesso) di un evento. |
 
 Accanto al nome, ogni riga indica **Predefinito**, oppure **Caricato da** un amministratore con data e ora. Ogni riga ha questi pulsanti:
 

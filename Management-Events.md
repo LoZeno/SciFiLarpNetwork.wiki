@@ -10,7 +10,7 @@ Before you create events, create the [players and characters](Management-Players
 
 ## The controls
 
-The screen has three columns.
+The screen has three columns, with the card buttons in a row underneath.
 
 ### Events (left)
 
@@ -42,7 +42,14 @@ The screen has three columns.
 | **Register character** | Registers a character for one or more days. |
 | **Unregister character** | Removes the selected character from the selected day, or from every day when **All days** is selected. |
 | **Change experience** | Adds or removes experience points for the selected character. |
+
+### Card buttons (bottom)
+
+| Control | What it does |
+| --- | --- |
 | **Preview cards** / **Export cards…** | Opens or saves the character cards of everyone in the participant list. Each card shows the first and last day the character is registered for. |
+| **Preview access cards** | Opens the [network access cards](#print-network-access-cards) of everyone in the participant list, with the sample code `XXXX-XXXX-XXXX`. Nothing changes. |
+| **Print access cards…** | Administrators only. Prints network access cards with new access codes for the characters you choose. |
 
 When an event is **closed**, a note at the top explains that it cannot change, and the change buttons are switched off.
 
@@ -117,3 +124,27 @@ If you reopen the event later, experience already given is marked **given** and 
 2. Click **Preview cards** or **Export cards…**.
 
 To print items, substances and datapads for the event, use [Event printing](Management-Event-Printing).
+
+## Print network access cards
+
+A **network access card** is an in-game identity card. A character uses it to sign in to its networks: its **access code** is printed as a QR code and as text. Each event needs new cards: a code works only on the days of its event, so a card from an earlier event is useless.
+
+![A network access card](images/en/events-10-access-card.png)
+
+The card shows the event, the character's number, title and name, the first and last day the character is registered for, and the access code. A preview shows `XXXX-XXXX-XXXX` instead of a real code.
+
+To print them (administrators only):
+
+1. Select the event, then **All days** or one day.
+2. Click **Print access cards…**. The window lists the characters of the participant list, all ticked.
+
+   ![The Print access cards window](images/en/events-9-access-cards.png)
+
+3. Untick the characters who do not need a card. **Select or clear all characters** ticks or clears them all.
+4. Click **Print** and choose where to save the PDF. Then the app makes the new codes and saves the cards. The status line says **Access cards saved.**
+
+**Printing makes new codes.** The access cards already printed for those characters at this event stop working at once. That is how you replace a lost or stolen card: print a new card for that character only. If you cancel the save window, nothing changes.
+
+Nobody can read an access code again after it is printed, not even an administrator. Keep the PDF safe until the cards are handed out.
+
+Access cards can be printed for open, closed and archived events. To change how the cards look, see [Card templates](Management-Card-Templates).

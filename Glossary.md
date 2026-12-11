@@ -6,9 +6,12 @@ The words you meet in this wiki and in the applications, in alphabetical order. 
 
 ### Access code
 
-The code players type to open a datapad without scanning its card: 6 to 16 letters and numbers. It is printed on the datapad card.
+Two kinds of code have this name:
 
-See: [Datapads](Management-Datapads#create-a-datapad) · [Event printing](Management-Event-Printing)
+- **Datapad access code:** the code players type to open a datapad without scanning its card: 6 to 16 letters and numbers. It is printed on the datapad card.
+- **Network access code:** the secret code on a [network access card](#network-access-card), for example `K7QM-3XRP-W9TD`. It belongs to one character at one event and works only on that event's days. Printing a new card for the character replaces it.
+
+See: [Datapads](Management-Datapads#create-a-datapad) · [Event printing](Management-Event-Printing) · [Events](Management-Events#print-network-access-cards)
 
 ### Administrator
 
@@ -201,6 +204,12 @@ See: [Messages](Management-Messages)
 An in-game computer network of your setting, for example one for each government or faction. It has a name, a theme and a code that never changes.
 
 See: [Networks](Management-Networks) · [News](Management-News) · [Device registration](Web-Device-Registration) · [Network selection](Web-Network-Selection) · [Registered devices](Management-Registered-Devices)
+
+### Network access card
+
+A printed in-game identity card that a character uses to sign in to its networks. It carries the character's [access code](#access-code) as a QR code and as text, and is valid only for one event. It is not the character card: the character card's [QR identifier](#qr-identifier) never signs anyone in.
+
+See: [Events](Management-Events#print-network-access-cards) · [Card templates](Management-Card-Templates)
 
 ### Network selection
 

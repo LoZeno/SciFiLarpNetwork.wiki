@@ -10,7 +10,7 @@ Prima di creare gli eventi, creare i [giocatori e personaggi](Gestione-Giocatori
 
 ## I controlli
 
-La schermata ha tre colonne.
+La schermata ha tre colonne, con i pulsanti dei cartellini in una riga sotto.
 
 ### Eventi (a sinistra)
 
@@ -42,7 +42,14 @@ La schermata ha tre colonne.
 | **Iscrivi personaggio** | Iscrive un personaggio a uno o più giorni. |
 | **Annulla iscrizione** | Toglie il personaggio selezionato dal giorno selezionato, o da tutti i giorni quando è selezionato **Tutti i giorni**. |
 | **Modifica esperienza** | Aggiunge o toglie punti esperienza al personaggio selezionato. |
+
+### Pulsanti dei cartellini (in basso)
+
+| Controllo | A cosa serve |
+| --- | --- |
 | **Anteprima cartellini** / **Esporta cartellini…** | Apre o salva i cartellini di tutti i personaggi dell'elenco dei partecipanti. Ogni cartellino mostra il primo e l'ultimo giorno a cui il personaggio è iscritto. |
+| **Anteprima tessere di accesso** | Apre le [tessere di accesso alla rete](#stampare-le-tessere-di-accesso) di tutti i personaggi dell'elenco dei partecipanti, con il codice di esempio `XXXX-XXXX-XXXX`. Non cambia nulla. |
+| **Stampa tessere di accesso…** | Solo per gli amministratori. Stampa le tessere di accesso alla rete con nuovi codici di accesso per i personaggi scelti. |
 
 Quando un evento è **chiuso**, una nota in alto spiega che non può cambiare, e i pulsanti di modifica sono disattivati.
 
@@ -117,3 +124,27 @@ Se in seguito si riapre l'evento, l'esperienza già data è indicata come **asse
 2. Fare clic su **Anteprima cartellini** o **Esporta cartellini…**.
 
 Per stampare oggetti, sostanze e datapad per l'evento, usare [Stampe eventi](Gestione-Stampe-eventi).
+
+## Stampare le tessere di accesso
+
+Una **tessera di accesso alla rete** è un documento d'identità del gioco. Un personaggio la usa per accedere alle sue reti: il suo **codice di accesso** è stampato come codice QR e come testo. Ogni evento ha bisogno di nuove tessere: un codice funziona solo nei giorni del suo evento, quindi una tessera di un evento precedente non serve più.
+
+![Una tessera di accesso alla rete](images/it/events-10-access-card.png)
+
+La tessera mostra l'evento, il numero, il titolo e il nome del personaggio, il primo e l'ultimo giorno a cui il personaggio è iscritto, e il codice di accesso. Un'anteprima mostra `XXXX-XXXX-XXXX` al posto di un codice vero.
+
+Per stamparle (solo amministratori):
+
+1. Selezionare l'evento, poi **Tutti i giorni** o un giorno.
+2. Fare clic su **Stampa tessere di accesso…**. La finestra elenca i personaggi dell'elenco dei partecipanti, tutti spuntati.
+
+   ![La finestra Stampa tessere di accesso](images/it/events-9-access-cards.png)
+
+3. Togliere la spunta ai personaggi che non hanno bisogno di una tessera. **Seleziona o deseleziona tutti i personaggi** li spunta o li deseleziona tutti.
+4. Fare clic su **Stampa** e scegliere dove salvare il PDF. Poi l'app crea i nuovi codici e salva le tessere. La riga di stato dice **Tessere di accesso salvate.**
+
+**La stampa crea nuovi codici.** Le tessere di accesso già stampate per quei personaggi a questo evento smettono subito di funzionare. È così che si sostituisce una tessera persa o rubata: si stampa una nuova tessera solo per quel personaggio. Se si annulla la finestra di salvataggio, non cambia nulla.
+
+Nessuno può rileggere un codice di accesso dopo la stampa, nemmeno un amministratore. Conservare il PDF al sicuro finché le tessere non sono consegnate.
+
+Le tessere di accesso si possono stampare per eventi aperti, chiusi e archiviati. Per cambiare l'aspetto delle tessere, vedere [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).

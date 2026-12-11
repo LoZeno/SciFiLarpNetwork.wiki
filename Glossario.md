@@ -54,9 +54,12 @@ Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#caselle)
 
 ### Codice di accesso
 
-Il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
+Due tipi di codice hanno questo nome:
 
-Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi)
+- **Codice di accesso del datapad:** il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
+- **Codice di accesso alla rete:** il codice segreto su una [tessera di accesso alla rete](#tessera-di-accesso-alla-rete), per esempio `K7QM-3XRP-W9TD`. Appartiene a un personaggio in un evento e funziona solo nei giorni di quell'evento. Stampare una nuova tessera per il personaggio lo sostituisce.
+
+Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso)
 
 ### Codice di registrazione
 
@@ -315,6 +318,12 @@ Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#statistiche-dei-p
 L'aspetto di una rete: uno fra sette, Blu, Rosso, Verde, Giallo, Ambra, Grigio o Viola. Ogni tema ha i propri colori e un'immagine di sfondo con un emblema. I giocatori vedono l'immagine del tema quando la rete non ha un'immagine di sfondo propria.
 
 Vedi: [Reti](Gestione-Reti#i-temi)
+
+### Tessera di accesso alla rete
+
+Un documento d'identità del gioco, stampato, che un personaggio usa per accedere alle sue reti. Riporta il [codice di accesso](#codice-di-accesso) del personaggio come codice QR e come testo, e vale per un solo evento. Non è il cartellino del personaggio: l'[identificativo QR](#identificativo-qr) del cartellino non fa mai accedere nessuno.
+
+Vedi: [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
 
 ### Tipo di oggetto
 

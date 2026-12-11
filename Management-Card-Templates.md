@@ -21,6 +21,7 @@ There is one row per kind of card:
 | **Ingredient cards** | The cards of [substances](Management-Substances#print-substance-cards) with the ingredient role. |
 | **Substance cards** | The cards of medicines, toxins and drugs. |
 | **Datapad cards** | The cards of [datapads](Management-Datapads#print-datapad-cards). |
+| **Access cards** | The [network access cards](Management-Events#print-network-access-cards) of an event. |
 
 Next to the name, each row says **Default**, or **Uploaded by** an administrator with the date and time. Each row has these buttons:
 
