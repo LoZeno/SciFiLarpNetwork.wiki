@@ -24,6 +24,7 @@
 **🇬🇧 Web app**
 
 - [Device registration](Web-Device-Registration)
+- [Network selection](Web-Network-Selection)
 
 **🇬🇧 [Glossary](Glossary)**
 
@@ -51,5 +52,6 @@
 **🇮🇹 App web**
 
 - [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+- [Selezione della rete](Web-Selezione-della-rete)
 
 **🇮🇹 [Glossario](Glossario)**

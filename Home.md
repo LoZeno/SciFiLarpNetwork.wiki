@@ -7,7 +7,7 @@ The system has three parts:
 | Part | Who uses it | State |
 | --- | --- | --- |
 | **Management app** (desktop) | Organisers and game masters | Version 1.0 ready |
-| **Web app** (browser) | Players, during the event | In progress: device registration is ready |
+| **Web app** (browser) | Players, during the event | In progress: device registration and network selection are ready |
 | **Backend** (server) | Both apps connect to it | Ready for the Management app |
 
 Installation guides will come when the web app and the installer are ready.
@@ -16,6 +16,7 @@ Installation guides will come when the web app and the installer are ready.
 
 - [Management app user guide](Management-App)
 - [Web app: device registration](Web-Device-Registration)
+- [Web app: network selection](Web-Network-Selection)
 - [Glossary](Glossary)
 
 ## Italiano
@@ -24,4 +25,5 @@ Sci-Fi LARP Network è una "rete intergalattica" per i giochi di ruolo dal vivo 
 
 - [Guida all'app di gestione](App-di-gestione)
 - [App web: registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+- [App web: selezione della rete](Web-Selezione-della-rete)
 - [Glossario](Glossario)
