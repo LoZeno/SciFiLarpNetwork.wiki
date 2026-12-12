@@ -13,11 +13,11 @@ Set up first: [Networks](Management-Networks) and [Device registration](Web-Devi
    ![The networks of a device](images/en/network-selection-1-networks.png)
 
 2. Click a network.
-3. The network's own screen opens, with its name on a bar in its colour, over its background picture.
+3. The network's sign-in screen opens, with its name on a bar in its colour, over its background picture.
 
-   ![The screen of one network](images/en/network-selection-2-sign-in.png)
+   ![The sign-in screen of one network](images/en/network-selection-2-sign-in.png)
 
-   Signing in is not ready yet, so the screen says **Sign-in is not ready yet.** Click **Choose another network** to go back to the list.
+   Sign a character in there: see [Network sign-in](Web-Network-Sign-In). Click **Choose another network** to go back to the list.
 
 ## What the screen shows
 
@@ -37,7 +37,7 @@ A device with **only one** network skips this screen and opens that network stra
 | Message | What to do |
 | --- | --- |
 | **This device has no open networks. Ask an organizer.** | Every network of the device is disabled. Enable one in [Networks](Management-Networks#disable-or-enable-a-network), or change the device's networks in [Registered devices](Management-Registered-Devices#change-a-devices-networks). **Open the registration screen** shows the device's name. |
-| **This device cannot open this network.** | The address names a network that is not on the device's list, or that was disabled. Click **Choose another network**. |
+| **Network not found** | The address names a network that is not on the device's list, or that was disabled. Click **Choose another network**. See [Network sign-in](Web-Network-Sign-In#network-not-found). |
 | An error with **Retry** | The server could not be reached. Click **Retry**. |
 
 A browser that is not registered goes to the **Register this device** screen instead.

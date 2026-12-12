@@ -13,11 +13,11 @@ Da preparare prima: [Reti](Gestione-Reti) e [Registrazione del dispositivo](Web-
    ![Le reti di un dispositivo](images/it/network-selection-1-networks.png)
 
 2. Fare clic su una rete.
-3. Si apre la schermata della rete, con il suo nome su una barra del suo colore, sopra la sua immagine di sfondo.
+3. Si apre la schermata di accesso della rete, con il suo nome su una barra del suo colore, sopra la sua immagine di sfondo.
 
-   ![La schermata di una rete](images/it/network-selection-2-sign-in.png)
+   ![La schermata di accesso di una rete](images/it/network-selection-2-sign-in.png)
 
-   L'accesso non è ancora pronto, quindi la schermata mostra **L'accesso non è ancora disponibile.** Fare clic su **Scegli un'altra rete** per tornare all'elenco.
+   Lì si fa accedere un personaggio: vedi [Accesso alla rete](Web-Accesso-alla-rete). Fare clic su **Scegli un'altra rete** per tornare all'elenco.
 
 ## Cosa mostra la schermata
 
@@ -37,7 +37,7 @@ Un dispositivo con **una sola** rete salta questa schermata e apre subito quella
 | Messaggio | Cosa fare |
 | --- | --- |
 | **Questo dispositivo non ha reti aperte. Chiedi a un organizzatore.** | Tutte le reti del dispositivo sono disattivate. Attivarne una in [Reti](Gestione-Reti#disattivare-o-attivare-una-rete), oppure cambiare le reti del dispositivo in [Dispositivi registrati](Gestione-Dispositivi-registrati#cambiare-le-reti-di-un-dispositivo). **Apri la schermata di registrazione** mostra il nome del dispositivo. |
-| **Questo dispositivo non può aprire questa rete.** | L'indirizzo indica una rete che non è nell'elenco del dispositivo, o che è stata disattivata. Fare clic su **Scegli un'altra rete**. |
+| **Rete non trovata** | L'indirizzo indica una rete che non è nell'elenco del dispositivo, o che è stata disattivata. Fare clic su **Scegli un'altra rete**. Vedi [Accesso alla rete](Web-Accesso-alla-rete#rete-non-trovata). |
 | Un errore con **Riprova** | Il server non è raggiungibile. Fare clic su **Riprova**. |
 
 Un browser non registrato va invece alla schermata **Registra questo dispositivo**.
