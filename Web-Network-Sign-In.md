@@ -1,0 +1,71 @@
+🇮🇹 [Versione italiana](Web-Accesso-alla-rete) · [Home](Home)
+
+# Network sign-in
+
+How a player signs a character in to one [network](Management-Networks) on a [registered device](Web-Device-Registration), with the access code of the character's [network access card](Management-Events#print-network-access-cards).
+
+Set up first: [Network selection](Web-Network-Selection), and for each character an [event](Management-Events) with today's [day](Management-Events#add-the-days), the character [registered](Management-Events#register-characters) for it, and a [printed access card](Management-Events#print-network-access-cards).
+
+## Sign in
+
+1. Open a network from [Network selection](Web-Network-Selection). Its sign-in screen opens.
+
+   ![The sign-in screen of a network](images/en/network-sign-in-1-screen.png)
+
+2. Type the code from the access card in **Access code**, for example `K7QM-3XRP-W9TD`. Upper or lower case, spaces and dashes do not matter. The field hides what you type.
+3. Click **Sign in**.
+4. The character's home opens, in the network's colours, with the character's title and name.
+
+   ![A signed-in character](images/en/network-sign-in-4-home.png)
+
+   The character home is not ready yet, so for now it says **The character home is not ready yet.**
+
+## Scan the access card
+
+1. Click **Scan access card**. The camera starts at once.
+
+   ![The access card scanner](images/en/network-sign-in-3-scanner.png)
+
+2. Hold the QR code of the access card in front of the camera. The character signs in as soon as the code is read; there is no button to click.
+
+If the camera does not start, close other apps that use it and check that the browser may use the camera. You can also pick a photo of the card with **Decode a QR code from an image on this device**, or type the code instead.
+
+## When the sign-in is refused
+
+![A refused sign-in](images/en/network-sign-in-2-refused.png)
+
+A refused sign-in shows **CREDENTIALS: INVALID** and the reason:
+
+| Reason | What to do |
+| --- | --- |
+| **This access code is not recognised.** | The code is mistyped, belongs to another event, or a newer card was printed for the character (the new card replaces the old code). Check the code, or [print a new card](Management-Events#print-network-access-cards). |
+| **This character or its player is not Active.** | The character is Retired, Dead or archived, or its player is inactive. See [Players and Characters](Management-Players-and-Characters). |
+| **This character is not registered for today's game day.** | The event has no day for today, or the character is not [registered](Management-Events#register-characters) for it. |
+| **This character cannot use this network.** | The character does not have this network. Change its [networks](Management-Players-and-Characters#networks-and-inboxes-of-a-character), or open another network. |
+| **Too many sign-in attempts from this device. Wait a minute and try again.** | Too many tries in a short time. Wait a minute. |
+
+## When the session ends
+
+![The session has ended](images/en/network-sign-in-5-session-ended.png)
+
+A character stays signed in until one of these happens:
+
+- the [game day](Glossary#game-day) ends (at 06:00 by default);
+- the sign-in screen of any network opens on the same device, for example with the browser's back button: a device has only one signed-in character at a time;
+- the network is disabled or taken off the device's list.
+
+The sign-in screen then says **Your session has ended. Sign in again.**
+
+Signing in on one device does not sign the character out of another device.
+
+## Network not found
+
+![A network that is not on the device](images/en/network-sign-in-6-not-found.png)
+
+**Network not found** means the address names a network that is not on this device's list, or that was disabled. Click **Choose another network**.
+
+## Good to know
+
+- The game day runs from 06:00 to 06:00, so a sign-in at 02:00 on Sunday still belongs to Saturday's game day. The server administrator can change the hour with the `Events:GameDayEndsAt` setting (for example `05:00`). The server's own clock and time zone decide.
+- An access code works only on the days of its event. A character with no card for today's event cannot sign in.
+- Use the **Language** list at the top right to change the language of the screen.

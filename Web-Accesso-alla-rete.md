@@ -1,0 +1,71 @@
+🇬🇧 [English version](Web-Network-Sign-In) · [Home](Home)
+
+# Accesso alla rete
+
+Come un giocatore fa accedere un personaggio a una [rete](Gestione-Reti) su un [dispositivo registrato](Web-Registrazione-del-dispositivo), con il codice di accesso della [tessera di accesso alla rete](Gestione-Eventi#stampare-le-tessere-di-accesso) del personaggio.
+
+Da preparare prima: [Selezione della rete](Web-Selezione-della-rete) e, per ogni personaggio, un [evento](Gestione-Eventi) con il [giorno](Gestione-Eventi#aggiungere-i-giorni) di oggi, il personaggio [iscritto](Gestione-Eventi#iscrivere-i-personaggi) a quel giorno e una [tessera di accesso stampata](Gestione-Eventi#stampare-le-tessere-di-accesso).
+
+## Accedere
+
+1. Aprire una rete da [Selezione della rete](Web-Selezione-della-rete). Si apre la sua schermata di accesso.
+
+   ![La schermata di accesso di una rete](images/it/network-sign-in-1-screen.png)
+
+2. Scrivere in **Codice di accesso** il codice della tessera, per esempio `K7QM-3XRP-W9TD`. Maiuscole, minuscole, spazi e trattini non contano. Il campo nasconde quello che si scrive.
+3. Fare clic su **Accedi**.
+4. Si apre la home del personaggio, nei colori della rete, con il titolo e il nome del personaggio.
+
+   ![Un personaggio che ha fatto l'accesso](images/it/network-sign-in-4-home.png)
+
+   La home del personaggio non è ancora pronta, quindi per ora mostra **La home del personaggio non è ancora disponibile.**
+
+## Scansionare la tessera di accesso
+
+1. Fare clic su **Scansiona tessera di accesso**. La fotocamera si avvia subito.
+
+   ![Lo scanner della tessera di accesso](images/it/network-sign-in-3-scanner.png)
+
+2. Tenere il codice QR della tessera davanti alla fotocamera. Il personaggio accede appena il codice viene letto; non c'è nessun pulsante da premere.
+
+Se la fotocamera non si avvia, chiudere le altre app che la usano e controllare che il browser abbia il permesso di usarla. Si può anche scegliere una foto della tessera con **Decodifica un codice QR da un'immagine presente sul dispositivo**, oppure scrivere il codice.
+
+## Quando l'accesso viene rifiutato
+
+![Un accesso rifiutato](images/it/network-sign-in-2-refused.png)
+
+Un accesso rifiutato mostra **CREDENZIALI: NON VALIDE** e il motivo:
+
+| Motivo | Cosa fare |
+| --- | --- |
+| **Questo codice di accesso non è riconosciuto.** | Il codice è scritto male, è di un altro evento, oppure è stata stampata una tessera più recente per il personaggio (la nuova tessera sostituisce il vecchio codice). Controllare il codice, o [stampare una nuova tessera](Gestione-Eventi#stampare-le-tessere-di-accesso). |
+| **Questo personaggio o il suo giocatore non è attivo.** | Il personaggio è Ritirato, Morto o archiviato, oppure il suo giocatore è inattivo. Vedi [Giocatori e personaggi](Gestione-Giocatori-e-personaggi). |
+| **Questo personaggio non è registrato per la giornata di gioco di oggi.** | L'evento non ha un giorno per oggi, oppure il personaggio non è [iscritto](Gestione-Eventi#iscrivere-i-personaggi) a quel giorno. |
+| **Questo personaggio non può usare questa rete.** | Il personaggio non ha questa rete. Cambiare le sue [reti](Gestione-Giocatori-e-personaggi#reti-e-caselle-di-un-personaggio), oppure aprire un'altra rete. |
+| **Troppi tentativi di accesso da questo dispositivo. Attendi un minuto e riprova.** | Troppi tentativi in poco tempo. Attendere un minuto. |
+
+## Quando la sessione termina
+
+![La sessione è terminata](images/it/network-sign-in-5-session-ended.png)
+
+Un personaggio resta collegato finché succede una di queste cose:
+
+- finisce la [giornata di gioco](Glossario#giornata-di-gioco) (alle 06:00, se non cambiata);
+- sullo stesso dispositivo si apre la schermata di accesso di una rete qualsiasi, per esempio con il pulsante Indietro del browser: un dispositivo ha un solo personaggio collegato alla volta;
+- la rete viene disattivata o tolta dall'elenco del dispositivo.
+
+La schermata di accesso mostra allora **La sessione è terminata. Accedi di nuovo.**
+
+Accedere su un dispositivo non scollega il personaggio da un altro dispositivo.
+
+## Rete non trovata
+
+![Una rete che non è sul dispositivo](images/it/network-sign-in-6-not-found.png)
+
+**Rete non trovata** significa che l'indirizzo indica una rete che non è nell'elenco di questo dispositivo, o che è stata disattivata. Fare clic su **Scegli un'altra rete**.
+
+## Da sapere
+
+- La giornata di gioco va dalle 06:00 alle 06:00, quindi un accesso alle 02:00 di domenica appartiene ancora alla giornata di sabato. L'amministratore del server può cambiare l'ora con l'impostazione `Events:GameDayEndsAt` (per esempio `05:00`). Decidono l'orologio e il fuso orario del server.
+- Un codice di accesso funziona solo nei giorni del suo evento. Un personaggio senza tessera per l'evento di oggi non può accedere.
+- Usare l'elenco **Lingua** in alto a destra per cambiare la lingua della schermata.
