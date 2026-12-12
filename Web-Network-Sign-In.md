@@ -52,7 +52,9 @@ A character stays signed in until one of these happens:
 
 - the [game day](Glossary#game-day) ends (at 06:00 by default);
 - the sign-in screen of any network opens on the same device, for example with the browser's back button: a device has only one signed-in character at a time;
-- the network is disabled or taken off the device's list.
+- the network is disabled or taken off the device's list;
+- the character loses the network, is Retired, Dead or archived, its player is made inactive, or it is unregistered from the game day;
+- a new [access card](Management-Events#print-network-access-cards) is printed for the character: this also signs out anyone using the old card.
 
 The sign-in screen then says **Your session has ended. Sign in again.**
 

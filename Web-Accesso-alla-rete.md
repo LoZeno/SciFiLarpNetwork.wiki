@@ -52,7 +52,9 @@ Un personaggio resta collegato finché succede una di queste cose:
 
 - finisce la [giornata di gioco](Glossario#giornata-di-gioco) (alle 06:00, se non cambiata);
 - sullo stesso dispositivo si apre la schermata di accesso di una rete qualsiasi, per esempio con il pulsante Indietro del browser: un dispositivo ha un solo personaggio collegato alla volta;
-- la rete viene disattivata o tolta dall'elenco del dispositivo.
+- la rete viene disattivata o tolta dall'elenco del dispositivo;
+- il personaggio perde la rete, diventa Ritirato, Morto o archiviato, il suo giocatore diventa inattivo, oppure viene tolto dalla giornata di gioco;
+- per il personaggio viene stampata una nuova [tessera di accesso](Gestione-Eventi#stampare-le-tessere-di-accesso): così viene scollegato anche chi usa la vecchia tessera.
 
 La schermata di accesso mostra allora **La sessione è terminata. Accedi di nuovo.**
 
