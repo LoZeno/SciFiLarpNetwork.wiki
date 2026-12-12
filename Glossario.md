@@ -16,6 +16,12 @@ Un'[abilità](#abilità) che un personaggio riceve gratis dalla sua [specie](#sp
 
 Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-funzionano-le-abilità-di-base) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
 
+### Accesso alla rete
+
+Far accedere un [personaggio](#personaggio) a una [rete](#rete) su un [dispositivo](#dispositivo), scrivendo o scansionando il [codice di accesso](#codice-di-accesso) della sua [tessera di accesso alla rete](#tessera-di-accesso-alla-rete). Funziona solo se il personaggio e il suo giocatore sono attivi, il personaggio è iscritto alla [giornata di gioco](#giornata-di-gioco) di oggi e ha la rete. Un dispositivo ha un solo personaggio collegato alla volta; l'accesso dura finché finisce la giornata di gioco o il dispositivo apre di nuovo una schermata di accesso.
+
+Vedi: [Accesso alla rete](Web-Accesso-alla-rete)
+
 ### Amministratore
 
 Un account che può vedere e modificare tutto nell'app di gestione, compresi gli altri account. C'è sempre almeno un amministratore.
@@ -59,7 +65,7 @@ Due tipi di codice hanno questo nome:
 - **Codice di accesso del datapad:** il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
 - **Codice di accesso alla rete:** il codice segreto su una [tessera di accesso alla rete](#tessera-di-accesso-alla-rete), per esempio `K7QM-3XRP-W9TD`. Appartiene a un personaggio in un evento e funziona solo nei giorni di quell'evento. Stampare una nuova tessera per il personaggio lo sostituisce.
 
-Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso)
+Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Accesso alla rete](Web-Accesso-alla-rete)
 
 ### Codice di registrazione
 
@@ -114,6 +120,12 @@ Vedi: [Eventi](Gestione-Eventi) · [Stampe eventi](Gestione-Stampe-eventi)
 Una persona reale che partecipa al gioco. Un giocatore può avere più personaggi.
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi)
+
+### Giornata di gioco
+
+Il giorno che l'[accesso alla rete](#accesso-alla-rete) considera come oggi. Va dalle 06:00 alle 06:00 della data successiva, quindi un accesso alle 02:00 di domenica appartiene al sabato. Un personaggio accede solo in una giornata di gioco che è uno dei [giorni](#giorno-dellevento) del suo evento, e il suo accesso termina quando finisce la giornata di gioco.
+
+Vedi: [Accesso alla rete](Web-Accesso-alla-rete#da-sapere)
 
 ### Giorno dell'evento
 
@@ -323,7 +335,7 @@ Vedi: [Reti](Gestione-Reti#i-temi)
 
 Un documento d'identità del gioco, stampato, che un personaggio usa per accedere alle sue reti. Riporta il [codice di accesso](#codice-di-accesso) del personaggio come codice QR e come testo, e vale per un solo evento. Non è il cartellino del personaggio: l'[identificativo QR](#identificativo-qr) del cartellino non fa mai accedere nessuno.
 
-Vedi: [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
+Vedi: [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Modelli dei cartellini](Gestione-Modelli-dei-cartellini) · [Accesso alla rete](Web-Accesso-alla-rete)
 
 ### Tipo di oggetto
 

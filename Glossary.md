@@ -11,7 +11,7 @@ Two kinds of code have this name:
 - **Datapad access code:** the code players type to open a datapad without scanning its card: 6 to 16 letters and numbers. It is printed on the datapad card.
 - **Network access code:** the secret code on a [network access card](#network-access-card), for example `K7QM-3XRP-W9TD`. It belongs to one character at one event and works only on that event's days. Printing a new card for the character replaces it.
 
-See: [Datapads](Management-Datapads#create-a-datapad) · [Event printing](Management-Event-Printing) · [Events](Management-Events#print-network-access-cards)
+See: [Datapads](Management-Datapads#create-a-datapad) · [Event printing](Management-Event-Printing) · [Events](Management-Events#print-network-access-cards) · [Network sign-in](Web-Network-Sign-In)
 
 ### Administrator
 
@@ -133,6 +133,12 @@ A character's experience points minus the cost of the skills it bought. A skill 
 
 See: [Players and Characters](Management-Players-and-Characters#talents-and-skills-of-a-character)
 
+### Game day
+
+The day that [network sign-in](#network-sign-in) counts as today. It runs from 06:00 to 06:00 of the next date, so a sign-in at 02:00 on Sunday belongs to Saturday. A character signs in only on a game day that is one of its event's [days](#event-day), and its sign-in ends when the game day ends.
+
+See: [Network sign-in](Web-Network-Sign-In#good-to-know)
+
 ### Game flag
 
 A fixed flag on a skill that unlocks a feature of the game for the character, for example **Access Hacking** or **Improves Hacking**.
@@ -209,13 +215,19 @@ See: [Networks](Management-Networks) · [News](Management-News) · [Device regis
 
 A printed in-game identity card that a character uses to sign in to its networks. It carries the character's [access code](#access-code) as a QR code and as text, and is valid only for one event. It is not the character card: the character card's [QR identifier](#qr-identifier) never signs anyone in.
 
-See: [Events](Management-Events#print-network-access-cards) · [Card templates](Management-Card-Templates)
+See: [Events](Management-Events#print-network-access-cards) · [Card templates](Management-Card-Templates) · [Network sign-in](Web-Network-Sign-In)
 
 ### Network selection
 
 The first screen of the web app on a registered [device](#device). It shows the device's enabled [networks](#network), each in its theme's colour and background picture, so a player can pick one. A device with only one network skips it.
 
 See: [Network selection](Web-Network-Selection)
+
+### Network sign-in
+
+Signing a [character](#character) in to one [network](#network) on a [device](#device), by typing or scanning the [access code](#access-code) of its [network access card](#network-access-card). It works only when the character and its player are Active, the character is registered for today's [game day](#game-day) and has the network. A device has one signed-in character at a time; the sign-in lasts until the game day ends or the device opens a sign-in screen again.
+
+See: [Network sign-in](Web-Network-Sign-In)
 
 ### News story
 
