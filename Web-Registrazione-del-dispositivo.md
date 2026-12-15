@@ -16,7 +16,7 @@ Ogni pagina dell'app web controlla prima il dispositivo. Un browser non registra
    ![Il codice di registrazione e il nome del dispositivo](images/it/device-registration-1-code.png)
 
 5. Fare clic su **Registra**. **Registra** resta disattivato finché i due campi non sono compilati.
-6. La schermata mostra **Dispositivo registrato.** Fare clic su **Continua** per aprire la [selezione della rete](Web-Selezione-della-rete).
+6. La schermata mostra **Fatto** e **Dispositivo registrato.** Fare clic su **Continua** per aprire la [selezione della rete](Web-Selezione-della-rete).
 
    ![Il dispositivo è registrato](images/it/device-registration-3-registered.png)
 
@@ -24,7 +24,7 @@ Sul dispositivo non si digita mai un account o una password di amministratore.
 
 ### Quando il codice viene rifiutato
 
-La schermata dice il motivo, sopra il modulo:
+La schermata mostra **Errore** e il motivo, sopra il modulo:
 
 ![Un codice non valido](images/it/device-registration-2-wrong-code.png)
 

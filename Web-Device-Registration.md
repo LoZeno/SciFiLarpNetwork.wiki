@@ -16,7 +16,7 @@ Every page of the web app first checks the device. A browser that is not registe
    ![The registration code and the device name](images/en/device-registration-1-code.png)
 
 5. Click **Register**. **Register** stays off until both fields are filled.
-6. The screen says **Device registered.** Click **Continue** to open [network selection](Web-Network-Selection).
+6. The screen shows **Done** and **Device registered.** Click **Continue** to open [network selection](Web-Network-Selection).
 
    ![The device is registered](images/en/device-registration-3-registered.png)
 
@@ -24,7 +24,7 @@ No administrator account or password is ever typed on the device.
 
 ### When the code is refused
 
-The screen says why, above the form:
+The screen shows **Error** and the reason, above the form:
 
 ![A code that is not valid](images/en/device-registration-2-wrong-code.png)
 
