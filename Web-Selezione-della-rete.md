@@ -34,6 +34,8 @@ Un dispositivo con **una sola** rete salta questa schermata e apre subito quella
 
 ![Un dispositivo senza reti aperte](images/it/network-selection-3-no-networks.png)
 
+Un problema mostra **Avviso** quando non c'è niente da aprire, oppure **Errore** quando qualcosa non ha funzionato, poi il messaggio:
+
 | Messaggio | Cosa fare |
 | --- | --- |
 | **Questo dispositivo non ha reti aperte. Chiedi a un organizzatore.** | Tutte le reti del dispositivo sono disattivate. Attivarne una in [Reti](Gestione-Reti#disattivare-o-attivare-una-rete), oppure cambiare le reti del dispositivo in [Dispositivi registrati](Gestione-Dispositivi-registrati#cambiare-le-reti-di-un-dispositivo). **Apri la schermata di registrazione** mostra il nome del dispositivo. |

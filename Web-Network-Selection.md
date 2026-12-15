@@ -34,6 +34,8 @@ A device with **only one** network skips this screen and opens that network stra
 
 ![A device with no open networks](images/en/network-selection-3-no-networks.png)
 
+A problem shows **Warning** when there is nothing to open, or **Error** when something failed, then the message:
+
 | Message | What to do |
 | --- | --- |
 | **This device has no open networks. Ask an organizer.** | Every network of the device is disabled. Enable one in [Networks](Management-Networks#disable-or-enable-a-network), or change the device's networks in [Registered devices](Management-Registered-Devices#change-a-devices-networks). **Open the registration screen** shows the device's name. |
