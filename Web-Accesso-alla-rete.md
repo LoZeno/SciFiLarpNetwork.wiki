@@ -42,7 +42,8 @@ Un accesso rifiutato mostra **CREDENZIALI: NON VALIDE** e il motivo:
 | **Questo personaggio o il suo giocatore non è attivo.** | Il personaggio è Ritirato, Morto o archiviato, oppure il suo giocatore è inattivo. Vedi [Giocatori e personaggi](Gestione-Giocatori-e-personaggi). |
 | **Questo personaggio non è registrato per la giornata di gioco di oggi.** | L'evento non ha un giorno per oggi, oppure il personaggio non è [iscritto](Gestione-Eventi#iscrivere-i-personaggi) a quel giorno. |
 | **Questo personaggio non può usare questa rete.** | Il personaggio non ha questa rete. Cambiare le sue [reti](Gestione-Giocatori-e-personaggi#reti-e-caselle-di-un-personaggio), oppure aprire un'altra rete. |
-| **Troppi tentativi di accesso da questo dispositivo. Attendi un minuto e riprova.** | Troppi tentativi in poco tempo. Attendere un minuto. |
+
+**Errore** con **Troppi tentativi di accesso da questo dispositivo. Attendi un minuto e riprova.** significa troppi tentativi in poco tempo. Attendere un minuto.
 
 ## Quando la sessione termina
 
@@ -56,7 +57,7 @@ Un personaggio resta collegato finché succede una di queste cose:
 - il personaggio perde la rete, diventa Ritirato, Morto o archiviato, il suo giocatore diventa inattivo, oppure viene tolto dalla giornata di gioco;
 - per il personaggio viene stampata una nuova [tessera di accesso](Gestione-Eventi#stampare-le-tessere-di-accesso): così viene scollegato anche chi usa la vecchia tessera.
 
-La schermata di accesso mostra allora **La sessione è terminata. Accedi di nuovo.**
+La schermata di accesso mostra allora **Avviso** e **La sessione è terminata. Accedi di nuovo.**
 
 Accedere su un dispositivo non scollega il personaggio da un altro dispositivo.
 
@@ -64,7 +65,7 @@ Accedere su un dispositivo non scollega il personaggio da un altro dispositivo.
 
 ![Una rete che non è sul dispositivo](images/it/network-sign-in-6-not-found.png)
 
-**Rete non trovata** significa che l'indirizzo indica una rete che non è nell'elenco di questo dispositivo, o che è stata disattivata. Fare clic su **Scegli un'altra rete**.
+**Errore** con **Rete non trovata** significa che l'indirizzo indica una rete che non è nell'elenco di questo dispositivo, o che è stata disattivata. Fare clic su **Scegli un'altra rete**.
 
 ## Da sapere
 

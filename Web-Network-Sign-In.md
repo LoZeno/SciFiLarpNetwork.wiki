@@ -42,7 +42,8 @@ A refused sign-in shows **CREDENTIALS: INVALID** and the reason:
 | **This character or its player is not Active.** | The character is Retired, Dead or archived, or its player is inactive. See [Players and Characters](Management-Players-and-Characters). |
 | **This character is not registered for today's game day.** | The event has no day for today, or the character is not [registered](Management-Events#register-characters) for it. |
 | **This character cannot use this network.** | The character does not have this network. Change its [networks](Management-Players-and-Characters#networks-and-inboxes-of-a-character), or open another network. |
-| **Too many sign-in attempts from this device. Wait a minute and try again.** | Too many tries in a short time. Wait a minute. |
+
+**Error** with **Too many sign-in attempts from this device. Wait a minute and try again.** means too many tries in a short time. Wait a minute.
 
 ## When the session ends
 
@@ -56,7 +57,7 @@ A character stays signed in until one of these happens:
 - the character loses the network, is Retired, Dead or archived, its player is made inactive, or it is unregistered from the game day;
 - a new [access card](Management-Events#print-network-access-cards) is printed for the character: this also signs out anyone using the old card.
 
-The sign-in screen then says **Your session has ended. Sign in again.**
+The sign-in screen then shows **Warning** and **Your session has ended. Sign in again.**
 
 Signing in on one device does not sign the character out of another device.
 
@@ -64,7 +65,7 @@ Signing in on one device does not sign the character out of another device.
 
 ![A network that is not on the device](images/en/network-sign-in-6-not-found.png)
 
-**Network not found** means the address names a network that is not on this device's list, or that was disabled. Click **Choose another network**.
+**Error** with **Network not found** means the address names a network that is not on this device's list, or that was disabled. Click **Choose another network**.
 
 ## Good to know
 
