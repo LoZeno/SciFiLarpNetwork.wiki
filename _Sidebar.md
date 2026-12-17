@@ -29,6 +29,7 @@
 - [Network sign-in](Web-Network-Sign-In)
 - [Sign-in credentials](Web-Sign-In-Credentials)
 - [Character home](Web-Character-Home)
+- [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
 
@@ -61,5 +62,6 @@
 - [Accesso alla rete](Web-Accesso-alla-rete)
 - [Credenziali di accesso](Web-Credenziali-di-accesso)
 - [Home del personaggio](Web-Home-del-personaggio)
+- [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**
