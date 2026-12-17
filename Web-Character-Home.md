@@ -1,0 +1,32 @@
+🇮🇹 [Versione italiana](Web-Home-del-personaggio) · [Back to the overview](Web-App)
+
+# Character home
+
+The first page of a signed-in character. It opens after the [network sign-in](Web-Network-Sign-In), in the colours of the network, and shows who is signed in and what the character can do.
+
+Set up first: [Network sign-in](Web-Network-Sign-In).
+
+![The home of a signed-in character](images/en/network-sign-in-4-home.png)
+
+## What the page shows
+
+| Part | What it is |
+| --- | --- |
+| The bar at the top | The name of the network, with [**Sign out**](Web-Network-Sign-In#sign-out) on the right |
+| The title of the panel | The character's title and name |
+| **Inbox address** | The character's [address](Glossary#inbox-address) on this network, to give to other players. It is missing when the character has no open inbox on this network. |
+| The features | One button for each feature the character can open |
+
+## Features
+
+The features of the web app are still being built, so for now the page says **No features are available yet.** They will appear here as they become ready.
+
+Some features will need a skill with a [game flag](Management-Talents-and-Skills#game-flags). A character without such a skill does not see the feature. The skills it bought and the baseline skills of its species both count, and so do archived skills it still has.
+
+After a change to the character's skills, open the page again to see its new features. The character does not have to sign in again.
+
+## Good to know
+
+- If the wrong name is shown, somebody else is still signed in on the device. Click **Sign out** and sign in again.
+- To change the inbox address, change the character's [inboxes](Management-Players-and-Characters#inboxes) in the Management app.
+- When the session has ended, the page goes back to the sign-in screen: see [When the session ends](Web-Network-Sign-In#when-the-session-ends).

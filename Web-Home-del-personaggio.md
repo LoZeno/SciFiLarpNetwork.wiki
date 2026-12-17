@@ -1,0 +1,32 @@
+🇬🇧 [English version](Web-Character-Home) · [Torna alla panoramica](App-web)
+
+# Home del personaggio
+
+La prima pagina di un personaggio che ha fatto l'accesso. Si apre dopo l'[accesso alla rete](Web-Accesso-alla-rete), nei colori della rete, e mostra chi è collegato e che cosa può fare il personaggio.
+
+Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
+
+![La home di un personaggio che ha fatto l'accesso](images/it/network-sign-in-4-home.png)
+
+## Che cosa mostra la pagina
+
+| Parte | Che cos'è |
+| --- | --- |
+| La barra in alto | Il nome della rete, con [**Esci**](Web-Accesso-alla-rete#uscire) a destra |
+| Il titolo del riquadro | Il titolo e il nome del personaggio |
+| **Indirizzo della casella** | L'[indirizzo](Glossario#indirizzo-della-casella) del personaggio su questa rete, da dare agli altri giocatori. Manca quando il personaggio non ha una casella aperta su questa rete. |
+| Le funzioni | Un pulsante per ogni funzione che il personaggio può aprire |
+
+## Funzioni
+
+Le funzioni dell'app web sono ancora in costruzione, quindi per ora la pagina dice **Nessuna funzione è ancora disponibile.** Compariranno qui man mano che saranno pronte.
+
+Alcune funzioni richiederanno un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione. Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
+
+Dopo una modifica alle abilità del personaggio, riaprire la pagina per vedere le nuove funzioni. Il personaggio non deve accedere di nuovo.
+
+## Da sapere
+
+- Se il nome mostrato è sbagliato, sul dispositivo è ancora collegato qualcun altro. Fare clic su **Esci** e accedere di nuovo.
+- Per cambiare l'indirizzo della casella, modificare le [caselle](Gestione-Giocatori-e-personaggi#caselle) del personaggio nell'app di gestione.
+- Quando la sessione è terminata, la pagina torna alla schermata di accesso: vedi [Quando la sessione termina](Web-Accesso-alla-rete#quando-la-sessione-termina).

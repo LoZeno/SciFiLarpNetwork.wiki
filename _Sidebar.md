@@ -28,6 +28,7 @@
 - [Network selection](Web-Network-Selection)
 - [Network sign-in](Web-Network-Sign-In)
 - [Sign-in credentials](Web-Sign-In-Credentials)
+- [Character home](Web-Character-Home)
 
 **🇬🇧 [Glossary](Glossary)**
 
@@ -59,5 +60,6 @@
 - [Selezione della rete](Web-Selezione-della-rete)
 - [Accesso alla rete](Web-Accesso-alla-rete)
 - [Credenziali di accesso](Web-Credenziali-di-accesso)
+- [Home del personaggio](Web-Home-del-personaggio)
 
 **🇮🇹 [Glossario](Glossario)**
