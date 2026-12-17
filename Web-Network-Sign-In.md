@@ -17,11 +17,9 @@ Set up first: [Network selection](Web-Network-Selection), and for each character
    ![The access card scanner](images/en/network-sign-in-3-scanner.png)
 
 3. Hold the QR code on the front of the access card up to the camera. The character signs in as soon as the code is read; there is no button to click.
-4. The character's home opens, in the network's colours, with the character's title and name.
+4. The [character home](Web-Character-Home) opens, in the network's colours, with the character's title and name.
 
    ![A signed-in character](images/en/network-sign-in-4-home.png)
-
-   The character home is not ready yet, so for now it says **The character home is not ready yet.**
 
 If the camera does not start, close other apps that use it and check that the browser may use the camera. You can also pick a photo of the card with **Decode a QR code from an image on this device**, or type the code instead.
 

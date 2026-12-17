@@ -17,11 +17,9 @@ Da preparare prima: [Selezione della rete](Web-Selezione-della-rete) e, per ogni
    ![Lo scanner della tessera di accesso](images/it/network-sign-in-3-scanner.png)
 
 3. Tenere davanti alla fotocamera il codice QR sul fronte della tessera. Il personaggio accede appena il codice viene letto; non c'è nessun pulsante da premere.
-4. Si apre la home del personaggio, nei colori della rete, con il titolo e il nome del personaggio.
+4. Si apre la [home del personaggio](Web-Home-del-personaggio), nei colori della rete, con il titolo e il nome del personaggio.
 
    ![Un personaggio che ha fatto l'accesso](images/it/network-sign-in-4-home.png)
-
-   La home del personaggio non è ancora pronta, quindi per ora mostra **La home del personaggio non è ancora disponibile.**
 
 Se la fotocamera non si avvia, chiudere le altre app che la usano e controllare che il browser abbia il permesso di usarla. Si può anche scegliere una foto della tessera con **Decodifica un codice QR da un'immagine presente sul dispositivo**, oppure digitare il codice.
 
