@@ -98,6 +98,8 @@ Un personaggio resta collegato finché succede una di queste cose:
 
 Tranne dopo l'uscita, la pagina del personaggio torna allora alla schermata di accesso, al più tardi quando la pagina viene riaperta o la sua scheda torna visibile. La schermata mostra **Avviso** e **La sessione è terminata. Accedi di nuovo.**
 
+Se il personaggio accede a un'altra rete in una seconda scheda, la prima scheda apre la home di quella rete quando torna visibile.
+
 Accedere o uscire su un dispositivo non scollega il personaggio da un altro dispositivo.
 
 ## Rete non trovata

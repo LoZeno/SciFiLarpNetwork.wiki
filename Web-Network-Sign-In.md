@@ -98,6 +98,8 @@ A character stays signed in until one of these happens:
 
 Except after signing out, the character's page then goes back to the sign-in screen, at the latest when the page is opened again or its tab is shown again. The screen shows **Warning** and **Your session has ended. Sign in again.**
 
+If the character signs in to another network in a second tab, the first tab opens the home of that network when it is shown again.
+
 Signing in or out on one device does not sign the character out of another device.
 
 ## Network not found
