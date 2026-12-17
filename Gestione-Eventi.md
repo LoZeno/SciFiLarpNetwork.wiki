@@ -147,6 +147,8 @@ Per stamparle (solo amministratori):
 
 **La stampa crea nuovi codici.** Le tessere di accesso già stampate per quei personaggi a questo evento smettono subito di funzionare. È così che si sostituisce una tessera persa o rubata: si stampa una nuova tessera solo per quel personaggio. Se si annulla la finestra di salvataggio, non cambia nulla.
 
+**Se la tessera è stata rubata, una nuova tessera non basta.** Il ladro può averla usata per creare un [nome utente e una password](Web-Credenziali-di-accesso#se-una-tessera-o-una-password-viene-rubata), che continuano a funzionare. Dopo aver stampato la nuova tessera, fare clic anche su [Rimuovi credenziali](Gestione-Giocatori-e-personaggi#rimuovere-le-credenziali-di-accesso) per il personaggio.
+
 Nessuno può rileggere un codice di accesso dopo la stampa, nemmeno un amministratore. Conservare il PDF al sicuro finché le tessere non sono consegnate.
 
 Le tessere di accesso si possono stampare per eventi aperti, chiusi e archiviati. Per cambiare l'aspetto delle tessere, vedere [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).

@@ -147,6 +147,8 @@ To print them (administrators only):
 
 **Printing makes new codes.** The access cards already printed for those characters at this event stop working at once. That is how you replace a lost or stolen card: print a new card for that character only. If you cancel the save window, nothing changes.
 
+**If a card was stolen, a new card is not enough.** The thief may have used it to create a [username and password](Web-Sign-In-Credentials#if-a-card-or-a-password-is-stolen), and those keep working. After printing the new card, also click [Remove credentials](Management-Players-and-Characters#remove-sign-in-credentials) for the character.
+
 Nobody can read an access code again after it is printed, not even an administrator. Keep the PDF safe until the cards are handed out.
 
 Access cards can be printed for open, closed and archived events. To change how the cards look, see [Card templates](Management-Card-Templates).
