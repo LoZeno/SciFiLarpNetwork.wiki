@@ -131,7 +131,9 @@ A **network access card** is an in-game identity card. A character uses it to si
 
 ![A network access card](images/en/events-10-access-card.png)
 
-The card shows the event, the character's number, title and name, the first and last day the character is registered for, and the access code. A preview shows `XXXX-XXXX-XXXX` instead of a real code.
+The front shows the QR code, the event, the character's number, title and name, and the first and last day the character is registered for. The back shows the access code as text, so nobody can read it while the player holds the QR code up to a camera. A preview shows `XXXX-XXXX-XXXX` instead of a real code.
+
+Each A4 page holds four cards, with the front on the left and the back on the right. Cut each row out whole and fold it in the middle.
 
 To print them (administrators only):
 

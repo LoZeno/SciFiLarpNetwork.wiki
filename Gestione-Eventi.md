@@ -131,7 +131,9 @@ Una **tessera di accesso alla rete** è un documento d'identità del gioco. Un p
 
 ![Una tessera di accesso alla rete](images/it/events-10-access-card.png)
 
-La tessera mostra l'evento, il numero, il titolo e il nome del personaggio, il primo e l'ultimo giorno a cui il personaggio è iscritto, e il codice di accesso. Un'anteprima mostra `XXXX-XXXX-XXXX` al posto di un codice vero.
+Il fronte mostra il codice QR, l'evento, il numero, il titolo e il nome del personaggio, e il primo e l'ultimo giorno a cui il personaggio è iscritto. Il retro mostra il codice di accesso come testo, così nessuno può leggerlo mentre il giocatore tiene il codice QR davanti a una fotocamera. Un'anteprima mostra `XXXX-XXXX-XXXX` al posto di un codice vero.
+
+Ogni pagina A4 contiene quattro tessere, con il fronte a sinistra e il retro a destra. Ritagliare ogni riga intera e piegarla a metà.
 
 Per stamparle (solo amministratori):
 
