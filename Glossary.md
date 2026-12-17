@@ -225,7 +225,7 @@ See: [Network selection](Web-Network-Selection)
 
 ### Network sign-in
 
-Signing a [character](#character) in to one [network](#network) on a [device](#device), by typing or scanning the [access code](#access-code) of its [network access card](#network-access-card). It works only when the character and its player are Active, the character is registered for today's [game day](#game-day) and has the network. A device has one signed-in character at a time; the sign-in lasts until the game day ends or the device opens a sign-in screen again.
+Signing a [character](#character) in to one [network](#network) on a [device](#device), by typing or scanning the [access code](#access-code) of its [network access card](#network-access-card), or with its [sign-in credentials](#sign-in-credentials). It works only when the character and its player are Active, the character is registered for today's [game day](#game-day) and has the network. A device has one signed-in character at a time; the sign-in lasts until the game day ends or the device opens a sign-in screen again.
 
 See: [Network sign-in](Web-Network-Sign-In)
 
@@ -300,6 +300,12 @@ See: [Substances](Management-Substances#create-a-substance)
 An 8-character code, such as `ABCD-EFGH`, that an [administrator](#administrator) issues in the Management app to register one [device](#device) for chosen [networks](#network). It works once, lasts 10 minutes, and is shown only when it is issued.
 
 See: [Registered devices](Management-Registered-Devices#register-a-new-device) · [Device registration](Web-Device-Registration)
+
+### Sign-in credentials
+
+A username and password that a [character](#character) creates with its [access code](#access-code), to [sign in](#network-sign-in) without scanning its card. A character has at most one username and password; creating them again replaces the old ones. They work at every event the character is registered for.
+
+See: [Sign-in credentials](Web-Sign-In-Credentials)
 
 ### Skill
 

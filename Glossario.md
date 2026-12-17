@@ -18,7 +18,7 @@ Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-
 
 ### Accesso alla rete
 
-Far accedere un [personaggio](#personaggio) a una [rete](#rete) su un [dispositivo](#dispositivo), scrivendo o scansionando il [codice di accesso](#codice-di-accesso) della sua [tessera di accesso alla rete](#tessera-di-accesso-alla-rete). Funziona solo se il personaggio e il suo giocatore sono attivi, il personaggio è iscritto alla [giornata di gioco](#giornata-di-gioco) di oggi e ha la rete. Un dispositivo ha un solo personaggio collegato alla volta; l'accesso dura finché finisce la giornata di gioco o il dispositivo apre di nuovo una schermata di accesso.
+Far accedere un [personaggio](#personaggio) a una [rete](#rete) su un [dispositivo](#dispositivo), scrivendo o scansionando il [codice di accesso](#codice-di-accesso) della sua [tessera di accesso alla rete](#tessera-di-accesso-alla-rete), oppure con le sue [credenziali di accesso](#credenziali-di-accesso). Funziona solo se il personaggio e il suo giocatore sono attivi, il personaggio è iscritto alla [giornata di gioco](#giornata-di-gioco) di oggi e ha la rete. Un dispositivo ha un solo personaggio collegato alla volta; l'accesso dura finché finisce la giornata di gioco o il dispositivo apre di nuovo una schermata di accesso.
 
 Vedi: [Accesso alla rete](Web-Accesso-alla-rete)
 
@@ -90,6 +90,12 @@ Vedi: [Condizioni](Gestione-Condizioni)
 Un cartellino stampato di un oggetto, una sostanza o un datapad, con il proprio codice QR. Una copia si può disattivare, per esempio quando è esaurita, e riattivare.
 
 Vedi: [Oggetti](Gestione-Oggetti#disattivare-una-copia) · [Sostanze](Gestione-Sostanze) · [Datapad](Gestione-Datapad) · [Stampe eventi](Gestione-Stampe-eventi)
+
+### Credenziali di accesso
+
+Un nome utente e una password che un [personaggio](#personaggio) crea con il suo [codice di accesso](#codice-di-accesso), per fare l'[accesso alla rete](#accesso-alla-rete) senza scansionare la tessera. Un personaggio ha al massimo un nome utente e una password; crearli di nuovo sostituisce quelli vecchi. Funzionano a tutti gli eventi a cui il personaggio è iscritto.
+
+Vedi: [Credenziali di accesso](Web-Credenziali-di-accesso)
 
 ### Datapad
 
