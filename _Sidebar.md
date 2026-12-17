@@ -27,6 +27,7 @@
 - [Device registration](Web-Device-Registration)
 - [Network selection](Web-Network-Selection)
 - [Network sign-in](Web-Network-Sign-In)
+- [Sign-in credentials](Web-Sign-In-Credentials)
 
 **🇬🇧 [Glossary](Glossary)**
 
@@ -57,5 +58,6 @@
 - [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
 - [Selezione della rete](Web-Selezione-della-rete)
 - [Accesso alla rete](Web-Accesso-alla-rete)
+- [Credenziali di accesso](Web-Credenziali-di-accesso)
 
 **🇮🇹 [Glossario](Glossario)**

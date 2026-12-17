@@ -2,9 +2,9 @@
 
 # Web app user guide
 
-The web app is what players use during the event. It runs in a browser, on the computers, tablets and phones that the organisers set up at the venue. A player chooses an in-game network and signs a character in with its access card.
+The web app is what players use during the event. It runs in a browser, on the computers, tablets and phones that the organisers set up at the venue. A player chooses an in-game network and signs a character in with its access card, or with a username and password.
 
-The web app is still being built. Device registration, network selection and network sign-in are ready. The character home, which opens after the sign-in, is not ready yet.
+The web app is still being built. Device registration, network selection, network sign-in and sign-in credentials are ready. The character home, which opens after the sign-in, is not ready yet.
 
 Like the [Management app](Management-App), the web app talks to the **backend** (the server), so the backend must be running.
 
@@ -16,7 +16,8 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | --- | --- | --- |
 | [Device registration](Web-Device-Registration) | Organisers, once per device | Registers the browser with a code, which decides the networks it opens |
 | [Network selection](Web-Network-Selection) | Players | Choose one of the device's networks |
-| [Network sign-in](Web-Network-Sign-In) | Players | Sign a character in, by scanning its access card or typing its code |
+| [Network sign-in](Web-Network-Sign-In) | Players | Sign a character in, by scanning its access card, typing its code, or with a username and password |
+| [Sign-in credentials](Web-Sign-In-Credentials) | Players | Create or replace a character's username and password with its access card |
 
 A device with only one network skips network selection.
 
@@ -36,4 +37,4 @@ Each network has its own colours and background, from its [theme](Management-Net
 
 ## Language
 
-The web app is in English and Italian. The **Language** list is at the top right of device registration, network selection and network sign-in. Once a character is signed in, the language cannot be changed.
+The web app is in English and Italian. The **Language** list is at the top right of device registration, network selection, network sign-in and sign-in credentials. Once a character is signed in, the language cannot be changed.

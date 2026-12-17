@@ -2,9 +2,9 @@
 
 # Guida all'app web
 
-L'app web è quella che i giocatori usano durante l'evento. Funziona in un browser, sui computer, tablet e telefoni che gli organizzatori preparano sul luogo dell'evento. Un giocatore sceglie una rete di gioco e fa accedere un personaggio con la sua tessera di accesso.
+L'app web è quella che i giocatori usano durante l'evento. Funziona in un browser, sui computer, tablet e telefoni che gli organizzatori preparano sul luogo dell'evento. Un giocatore sceglie una rete di gioco e fa accedere un personaggio con la sua tessera di accesso, oppure con un nome utente e una password.
 
-L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete e l'accesso alla rete sono pronti. La home del personaggio, che si apre dopo l'accesso, non è ancora pronta.
+L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete e le credenziali di accesso sono pronti. La home del personaggio, che si apre dopo l'accesso, non è ancora pronta.
 
 Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend** (il server), quindi il backend deve essere in funzione.
 
@@ -16,7 +16,8 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | --- | --- | --- |
 | [Registrazione del dispositivo](Web-Registrazione-del-dispositivo) | Gli organizzatori, una volta per dispositivo | Registra il browser con un codice, che decide quali reti apre |
 | [Selezione della rete](Web-Selezione-della-rete) | I giocatori | Scegliere una delle reti del dispositivo |
-| [Accesso alla rete](Web-Accesso-alla-rete) | I giocatori | Far accedere un personaggio, scansionando la sua tessera di accesso o digitando il codice |
+| [Accesso alla rete](Web-Accesso-alla-rete) | I giocatori | Far accedere un personaggio, scansionando la sua tessera di accesso, digitando il codice, oppure con nome utente e password |
+| [Credenziali di accesso](Web-Credenziali-di-accesso) | I giocatori | Creare o sostituire il nome utente e la password di un personaggio con la sua tessera di accesso |
 
 Un dispositivo con una sola rete salta la selezione della rete.
 
@@ -36,4 +37,4 @@ Ogni rete ha i suoi colori e il suo sfondo, presi dal suo [tema](Gestione-Reti#i
 
 ## Lingua
 
-L'app web è in inglese e in italiano. L'elenco **Lingua** è in alto a destra nella registrazione del dispositivo, nella selezione della rete e nell'accesso alla rete. Dopo l'accesso di un personaggio la lingua non si può più cambiare.
+L'app web è in inglese e in italiano. L'elenco **Lingua** è in alto a destra nella registrazione del dispositivo, nella selezione della rete, nell'accesso alla rete e nelle credenziali di accesso. Dopo l'accesso di un personaggio la lingua non si può più cambiare.
