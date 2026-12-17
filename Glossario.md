@@ -151,6 +151,12 @@ Il codice stampato come codice QR sul cartellino di un personaggio, usato per tr
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#nuovo-identificativo-qr)
 
+### Home del personaggio
+
+La prima pagina nell'app web di un [personaggio](#personaggio) che ha fatto l'accesso. Mostra il titolo e il nome del personaggio, l'[indirizzo della sua casella](#indirizzo-della-casella) e le funzioni che può aprire.
+
+Vedi: [Home del personaggio](Web-Home-del-personaggio)
+
 ### Indicatore della scheda
 
 Un valore proprio, per esempio "Robustezza", che un'abilità conferisce. Non ha effetti nel gioco: il cartellino del personaggio stampa solo quante abilità del personaggio lo hanno.

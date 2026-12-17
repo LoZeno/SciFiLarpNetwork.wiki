@@ -55,6 +55,12 @@ A fictional person played by a [player](#player). A character is a [PC](#pc) or 
 
 See: [Players and Characters](Management-Players-and-Characters) · [Events](Management-Events) · [Messages](Management-Messages) · [Conditions](Management-Conditions)
 
+### Character home
+
+The first page of a signed-in [character](#character) in the web app. It shows the character's title and name, its [inbox address](#inbox-address) and the features it can open.
+
+See: [Character home](Web-Character-Home)
+
 ### Character type
 
 An administrator-defined kind of [character](#character), for example "Starship pilot". It can set a [talent limit](#talent-limit) and a [baseline talent](#baseline-talent). Not to be confused with the player type, or with [PC](#pc) and [NPC](#npc).
