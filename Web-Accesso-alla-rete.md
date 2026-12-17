@@ -67,12 +67,28 @@ Un accesso rifiutato mostra **CREDENZIALI: NON VALIDE** e il motivo:
 
 Dopo ogni tentativo fallito il codice di accesso e la password vengono cancellati, perché il dispositivo è condiviso. Il nome utente resta.
 
+## Uscire
+
+Uscire prima di lasciare il dispositivo, perché il prossimo giocatore userà lo stesso.
+
+1. Fare clic su **Esci**, a destra nella barra con il nome della rete. Non viene chiesta conferma. La pagina del personaggio si chiude subito.
+2. Si apre la schermata di accesso della rete, che dice **Hai effettuato la disconnessione.**
+
+   ![Dopo l'uscita](images/it/network-sign-in-9-signed-out.png)
+
+Il pulsante Indietro del browser non riapre la pagina del personaggio.
+
+Se il server non è raggiungibile, la pagina dice **Disconnessione non riuscita. L'accesso è ancora attivo.** Il personaggio resta nascosto, ma è ancora collegato su questo dispositivo. Fare clic su **Riprova** finché si apre la schermata di accesso.
+
+![Un'uscita non riuscita](images/it/network-sign-in-10-sign-out-failed.png)
+
 ## Quando la sessione termina
 
 ![La sessione è terminata](images/it/network-sign-in-5-session-ended.png)
 
 Un personaggio resta collegato finché succede una di queste cose:
 
+- il giocatore [esce](#uscire);
 - finisce la [giornata di gioco](Glossario#giornata-di-gioco) (alle 06:00, se non cambiata);
 - sullo stesso dispositivo si apre la schermata di accesso di una rete qualsiasi, per esempio con il pulsante Indietro del browser: un dispositivo ha un solo personaggio collegato alla volta;
 - la rete viene disattivata o tolta dall'elenco del dispositivo;
@@ -80,9 +96,9 @@ Un personaggio resta collegato finché succede una di queste cose:
 - per il personaggio viene stampata una nuova [tessera di accesso](Gestione-Eventi#stampare-le-tessere-di-accesso): così viene scollegato anche chi usa la vecchia tessera, ma non chi ha fatto l'accesso con nome utente e password;
 - il [nome utente e la password](Web-Credenziali-di-accesso) del personaggio vengono sostituiti o rimossi: così viene scollegato chi li ha usati per accedere.
 
-La schermata di accesso mostra allora **Avviso** e **La sessione è terminata. Accedi di nuovo.**
+Tranne dopo l'uscita, la pagina del personaggio torna allora alla schermata di accesso, al più tardi quando la pagina viene riaperta o la sua scheda torna visibile. La schermata mostra **Avviso** e **La sessione è terminata. Accedi di nuovo.**
 
-Accedere su un dispositivo non scollega il personaggio da un altro dispositivo.
+Accedere o uscire su un dispositivo non scollega il personaggio da un altro dispositivo.
 
 ## Rete non trovata
 

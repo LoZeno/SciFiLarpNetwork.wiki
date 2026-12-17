@@ -67,12 +67,28 @@ A refused sign-in shows **CREDENTIALS: INVALID** and the reason:
 
 After every failed try, the access code and the password are cleared, because the device is shared. The username stays.
 
+## Sign out
+
+Sign out before leaving the device, because the next player uses the same one.
+
+1. Click **Sign out**, at the right of the bar with the network's name. There is no confirmation. The character's page closes at once.
+2. The network's sign-in screen opens and says **You have signed out.**
+
+   ![After signing out](images/en/network-sign-in-9-signed-out.png)
+
+The browser's back button does not bring the character's page back.
+
+If the server cannot be reached, the page says **Sign-out failed. You are still signed in.** The character stays hidden, but is still signed in on this device. Click **Retry** until the sign-in screen opens.
+
+![A failed sign-out](images/en/network-sign-in-10-sign-out-failed.png)
+
 ## When the session ends
 
 ![The session has ended](images/en/network-sign-in-5-session-ended.png)
 
 A character stays signed in until one of these happens:
 
+- the player [signs out](#sign-out);
 - the [game day](Glossary#game-day) ends (at 06:00 by default);
 - the sign-in screen of any network opens on the same device, for example with the browser's back button: a device has only one signed-in character at a time;
 - the network is disabled or taken off the device's list;
@@ -80,9 +96,9 @@ A character stays signed in until one of these happens:
 - a new [access card](Management-Events#print-network-access-cards) is printed for the character: this also signs out anyone using the old card, but not anyone who signed in with a username and password;
 - the character's [username and password](Web-Sign-In-Credentials) are replaced or removed: this signs out anyone who signed in with them.
 
-The sign-in screen then shows **Warning** and **Your session has ended. Sign in again.**
+Except after signing out, the character's page then goes back to the sign-in screen, at the latest when the page is opened again or its tab is shown again. The screen shows **Warning** and **Your session has ended. Sign in again.**
 
-Signing in on one device does not sign the character out of another device.
+Signing in or out on one device does not sign the character out of another device.
 
 ## Network not found
 
