@@ -37,12 +37,13 @@ Open the screen with **Players and Characters** in the navigation list.
 | **QR identifier** box and **Find by QR** | Finds the character whose card has this QR code. |
 | **Show archived** | Also shows archived characters. |
 | **Back to the player's characters** | Leaves the search and shows the selected player's characters again. |
-| Character list | The characters of the selected player (or the search results), each with number and status. |
+| Character list | The characters of the selected player (or the search results), each with number and status. A character with a [username and password](Web-Sign-In-Credentials) for the web app also shows its **Sign-in username**. |
 | **Previous** / **Next** | Moves between pages. |
 | **New** | Creates a character for the selected player. |
 | **Edit** | Changes the selected character. This is also where you give talents and skills. |
 | **Archive** / **Unarchive** | Hides a retired or dead character. |
 | **New QR identifier** | Gives the character a new QR code (see below). |
+| **Remove credentials** | Deletes the character's username and password for the web app ([see below](#remove-sign-in-credentials)). On only when the character has them. |
 | **Preview cards** | Opens the character cards of the selected characters as a PDF. |
 | **Export cards…** | Saves the character cards of the selected characters as a PDF file. |
 
@@ -86,6 +87,7 @@ A new character is always **Active**. Its talents and skills are given afterward
 2. Change what you need. An existing character also has:
    - **Status**: Active, Retired or Dead. A dead character also needs the **Date of death**.
    - **QR identifier**: the code printed on the card. You can only read it here.
+   - **Sign-in username**: shown only when the character has a [username and password](Web-Sign-In-Credentials) for the web app. You can only read it here.
    - **Talents and skills…**: opens the talents and skills of the character (see below).
 3. Click **Save**.
 
@@ -210,6 +212,18 @@ If a character card is lost or copied, give the character a new QR code:
    ![Confirming a new QR identifier](images/en/players-12-new-qr-confirm.png)
 
 The old code stops working at once, so print the card again.
+
+## Remove sign-in credentials
+
+A player can create a [username and password](Web-Sign-In-Credentials) for a character, to sign in to the web app without a card. Remove them when they were stolen, or when the character must not use them any more. Only administrators can do this; readers see the username.
+
+1. If the access card was stolen too, first [print a new access card](Management-Events#print-network-access-cards): whoever holds a valid card can create a username and password with it.
+2. Select the character and click **Remove credentials**. For an archived character, tick **Show archived** first.
+3. Confirm.
+
+   ![Confirming the removal of the credentials](images/en/players-18-remove-credentials-confirm.png)
+
+The username and password stop working at once, and anyone signed in with them is signed out. The player can create new ones with a valid access card.
 
 ## Print character cards
 

@@ -37,12 +37,13 @@ La schermata si apre con **Giocatori e personaggi** nell'elenco di navigazione.
 | Casella **Identificativo QR** e **Trova da QR** | Trova il personaggio il cui cartellino ha questo codice QR. |
 | **Mostra archiviati** | Mostra anche i personaggi archiviati. |
 | **Torna ai personaggi del giocatore** | Esce dalla ricerca e mostra di nuovo i personaggi del giocatore selezionato. |
-| Elenco dei personaggi | I personaggi del giocatore selezionato (o i risultati della ricerca), ognuno con numero e stato. |
+| Elenco dei personaggi | I personaggi del giocatore selezionato (o i risultati della ricerca), ognuno con numero e stato. Un personaggio con [nome utente e password](Web-Credenziali-di-accesso) per l'app web mostra anche il suo **Nome utente di accesso**. |
 | **Precedente** / **Successiva** | Passa da una pagina all'altra. |
 | **Nuovo** | Crea un personaggio per il giocatore selezionato. |
 | **Modifica** | Modifica il personaggio selezionato. Qui si assegnano anche attitudini e abilità. |
 | **Archivia** / **Ripristina** | Nasconde un personaggio ritirato o morto. |
 | **Nuovo identificativo QR** | Dà al personaggio un nuovo codice QR (vedi sotto). |
+| **Rimuovi credenziali** | Elimina il nome utente e la password del personaggio per l'app web ([vedi sotto](#rimuovere-le-credenziali-di-accesso)). Attivo solo quando il personaggio li ha. |
 | **Anteprima cartellini** | Apre come PDF i cartellini dei personaggi selezionati. |
 | **Esporta cartellini…** | Salva come file PDF i cartellini dei personaggi selezionati. |
 
@@ -86,6 +87,7 @@ Un nuovo personaggio è sempre **Attivo**. Attitudini e abilità si assegnano do
 2. Cambiare ciò che serve. Un personaggio esistente ha anche:
    - **Stato**: Attivo, Ritirato o Morto. Un personaggio morto richiede anche la **Data di morte**.
    - **Identificativo QR**: il codice stampato sul cartellino. Qui si può solo leggere.
+   - **Nome utente di accesso**: appare solo quando il personaggio ha un [nome utente e una password](Web-Credenziali-di-accesso) per l'app web. Qui si può solo leggere.
    - **Attitudini e abilità…**: apre le attitudini e le abilità del personaggio (vedi sotto).
 3. Fare clic su **Salva**.
 
@@ -210,6 +212,18 @@ Se un cartellino viene perso o copiato, dare al personaggio un nuovo codice QR:
    ![Conferma di un nuovo identificativo QR](images/it/players-12-new-qr-confirm.png)
 
 Il vecchio codice smette subito di funzionare, quindi ristampare il cartellino.
+
+## Rimuovere le credenziali di accesso
+
+Un giocatore può creare un [nome utente e una password](Web-Credenziali-di-accesso) per un personaggio, per accedere all'app web senza tessera. Rimuoverli quando sono stati rubati, o quando il personaggio non deve più usarli. Possono farlo solo gli amministratori; i lettori vedono il nome utente.
+
+1. Se è stata rubata anche la tessera di accesso, prima [stampare una nuova tessera](Gestione-Eventi#stampare-le-tessere-di-accesso): chi ha in mano una tessera valida può usarla per creare un nome utente e una password.
+2. Selezionare il personaggio e fare clic su **Rimuovi credenziali**. Per un personaggio archiviato, spuntare prima **Mostra archiviati**.
+3. Confermare.
+
+   ![Conferma della rimozione delle credenziali](images/it/players-18-remove-credentials-confirm.png)
+
+Il nome utente e la password smettono subito di funzionare, e chi li ha usati per accedere viene scollegato. Il giocatore può crearne di nuovi con una tessera di accesso valida.
 
 ## Stampare i cartellini dei personaggi
 
