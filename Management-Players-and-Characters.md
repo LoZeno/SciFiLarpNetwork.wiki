@@ -159,13 +159,13 @@ The window checks the rules for you: there must be enough free points, the prere
 
 ### Names in red
 
-In the two boxes that add a talent or buy a skill, a name in red means that the character does not meet its prerequisites yet.
+In the two boxes that add a talent or buy a skill, a name in red, followed by **(requirements not met)**, means that the character does not meet its prerequisites yet.
 
 ![The skills on offer, with Hacking II and Hacking III in red](images/en/players-16-skills-in-red.png)
 
 You can still choose a name in red and add it. The prerequisites must be met only when you click **Save**, so you can add talents and skills in any order:
 
-- **If you add what is missing before saving**, the name stops being red at once. For example, "Hacking II" needs "Hacking I": as soon as you buy "Hacking I", "Hacking II" goes back to the normal colour, even before you save. You can then save both together.
+- **If you add what is missing before saving**, the red and the text **(requirements not met)** go away at once. For example, "Hacking II" needs "Hacking I": as soon as you buy "Hacking I", "Hacking II" goes back to normal, even before you save. You can then save both together.
 - **If something is still missing when you click Save**, nothing is saved. The window puts a red border around the talents or skills in the way, and lists under the error what each of them still needs. Add what is missing, or remove them, and click **Save** again.
 
 ![A refused save: Hacking II has a red border, and the message says it needs Hacking I](images/en/players-17-requirements-not-met.png)

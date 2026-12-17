@@ -159,13 +159,13 @@ La finestra controlla le regole al posto nostro: servono abbastanza punti liberi
 
 ### Nomi in rosso
 
-Nelle due caselle per aggiungere un'attitudine o acquistare un'abilità, un nome in rosso indica che il personaggio non ne soddisfa ancora i prerequisiti.
+Nelle due caselle per aggiungere un'attitudine o acquistare un'abilità, un nome in rosso, seguito da **(requisiti non soddisfatti)**, indica che il personaggio non ne soddisfa ancora i prerequisiti.
 
 ![Le abilità proposte, con Hacking II e Hacking III in rosso](images/it/players-16-skills-in-red.png)
 
 Un nome in rosso si può comunque scegliere e aggiungere. I prerequisiti devono essere soddisfatti solo quando si fa clic su **Salva**, quindi attitudini e abilità si possono aggiungere in qualsiasi ordine:
 
-- **Se si aggiunge ciò che manca prima di salvare**, il nome smette subito di essere rosso. Per esempio, "Hacking II" richiede "Hacking I": appena si acquista "Hacking I", "Hacking II" torna del colore normale, anche prima di salvare. Si possono poi salvare entrambe insieme.
+- **Se si aggiunge ciò che manca prima di salvare**, il rosso e il testo **(requisiti non soddisfatti)** spariscono subito. Per esempio, "Hacking II" richiede "Hacking I": appena si acquista "Hacking I", "Hacking II" torna normale, anche prima di salvare. Si possono poi salvare entrambe insieme.
 - **Se manca ancora qualcosa quando si fa clic su Salva**, non viene salvato nulla. La finestra mette un bordo rosso intorno alle attitudini o abilità che lo impediscono ed elenca, sotto l'errore, che cosa manca a ognuna. Aggiungere ciò che manca, oppure rimuoverle, e fare di nuovo clic su **Salva**.
 
 ![Un salvataggio rifiutato: Hacking II ha un bordo rosso e il messaggio indica che richiede Hacking I](images/it/players-17-requirements-not-met.png)
