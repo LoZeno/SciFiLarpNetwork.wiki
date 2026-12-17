@@ -4,7 +4,7 @@
 
 The web app is what players use during the event. It runs in a browser, on the computers, tablets and phones that the organisers set up at the venue. A player chooses an in-game network and signs a character in with its access card, or with a username and password.
 
-The web app is still being built. Device registration, network selection, network sign-in and sign-in credentials are ready. The character home, which opens after the sign-in, is not ready yet.
+The web app is still being built. Device registration, network selection, network sign-in, sign-in credentials and the character home are ready. The features a character opens from its home are not ready yet.
 
 Like the [Management app](Management-App), the web app talks to the **backend** (the server), so the backend must be running.
 
@@ -18,6 +18,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Network selection](Web-Network-Selection) | Players | Choose one of the device's networks |
 | [Network sign-in](Web-Network-Sign-In) | Players | Sign a character in, by scanning its access card, typing its code, or with a username and password, and sign it out |
 | [Sign-in credentials](Web-Sign-In-Credentials) | Players | Create or replace a character's username and password with its access card |
+| [Character home](Web-Character-Home) | Players | See who is signed in, the character's inbox address and the features it can open |
 
 A device with only one network skips network selection.
 

@@ -4,7 +4,7 @@
 
 L'app web è quella che i giocatori usano durante l'evento. Funziona in un browser, sui computer, tablet e telefoni che gli organizzatori preparano sul luogo dell'evento. Un giocatore sceglie una rete di gioco e fa accedere un personaggio con la sua tessera di accesso, oppure con un nome utente e una password.
 
-L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete e le credenziali di accesso sono pronti. La home del personaggio, che si apre dopo l'accesso, non è ancora pronta.
+L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete, le credenziali di accesso e la home del personaggio sono pronti. Le funzioni che un personaggio apre dalla sua home non sono ancora pronte.
 
 Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend** (il server), quindi il backend deve essere in funzione.
 
@@ -18,6 +18,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Selezione della rete](Web-Selezione-della-rete) | I giocatori | Scegliere una delle reti del dispositivo |
 | [Accesso alla rete](Web-Accesso-alla-rete) | I giocatori | Far accedere un personaggio, scansionando la sua tessera di accesso, digitando il codice, oppure con nome utente e password, e farlo uscire |
 | [Credenziali di accesso](Web-Credenziali-di-accesso) | I giocatori | Creare o sostituire il nome utente e la password di un personaggio con la sua tessera di accesso |
+| [Home del personaggio](Web-Home-del-personaggio) | I giocatori | Vedere chi è collegato, l'indirizzo della casella del personaggio e le funzioni che può aprire |
 
 Un dispositivo con una sola rete salta la selezione della rete.
 
