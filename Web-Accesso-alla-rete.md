@@ -12,23 +12,29 @@ Da preparare prima: [Selezione della rete](Web-Selezione-della-rete) e, per ogni
 
    ![La schermata di accesso di una rete](images/it/network-sign-in-1-screen.png)
 
-2. Scrivere in **Codice di accesso** il codice della tessera, per esempio `K7QM-3XRP-W9TD`. Maiuscole, minuscole, spazi e trattini non contano. Il campo nasconde quello che si scrive.
-3. Fare clic su **Accedi**.
+2. Fare clic su **Scansiona tessera di accesso**. La fotocamera si avvia subito.
+
+   ![Lo scanner della tessera di accesso](images/it/network-sign-in-3-scanner.png)
+
+3. Tenere davanti alla fotocamera il codice QR sul fronte della tessera. Il personaggio accede appena il codice viene letto; non c'è nessun pulsante da premere.
 4. Si apre la home del personaggio, nei colori della rete, con il titolo e il nome del personaggio.
 
    ![Un personaggio che ha fatto l'accesso](images/it/network-sign-in-4-home.png)
 
    La home del personaggio non è ancora pronta, quindi per ora mostra **La home del personaggio non è ancora disponibile.**
 
-## Scansionare la tessera di accesso
+Se la fotocamera non si avvia, chiudere le altre app che la usano e controllare che il browser abbia il permesso di usarla. Si può anche scegliere una foto della tessera con **Decodifica un codice QR da un'immagine presente sul dispositivo**, oppure digitare il codice.
 
-1. Fare clic su **Scansiona tessera di accesso**. La fotocamera si avvia subito.
+## Digitare il codice di accesso
 
-   ![Lo scanner della tessera di accesso](images/it/network-sign-in-3-scanner.png)
+Da usare quando non si può scansionare la tessera.
 
-2. Tenere il codice QR della tessera davanti alla fotocamera. Il personaggio accede appena il codice viene letto; non c'è nessun pulsante da premere.
+1. Fare clic su **Digita codice di accesso**. Si apre il campo **Codice di accesso**.
 
-Se la fotocamera non si avvia, chiudere le altre app che la usano e controllare che il browser abbia il permesso di usarla. Si può anche scegliere una foto della tessera con **Decodifica un codice QR da un'immagine presente sul dispositivo**, oppure scrivere il codice.
+   ![Il campo del codice di accesso](images/it/network-sign-in-7-type-code.png)
+
+2. Digitare il codice sul retro della tessera, per esempio `K7QM-3XRP-W9TD`. Maiuscole, minuscole, spazi e trattini non contano. Il campo nasconde quello che si digita.
+3. Fare clic su **Accedi**. Si apre la home del personaggio.
 
 ## Quando l'accesso viene rifiutato
 
@@ -71,4 +77,4 @@ Accedere su un dispositivo non scollega il personaggio da un altro dispositivo.
 
 - La giornata di gioco va dalle 06:00 alle 06:00, quindi un accesso alle 02:00 di domenica appartiene ancora alla giornata di sabato. L'amministratore del server può cambiare l'ora con l'impostazione `Events:GameDayEndsAt` (per esempio `05:00`). Decidono l'orologio e il fuso orario del server.
 - Un codice di accesso funziona solo nei giorni del suo evento. Un personaggio senza tessera per l'evento di oggi non può accedere.
-- Usare l'elenco **Lingua** in alto a destra per cambiare la lingua della schermata.
+- Usare l'elenco **Lingua** in alto a destra per cambiare la lingua prima di accedere. Dopo l'accesso di un personaggio la lingua non si può più cambiare.

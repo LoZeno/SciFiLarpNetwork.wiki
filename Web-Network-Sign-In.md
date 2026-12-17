@@ -12,23 +12,29 @@ Set up first: [Network selection](Web-Network-Selection), and for each character
 
    ![The sign-in screen of a network](images/en/network-sign-in-1-screen.png)
 
-2. Type the code from the access card in **Access code**, for example `K7QM-3XRP-W9TD`. Upper or lower case, spaces and dashes do not matter. The field hides what you type.
-3. Click **Sign in**.
+2. Click **Scan access card**. The camera starts at once.
+
+   ![The access card scanner](images/en/network-sign-in-3-scanner.png)
+
+3. Hold the QR code on the front of the access card up to the camera. The character signs in as soon as the code is read; there is no button to click.
 4. The character's home opens, in the network's colours, with the character's title and name.
 
    ![A signed-in character](images/en/network-sign-in-4-home.png)
 
    The character home is not ready yet, so for now it says **The character home is not ready yet.**
 
-## Scan the access card
-
-1. Click **Scan access card**. The camera starts at once.
-
-   ![The access card scanner](images/en/network-sign-in-3-scanner.png)
-
-2. Hold the QR code of the access card in front of the camera. The character signs in as soon as the code is read; there is no button to click.
-
 If the camera does not start, close other apps that use it and check that the browser may use the camera. You can also pick a photo of the card with **Decode a QR code from an image on this device**, or type the code instead.
+
+## Type the access code
+
+Use this when the card cannot be scanned.
+
+1. Click **Type access code**. The **Access code** field opens.
+
+   ![Typing the access code](images/en/network-sign-in-7-type-code.png)
+
+2. Type the code from the back of the access card, for example `K7QM-3XRP-W9TD`. Upper or lower case, spaces and dashes do not matter. The field hides what you type.
+3. Click **Sign in**. The character's home opens.
 
 ## When the sign-in is refused
 
@@ -71,4 +77,4 @@ Signing in on one device does not sign the character out of another device.
 
 - The game day runs from 06:00 to 06:00, so a sign-in at 02:00 on Sunday still belongs to Saturday's game day. The server administrator can change the hour with the `Events:GameDayEndsAt` setting (for example `05:00`). The server's own clock and time zone decide.
 - An access code works only on the days of its event. A character with no card for today's event cannot sign in.
-- Use the **Language** list at the top right to change the language of the screen.
+- Use the **Language** list at the top right to change the language before signing in. Once a character is signed in, the language cannot be changed.
