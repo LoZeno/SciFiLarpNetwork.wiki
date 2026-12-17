@@ -1,4 +1,4 @@
-🇮🇹 [Versione italiana](Web-Registrazione-del-dispositivo) · [Home](Home)
+🇮🇹 [Versione italiana](Web-Registrazione-del-dispositivo) · [Back to the overview](Web-App)
 
 # Device registration
 

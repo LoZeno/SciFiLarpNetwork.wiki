@@ -23,6 +23,7 @@
 
 **🇬🇧 Web app**
 
+- [Overview](Web-App)
 - [Device registration](Web-Device-Registration)
 - [Network selection](Web-Network-Selection)
 - [Network sign-in](Web-Network-Sign-In)
@@ -52,6 +53,7 @@
 
 **🇮🇹 App web**
 
+- [Panoramica](App-web)
 - [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
 - [Selezione della rete](Web-Selezione-della-rete)
 - [Accesso alla rete](Web-Accesso-alla-rete)

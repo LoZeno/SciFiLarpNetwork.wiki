@@ -1,4 +1,4 @@
-🇬🇧 [English version](Web-Device-Registration) · [Home](Home)
+🇬🇧 [English version](Web-Device-Registration) · [Torna alla panoramica](App-web)
 
 # Registrazione del dispositivo
 

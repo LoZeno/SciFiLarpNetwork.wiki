@@ -1,4 +1,4 @@
-🇬🇧 [English version](Web-Network-Sign-In) · [Home](Home)
+🇬🇧 [English version](Web-Network-Sign-In) · [Torna alla panoramica](App-web)
 
 # Accesso alla rete
 

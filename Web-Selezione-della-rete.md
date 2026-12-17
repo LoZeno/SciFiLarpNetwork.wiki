@@ -1,4 +1,4 @@
-🇬🇧 [English version](Web-Network-Selection) · [Home](Home)
+🇬🇧 [English version](Web-Network-Selection) · [Torna alla panoramica](App-web)
 
 # Selezione della rete
 
