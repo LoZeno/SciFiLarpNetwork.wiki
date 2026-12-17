@@ -2,7 +2,7 @@
 
 # Accesso alla rete
 
-Come un giocatore fa accedere un personaggio a una [rete](Gestione-Reti) su un [dispositivo registrato](Web-Registrazione-del-dispositivo), con il codice di accesso della [tessera di accesso alla rete](Gestione-Eventi#stampare-le-tessere-di-accesso) del personaggio.
+Come un giocatore fa accedere un personaggio a una [rete](Gestione-Reti) su un [dispositivo registrato](Web-Registrazione-del-dispositivo), con il codice di accesso della [tessera di accesso alla rete](Gestione-Eventi#stampare-le-tessere-di-accesso) del personaggio, oppure con il [nome utente e la password](Web-Credenziali-di-accesso) creati dal personaggio.
 
 Da preparare prima: [Selezione della rete](Web-Selezione-della-rete) e, per ogni personaggio, un [evento](Gestione-Eventi) con il [giorno](Gestione-Eventi#aggiungere-i-giorni) di oggi, il personaggio [iscritto](Gestione-Eventi#iscrivere-i-personaggi) a quel giorno e una [tessera di accesso stampata](Gestione-Eventi#stampare-le-tessere-di-accesso).
 
@@ -36,6 +36,19 @@ Da usare quando non si può scansionare la tessera.
 2. Digitare il codice sul retro della tessera, per esempio `K7QM-3XRP-W9TD`. Maiuscole, minuscole, spazi e trattini non contano. Il campo nasconde quello che si digita.
 3. Fare clic su **Accedi**. Si apre la home del personaggio.
 
+## Usare nome utente e password
+
+Da usare quando il personaggio ha già [creato le sue credenziali di accesso](Web-Credenziali-di-accesso). Non serve la tessera.
+
+1. Fare clic su **Usa nome utente e password**. Si aprono i campi **Nome utente** e **Password**.
+
+   ![Accedere con nome utente e password](images/it/network-sign-in-8-password.png)
+
+2. Compilarli tutti e due. Maiuscole e minuscole non contano nel nome utente, ma contano nella password.
+3. Fare clic su **Accedi**. Si apre la home del personaggio.
+
+Un personaggio senza nome utente e password li crea con **Crea credenziali di accesso**, in basso: vedi [Credenziali di accesso](Web-Credenziali-di-accesso).
+
 ## Quando l'accesso viene rifiutato
 
 ![Un accesso rifiutato](images/it/network-sign-in-2-refused.png)
@@ -45,6 +58,7 @@ Un accesso rifiutato mostra **CREDENZIALI: NON VALIDE** e il motivo:
 | Motivo | Cosa fare |
 | --- | --- |
 | **Questo codice di accesso non è riconosciuto.** | Il codice è scritto male, è di un altro evento, oppure è stata stampata una tessera più recente per il personaggio (la nuova tessera sostituisce il vecchio codice). Controllare il codice, o [stampare una nuova tessera](Gestione-Eventi#stampare-le-tessere-di-accesso). |
+| **Nome utente o password non riconosciuti.** | Uno dei due è scritto male, oppure sono stati sostituiti o rimossi. Se la password è stata dimenticata, [creare nuove credenziali](Web-Credenziali-di-accesso#cambiare-il-nome-utente-o-una-password-dimenticata) con la tessera di accesso. |
 | **Questo personaggio o il suo giocatore non è attivo.** | Il personaggio è Ritirato, Morto o archiviato, oppure il suo giocatore è inattivo. Vedi [Giocatori e personaggi](Gestione-Giocatori-e-personaggi). |
 | **Questo personaggio non è registrato per la giornata di gioco di oggi.** | L'evento non ha un giorno per oggi, oppure il personaggio non è [iscritto](Gestione-Eventi#iscrivere-i-personaggi) a quel giorno. |
 | **Questo personaggio non può usare questa rete.** | Il personaggio non ha questa rete. Cambiare le sue [reti](Gestione-Giocatori-e-personaggi#reti-e-caselle-di-un-personaggio), oppure aprire un'altra rete. |
@@ -61,7 +75,8 @@ Un personaggio resta collegato finché succede una di queste cose:
 - sullo stesso dispositivo si apre la schermata di accesso di una rete qualsiasi, per esempio con il pulsante Indietro del browser: un dispositivo ha un solo personaggio collegato alla volta;
 - la rete viene disattivata o tolta dall'elenco del dispositivo;
 - il personaggio perde la rete, diventa Ritirato, Morto o archiviato, il suo giocatore diventa inattivo, oppure viene tolto dalla giornata di gioco;
-- per il personaggio viene stampata una nuova [tessera di accesso](Gestione-Eventi#stampare-le-tessere-di-accesso): così viene scollegato anche chi usa la vecchia tessera.
+- per il personaggio viene stampata una nuova [tessera di accesso](Gestione-Eventi#stampare-le-tessere-di-accesso): così viene scollegato anche chi usa la vecchia tessera, ma non chi ha fatto l'accesso con nome utente e password;
+- il [nome utente e la password](Web-Credenziali-di-accesso) del personaggio vengono sostituiti o rimossi: così viene scollegato chi li ha usati per accedere.
 
 La schermata di accesso mostra allora **Avviso** e **La sessione è terminata. Accedi di nuovo.**
 
@@ -76,5 +91,5 @@ Accedere su un dispositivo non scollega il personaggio da un altro dispositivo.
 ## Da sapere
 
 - La giornata di gioco va dalle 06:00 alle 06:00, quindi un accesso alle 02:00 di domenica appartiene ancora alla giornata di sabato. L'amministratore del server può cambiare l'ora con l'impostazione `Events:GameDayEndsAt` (per esempio `05:00`). Decidono l'orologio e il fuso orario del server.
-- Un codice di accesso funziona solo nei giorni del suo evento. Un personaggio senza tessera per l'evento di oggi non può accedere.
+- Un codice di accesso funziona solo nei giorni del suo evento. Un personaggio senza tessera per l'evento di oggi può accedere solo con [nome utente e password](Web-Credenziali-di-accesso), e deve comunque essere iscritto alla giornata.
 - Usare l'elenco **Lingua** in alto a destra per cambiare la lingua prima di accedere. Dopo l'accesso di un personaggio la lingua non si può più cambiare.
