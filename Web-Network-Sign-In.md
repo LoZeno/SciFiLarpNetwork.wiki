@@ -65,6 +65,8 @@ A refused sign-in shows **CREDENTIALS: INVALID** and the reason:
 
 **Error** with **Too many sign-in attempts from this device. Wait a minute and try again.** means too many tries in a short time. Wait a minute.
 
+After every failed try, the access code and the password are cleared, because the device is shared. The username stays.
+
 ## When the session ends
 
 ![The session has ended](images/en/network-sign-in-5-session-ended.png)

@@ -65,6 +65,8 @@ Un accesso rifiutato mostra **CREDENZIALI: NON VALIDE** e il motivo:
 
 **Errore** con **Troppi tentativi di accesso da questo dispositivo. Attendi un minuto e riprova.** significa troppi tentativi in poco tempo. Attendere un minuto.
 
+Dopo ogni tentativo fallito il codice di accesso e la password vengono cancellati, perché il dispositivo è condiviso. Il nome utente resta.
+
 ## Quando la sessione termina
 
 ![La sessione è terminata](images/it/network-sign-in-5-session-ended.png)
