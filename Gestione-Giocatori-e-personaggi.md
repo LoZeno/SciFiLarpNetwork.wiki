@@ -43,7 +43,7 @@ La schermata si apre con **Giocatori e personaggi** nell'elenco di navigazione.
 | **Modifica** | Modifica il personaggio selezionato. Qui si assegnano anche attitudini e abilità. |
 | **Archivia** / **Ripristina** | Nasconde un personaggio ritirato o morto. |
 | **Nuovo identificativo QR** | Dà al personaggio un nuovo codice QR (vedi sotto). |
-| **Rimuovi credenziali** | Elimina il nome utente e la password del personaggio per l'app web ([vedi sotto](#rimuovere-le-credenziali-di-accesso)). Attivo solo quando il personaggio li ha. |
+| **Rimuovi credenziali** | Elimina il nome utente e la password del personaggio per l'app web ([vedi sotto](#rimuovere-le-credenziali-di-accesso)). Attivo quando è selezionato un solo personaggio. |
 | **Anteprima cartellini** | Apre come PDF i cartellini dei personaggi selezionati. |
 | **Esporta cartellini…** | Salva come file PDF i cartellini dei personaggi selezionati. |
 
@@ -224,6 +224,8 @@ Un giocatore può creare un [nome utente e una password](Web-Credenziali-di-acce
    ![Conferma della rimozione delle credenziali](images/it/players-18-remove-credentials-confirm.png)
 
 Il nome utente e la password smettono subito di funzionare, e chi li ha usati per accedere viene scollegato. Il giocatore può crearne di nuovi con una tessera di accesso valida.
+
+Se l'elenco non mostra un nome utente, fare comunque clic su **Rimuovi credenziali**: il giocatore può averlo creato dopo il caricamento dell'elenco. **Questo personaggio non ha credenziali di accesso.** significa che non c'è niente da rimuovere.
 
 ## Stampare i cartellini dei personaggi
 

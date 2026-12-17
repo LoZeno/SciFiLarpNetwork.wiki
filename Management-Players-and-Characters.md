@@ -43,7 +43,7 @@ Open the screen with **Players and Characters** in the navigation list.
 | **Edit** | Changes the selected character. This is also where you give talents and skills. |
 | **Archive** / **Unarchive** | Hides a retired or dead character. |
 | **New QR identifier** | Gives the character a new QR code (see below). |
-| **Remove credentials** | Deletes the character's username and password for the web app ([see below](#remove-sign-in-credentials)). On only when the character has them. |
+| **Remove credentials** | Deletes the character's username and password for the web app ([see below](#remove-sign-in-credentials)). On when one character is selected. |
 | **Preview cards** | Opens the character cards of the selected characters as a PDF. |
 | **Export cards…** | Saves the character cards of the selected characters as a PDF file. |
 
@@ -224,6 +224,8 @@ A player can create a [username and password](Web-Sign-In-Credentials) for a cha
    ![Confirming the removal of the credentials](images/en/players-18-remove-credentials-confirm.png)
 
 The username and password stop working at once, and anyone signed in with them is signed out. The player can create new ones with a valid access card.
+
+If the list shows no username, click **Remove credentials** anyway: the player may have created one after the list was loaded. **This character has no sign-in credentials.** means there is nothing to remove.
 
 ## Print character cards
 
