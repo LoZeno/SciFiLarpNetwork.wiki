@@ -12,7 +12,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 
 | Part | What it is |
 | --- | --- |
-| The bar at the top | The name of the network, with [**Sign out**](Web-Network-Sign-In#sign-out) on the right |
+| The bar at the top | The name of the network, with [**About**](Web-About) and [**Sign out**](Web-Network-Sign-In#sign-out) on the right |
 | The title of the panel | The character's title and name |
 | **Inbox address** | The character's [address](Glossary#inbox-address) on this network, to give to other players. It is missing when the character has no open inbox on this network. |
 | The features | One button for each feature the character can open |

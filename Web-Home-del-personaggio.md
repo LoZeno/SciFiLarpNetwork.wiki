@@ -12,7 +12,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 
 | Parte | Che cos'è |
 | --- | --- |
-| La barra in alto | Il nome della rete, con [**Esci**](Web-Accesso-alla-rete#uscire) a destra |
+| La barra in alto | Il nome della rete, con [**Informazioni**](Web-Informazioni) ed [**Esci**](Web-Accesso-alla-rete#uscire) a destra |
 | Il titolo del riquadro | Il titolo e il nome del personaggio |
 | **Indirizzo della casella** | L'[indirizzo](Glossario#indirizzo-della-casella) del personaggio su questa rete, da dare agli altri giocatori. Manca quando il personaggio non ha una casella aperta su questa rete. |
 | Le funzioni | Un pulsante per ogni funzione che il personaggio può aprire |
