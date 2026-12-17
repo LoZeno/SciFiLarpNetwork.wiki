@@ -16,7 +16,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | --- | --- | --- |
 | [Registrazione del dispositivo](Web-Registrazione-del-dispositivo) | Gli organizzatori, una volta per dispositivo | Registra il browser con un codice, che decide quali reti apre |
 | [Selezione della rete](Web-Selezione-della-rete) | I giocatori | Scegliere una delle reti del dispositivo |
-| [Accesso alla rete](Web-Accesso-alla-rete) | I giocatori | Far accedere un personaggio, scansionando la sua tessera di accesso, digitando il codice, oppure con nome utente e password |
+| [Accesso alla rete](Web-Accesso-alla-rete) | I giocatori | Far accedere un personaggio, scansionando la sua tessera di accesso, digitando il codice, oppure con nome utente e password, e farlo uscire |
 | [Credenziali di accesso](Web-Credenziali-di-accesso) | I giocatori | Creare o sostituire il nome utente e la password di un personaggio con la sua tessera di accesso |
 
 Un dispositivo con una sola rete salta la selezione della rete.

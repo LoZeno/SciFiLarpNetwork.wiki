@@ -16,7 +16,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | --- | --- | --- |
 | [Device registration](Web-Device-Registration) | Organisers, once per device | Registers the browser with a code, which decides the networks it opens |
 | [Network selection](Web-Network-Selection) | Players | Choose one of the device's networks |
-| [Network sign-in](Web-Network-Sign-In) | Players | Sign a character in, by scanning its access card, typing its code, or with a username and password |
+| [Network sign-in](Web-Network-Sign-In) | Players | Sign a character in, by scanning its access card, typing its code, or with a username and password, and sign it out |
 | [Sign-in credentials](Web-Sign-In-Credentials) | Players | Create or replace a character's username and password with its access card |
 
 A device with only one network skips network selection.
