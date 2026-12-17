@@ -213,7 +213,7 @@ See: [Networks](Management-Networks) · [News](Management-News) · [Device regis
 
 ### Network access card
 
-A printed in-game identity card that a character uses to sign in to its networks. It carries the character's [access code](#access-code) as a QR code and as text, and is valid only for one event. It is not the character card: the character card's [QR identifier](#qr-identifier) never signs anyone in.
+A printed in-game identity card that a character uses to sign in to its networks. It carries the character's [access code](#access-code) as a QR code on the front and as text on the back, and is valid only for one event. It is not the character card: the character card's [QR identifier](#qr-identifier) never signs anyone in.
 
 See: [Events](Management-Events#print-network-access-cards) · [Card templates](Management-Card-Templates) · [Network sign-in](Web-Network-Sign-In)
 

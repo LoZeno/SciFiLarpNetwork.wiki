@@ -333,7 +333,7 @@ Vedi: [Reti](Gestione-Reti#i-temi)
 
 ### Tessera di accesso alla rete
 
-Un documento d'identità del gioco, stampato, che un personaggio usa per accedere alle sue reti. Riporta il [codice di accesso](#codice-di-accesso) del personaggio come codice QR e come testo, e vale per un solo evento. Non è il cartellino del personaggio: l'[identificativo QR](#identificativo-qr) del cartellino non fa mai accedere nessuno.
+Un documento d'identità del gioco, stampato, che un personaggio usa per accedere alle sue reti. Riporta il [codice di accesso](#codice-di-accesso) del personaggio come codice QR sul fronte e come testo sul retro, e vale per un solo evento. Non è il cartellino del personaggio: l'[identificativo QR](#identificativo-qr) del cartellino non fa mai accedere nessuno.
 
 Vedi: [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Modelli dei cartellini](Gestione-Modelli-dei-cartellini) · [Accesso alla rete](Web-Accesso-alla-rete)
 
