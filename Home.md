@@ -7,7 +7,7 @@ The system has three parts:
 | Part | Who uses it | State |
 | --- | --- | --- |
 | **Management app** (desktop) | Organisers and game masters | Version 1.0 ready |
-| **Web app** (browser) | Players, during the event | In progress: device registration, network selection, network sign-in, sign-in credentials and the character home are ready |
+| **Web app** (browser) | Players, during the event | In progress: device registration, network selection, network sign-in, sign-in credentials, the character home and the About page are ready |
 | **Backend** (server) | Both apps connect to it | Ready for the Management app |
 
 Installation guides will come when the web app and the installer are ready.
