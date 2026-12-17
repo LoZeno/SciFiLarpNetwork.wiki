@@ -67,7 +67,7 @@ To change a player, select them and click **Edit**.
 1. Select the player in the list.
 2. Click **New** under the character list.
 3. Type the **Name**. The other fields are optional: **Title**, **Species**, **Gender**, **Character type** and **Experience points**. **Species** and **Character type** suggest the existing entries while you type; a new name creates the entry when you save (see [Species and character types](Management-Species-and-Character-Types)).
-4. Check **PC or NPC**. A character of a **Non-player** player starts as **NPC**; every other character starts as **PC**.
+4. Check **PC or NPC**. A character of a **Player** starts as **PC**; a character of any other type of player (**Non-player**, **Game master** or **Senior**) starts as **NPC**.
 5. Under **Networks** you see the default network with its inbox. Add other networks if the character needs them (see [Networks and inboxes of a character](#networks-and-inboxes-of-a-character)).
 6. Under **Stats**, type the character's value for each stat.
 
@@ -89,7 +89,7 @@ A new character is always **Active**. Its talents and skills are given afterward
    - **Talents and skills…**: opens the talents and skills of the character (see below).
 3. Click **Save**.
 
-If the server refuses the change of species or character type, the dialog lists, under the error, the skills or talents in the way.
+If the server refuses the change of species or character type, the dialog lists, under the error, the skills or talents in the way, each with the prerequisites it misses.
 
 ### Add a new stat
 
@@ -142,12 +142,12 @@ A character uses the networks it has: it can sign in to the web app only on thos
 3. At the top you see the character's **Experience points** and **Free points** (experience points minus the cost of the skills bought).
 4. **Talents**: the list starts with the **baseline talent** the character gets from its character type, marked **(Baseline)**. It has no **Remove** button and does not count against the limit.
    - Above the list, "Talents: 2 of 4" tells you how many talents the character picked and how many it can have. The limit comes from the character type (see [How the talent limit works](Management-Species-and-Character-Types#how-the-talent-limit-works)). With no limit it reads "Talents: 2 (no limit)". Skills with **Gives Extra Talent**, bought or baseline, raise the limit, and a line such as "Includes 1 extra talent from skills" says by how much.
-   - To add one, choose a talent in the box under the list and click **Add talent**. The box offers every talent that is not archived; if the character does not meet the talent's prerequisites, **Save** is refused and the window names the talents in the way.
+   - To add one, choose a talent in the box under the list and click **Add talent**. The box offers every talent that is not archived. Talents whose prerequisites the character does not meet are written **in red**; you can still add them (see [Names in red](#names-in-red)).
    - **Remove** takes a talent away, but only if no skill was bought through it and no other talent of the character needs it.
    - If the character has more talents than its limit (for example after its limit was lowered), a warning says so, and no new talent can be picked until you remove some.
    - If the character type now gives a different baseline talent, or the species different baseline skills, a line such as "Character type now gives: Pilot" or "Species now gives: Logical thinking, Strength ×2" appears at the top. Click **Update baseline talents and skills** to take the new ones, then **Save** to store them.
 5. **Baseline skills**: under **Skills**, "Baseline skills from Vulcan" lists the skills the character gets for free from its species, marked **(Baseline)** and with how many times it gets them. They have no **Remove** button. They count as owned for the prerequisites of other skills (see [How baseline skills work](Management-Species-and-Character-Types#how-baseline-skills-work)).
-6. **Buy skills**: the box under the bought skills lists the skills you can buy, with the talent and the cost. Choose one and click **Buy skill**. A baseline skill is offered only if it can be bought more than once.
+6. **Buy skills**: the box under the bought skills lists the skills you can buy, with the talent and the cost. Choose one and click **Buy skill**. Skills whose prerequisites the character does not meet are written **in red**; you can still buy them (see [Names in red](#names-in-red)). A baseline skill is offered only if it can be bought more than once.
 7. For each skill you can change:
    - **Bought through**: the talent the skill was bought through.
    - **Purchases**: how many times it was bought, only for skills that can be bought more than once.
@@ -156,6 +156,19 @@ A character uses the networks it has: it can sign in to the web app only on thos
 8. Click **Save** in this window. **Retry** reloads the saved values. **Close** closes the window.
 
 The window checks the rules for you: there must be enough free points, the prerequisites must be met, and a skill needed by another skill cannot be removed. If the cost of a skill goes up later, the free points can drop below zero; the window then shows a warning and no more skills can be bought until you fix it.
+
+### Names in red
+
+In the two boxes that add a talent or buy a skill, a name in red means that the character does not meet its prerequisites yet.
+
+![The skills on offer, with Hacking II and Hacking III in red](images/en/players-16-skills-in-red.png)
+
+You can still choose a name in red and add it. The prerequisites must be met only when you click **Save**, so you can add talents and skills in any order:
+
+- **If you add what is missing before saving**, the name stops being red at once. For example, "Hacking II" needs "Hacking I": as soon as you buy "Hacking I", "Hacking II" goes back to the normal colour, even before you save. You can then save both together.
+- **If something is still missing when you click Save**, nothing is saved. The window puts a red border around the talents or skills in the way, and lists under the error what each of them still needs. Add what is missing, or remove them, and click **Save** again.
+
+![A refused save: Hacking II has a red border, and the message says it needs Hacking I](images/en/players-17-requirements-not-met.png)
 
 ## Character stats
 

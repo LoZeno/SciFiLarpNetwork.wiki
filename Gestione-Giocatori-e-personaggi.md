@@ -67,7 +67,7 @@ Per modificare un giocatore, selezionarlo e fare clic su **Modifica**.
 1. Selezionare il giocatore nell'elenco.
 2. Fare clic su **Nuovo** sotto l'elenco dei personaggi.
 3. Scrivere il **Nome**. Gli altri campi sono facoltativi: **Titolo**, **Specie**, **Genere**, **Tipo di personaggio** e **Punti esperienza**. **Specie** e **Tipo di personaggio** suggeriscono le voci esistenti mentre si scrive; un nome nuovo crea la voce al salvataggio (vedi [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio)).
-4. Controllare **PG o PNG**. Un personaggio di un giocatore **Non-giocante** parte come **PNG**; ogni altro personaggio parte come **PG**.
+4. Controllare **PG o PNG**. Un personaggio di un **Giocatore** parte come **PG**; un personaggio di un giocatore di qualsiasi altro tipo (**Non-giocante**, **Game master** o **Senior**) parte come **PNG**.
 5. Sotto **Reti** si vede la rete predefinita con la sua casella. Aggiungere altre reti se il personaggio ne ha bisogno (vedi [Reti e caselle di un personaggio](#reti-e-caselle-di-un-personaggio)).
 6. Sotto **Statistiche**, scrivere il valore del personaggio per ogni statistica.
 
@@ -89,7 +89,7 @@ Un nuovo personaggio è sempre **Attivo**. Attitudini e abilità si assegnano do
    - **Attitudini e abilità…**: apre le attitudini e le abilità del personaggio (vedi sotto).
 3. Fare clic su **Salva**.
 
-Se il server rifiuta il cambio di specie o di tipo di personaggio, la finestra elenca, sotto l'errore, le abilità o le attitudini che lo impediscono.
+Se il server rifiuta il cambio di specie o di tipo di personaggio, la finestra elenca, sotto l'errore, le abilità o le attitudini che lo impediscono, ognuna con i prerequisiti che le mancano.
 
 ### Aggiungere una nuova statistica
 
@@ -142,12 +142,12 @@ Un personaggio usa le reti che ha: può accedere all'app web solo su quelle reti
 3. In alto si vedono i **Punti esperienza** e i **Punti liberi** del personaggio (punti esperienza meno il costo delle abilità acquistate).
 4. **Attitudini**: l'elenco inizia con l'**attitudine di base** che il personaggio riceve dal suo tipo di personaggio, contrassegnata con **(Di base)**. Non ha il pulsante **Rimuovi** e non conta nel limite.
    - Sopra l'elenco, "Attitudini: 2 su 4" indica quante attitudini il personaggio ha scelto e quante ne può avere. Il limite viene dal tipo di personaggio (vedi [Come funziona il limite di attitudini](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini)). Senza limite si legge "Attitudini: 2 (nessun limite)". Le abilità con **Concede attitudine extra**, acquistate o di base, alzano il limite, e una riga come "Include 1 attitudine extra dalle abilità" indica di quanto.
-   - Per aggiungerne una, scegliere un'attitudine nella casella sotto l'elenco e fare clic su **Aggiungi attitudine**. La casella propone tutte le attitudini non archiviate; se il personaggio non soddisfa i prerequisiti dell'attitudine, **Salva** viene rifiutato e la finestra indica le attitudini che lo impediscono.
+   - Per aggiungerne una, scegliere un'attitudine nella casella sotto l'elenco e fare clic su **Aggiungi attitudine**. La casella propone tutte le attitudini non archiviate. Quelle di cui il personaggio non soddisfa i prerequisiti sono scritte **in rosso**; si possono comunque aggiungere (vedi [Nomi in rosso](#nomi-in-rosso)).
    - **Rimuovi** toglie un'attitudine, ma solo se nessuna abilità è stata acquistata tramite essa e nessun'altra attitudine del personaggio ne ha bisogno.
    - Se il personaggio ha più attitudini del suo limite (per esempio dopo che il limite è stato abbassato), un avviso lo segnala, e non si possono scegliere nuove attitudini finché non se ne rimuovono alcune.
    - Se il tipo di personaggio ora dà un'attitudine di base diversa, o la specie abilità di base diverse, in alto compare una riga come "Il tipo di personaggio ora dà: Pilota" o "La specie ora dà: Pensiero logico, Forza ×2". Fare clic su **Aggiorna attitudini e abilità di base** per prendere le nuove, poi su **Salva** per memorizzarle.
 5. **Abilità di base**: sotto **Abilità**, "Abilità di base da Vulcaniano" elenca le abilità che il personaggio riceve gratis dalla sua specie, contrassegnate con **(Di base)** e con quante volte le riceve. Non hanno il pulsante **Rimuovi**. Contano come possedute per i prerequisiti di altre abilità (vedi [Come funzionano le abilità di base](Gestione-Specie-e-tipi-di-personaggio#come-funzionano-le-abilità-di-base)).
-6. **Acquistare abilità**: la casella sotto le abilità acquistate elenca le abilità acquistabili, con l'attitudine e il costo. Sceglierne una e fare clic su **Acquista abilità**. Un'abilità di base è proposta solo se è acquistabile più volte.
+6. **Acquistare abilità**: la casella sotto le abilità acquistate elenca le abilità acquistabili, con l'attitudine e il costo. Sceglierne una e fare clic su **Acquista abilità**. Le abilità di cui il personaggio non soddisfa i prerequisiti sono scritte **in rosso**; si possono comunque acquistare (vedi [Nomi in rosso](#nomi-in-rosso)). Un'abilità di base è proposta solo se è acquistabile più volte.
 7. Per ogni abilità si può cambiare:
    - **Acquistata tramite**: l'attitudine con cui l'abilità è stata acquistata.
    - **Acquisti**: quante volte è stata acquistata, solo per le abilità acquistabili più volte.
@@ -156,6 +156,19 @@ Un personaggio usa le reti che ha: può accedere all'app web solo su quelle reti
 8. Fare clic su **Salva** in questa finestra. **Riprova** ricarica i valori salvati. **Chiudi** chiude la finestra.
 
 La finestra controlla le regole al posto nostro: servono abbastanza punti liberi, i prerequisiti devono essere soddisfatti, e un'abilità richiesta da un'altra abilità non può essere rimossa. Se in seguito il costo di un'abilità aumenta, i punti liberi possono scendere sotto zero; la finestra allora mostra un avviso e non si possono acquistare altre abilità finché non si sistema.
+
+### Nomi in rosso
+
+Nelle due caselle per aggiungere un'attitudine o acquistare un'abilità, un nome in rosso indica che il personaggio non ne soddisfa ancora i prerequisiti.
+
+![Le abilità proposte, con Hacking II e Hacking III in rosso](images/it/players-16-skills-in-red.png)
+
+Un nome in rosso si può comunque scegliere e aggiungere. I prerequisiti devono essere soddisfatti solo quando si fa clic su **Salva**, quindi attitudini e abilità si possono aggiungere in qualsiasi ordine:
+
+- **Se si aggiunge ciò che manca prima di salvare**, il nome smette subito di essere rosso. Per esempio, "Hacking II" richiede "Hacking I": appena si acquista "Hacking I", "Hacking II" torna del colore normale, anche prima di salvare. Si possono poi salvare entrambe insieme.
+- **Se manca ancora qualcosa quando si fa clic su Salva**, non viene salvato nulla. La finestra mette un bordo rosso intorno alle attitudini o abilità che lo impediscono ed elenca, sotto l'errore, che cosa manca a ognuna. Aggiungere ciò che manca, oppure rimuoverle, e fare di nuovo clic su **Salva**.
+
+![Un salvataggio rifiutato: Hacking II ha un bordo rosso e il messaggio indica che richiede Hacking I](images/it/players-17-requirements-not-met.png)
 
 ## Statistiche dei personaggi
 
