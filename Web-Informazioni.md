@@ -34,6 +34,12 @@ Se il client web e il server vengono da versioni diverse, la pagina avvisa che a
 
 ![L'avviso sulle versioni diverse](images/it/about-2-different-releases.png)
 
+## Quando il server è precedente alla pagina Informazioni
+
+Un server installato prima che esistesse la pagina Informazioni non può indicare la sua versione. La pagina mostra la **Versione del server** come **Sconosciuta**. Avvisa che il server viene da una versione precedente e che non tutte le funzionalità potrebbero funzionare come previsto. Installare la stessa versione su entrambi.
+
+![L'avviso su un server precedente](images/it/about-5-older-server.png)
+
 ## Quando il server non risponde
 
 La pagina mostra comunque la versione del client web. Dice **Non è stato possibile caricare le informazioni del server.** Fare clic su **Riprova** quando il server è di nuovo attivo.

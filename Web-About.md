@@ -34,6 +34,12 @@ If the web client and the server come from different releases, the page warns th
 
 ![The warning about different releases](images/en/about-2-different-releases.png)
 
+## When the server is older than the About page
+
+A server installed before the About page existed cannot tell its version. The page shows the **Server version** as **Unknown**. It warns that the server comes from an older release and not all features may work as expected. Install the same release on both.
+
+![The warning about an older server](images/en/about-5-older-server.png)
+
 ## When the server cannot be reached
 
 The page still shows the web client's version. It says **The server's information could not be loaded.** Click **Retry** once the server is running again.
