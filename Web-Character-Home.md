@@ -19,7 +19,11 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 
 ## Features
 
-The features of the web app are still being built, so for now the page says **No features are available yet.** They will appear here as they become ready.
+| Feature | What it is for | Who sees it |
+| --- | --- | --- |
+| [**Contacts**](Web-Contacts) | The character's address book | Characters with an open inbox on this network |
+
+More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 
 Some features will need a skill with a [game flag](Management-Talents-and-Skills#game-flags). A character without such a skill does not see the feature. The skills it bought and the baseline skills of its species both count, and so do archived skills it still has.
 

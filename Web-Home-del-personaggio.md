@@ -19,7 +19,11 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 
 ## Funzioni
 
-Le funzioni dell'app web sono ancora in costruzione, quindi per ora la pagina dice **Nessuna funzione è ancora disponibile.** Compariranno qui man mano che saranno pronte.
+| Funzione | A cosa serve | Chi la vede |
+| --- | --- | --- |
+| [**Contatti**](Web-Contatti) | La rubrica del personaggio | I personaggi con una casella aperta su questa rete |
+
+Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 
 Alcune funzioni richiederanno un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione. Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
 
