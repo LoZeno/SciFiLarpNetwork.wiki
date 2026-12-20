@@ -31,7 +31,7 @@ L'app non controlla che l'indirizzo appartenga a qualcuno. È voluto: altrimenti
 
 ## Formattare le note
 
-Selezionare del testo e fare clic su un pulsante sopra le **Note**, oppure fare clic su un pulsante e scrivere.
+Selezionare del testo e fare clic su un pulsante sopra le **Note**, oppure fare clic su un pulsante e scrivere. Facendo di nuovo clic sullo stesso pulsante si toglie la formattazione. Grassetto e corsivo possono stare insieme: mettendo in grassetto una parte di una frase in corsivo, resta anche in corsivo.
 
 | Pulsante | Che cosa fa |
 | --- | --- |
