@@ -72,7 +72,7 @@ The text of stories, [messages](Management-Messages) and [datapad](Management-Da
 | **Numbered list** | Starts a numbered list: `1. item`. |
 | **Insert picture or video** | Opens the [Media library](Management-Media-Library#insert-a-picture-or-video) to add a picture or video to the text. |
 
-Select some text first to format it, or click a button and type. You can also type the symbols yourself; this kind of text is called *Markdown*. The **Preview** shows the result as you type.
+Select some text first to format it, or click a button and type. Click the same button again to take the formatting away. Bold and italic can go together: making part of an italic phrase bold keeps it italic too. You can also type the symbols yourself; this kind of text is called *Markdown*. The **Preview** shows the result as you type.
 
 Some rules:
 
