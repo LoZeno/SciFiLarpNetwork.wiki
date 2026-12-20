@@ -31,7 +31,7 @@ The app does not check that the address belongs to somebody. This is on purpose:
 
 ## Format the notes
 
-Select some text, then click a button above the **Notes**, or click a button and type.
+Select some text, then click a button above the **Notes**, or click a button and type. Click the same button again to take the formatting away. Bold and italic can go together: making part of an italic phrase bold keeps it italic too.
 
 | Button | What it does |
 | --- | --- |
