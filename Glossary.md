@@ -79,6 +79,12 @@ An in-game state a character can have, such as a disease, an infection, an impla
 
 See: [Conditions](Management-Conditions)
 
+### Contact
+
+An entry in the address book a [character](#character) keeps in the web app: a name, an [inbox address](#inbox-address) and notes. The contacts belong to the character's [inbox](#inbox), so each [network](#network) has its own.
+
+See: [Contacts](Web-Contacts)
+
 ### Copy
 
 One printed card of an item, substance or datapad, with its own QR code. A copy can be deactivated, for example when it is used up, and turned back on.

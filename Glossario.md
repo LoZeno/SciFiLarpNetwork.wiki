@@ -85,6 +85,12 @@ Uno stato di gioco che un personaggio può avere, come una malattia, un'infezion
 
 Vedi: [Condizioni](Gestione-Condizioni)
 
+### Contatto
+
+Una voce della rubrica che un [personaggio](#personaggio) tiene nell'app web: un nome, un [indirizzo della casella](#indirizzo-della-casella) e delle note. I contatti appartengono alla [casella](#casella) del personaggio, quindi ogni [rete](#rete) ha i suoi.
+
+Vedi: [Contatti](Web-Contatti)
+
 ### Copia
 
 Un cartellino stampato di un oggetto, una sostanza o un datapad, con il proprio codice QR. Una copia si può disattivare, per esempio quando è esaurita, e riattivare.
