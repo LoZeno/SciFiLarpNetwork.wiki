@@ -72,7 +72,7 @@ Il testo di notizie, [messaggi](Gestione-Messaggi) e file dei [datapad](Gestione
 | **Elenco numerato** | Inizia un elenco numerato: `1. voce`. |
 | **Inserisci immagine o video** | Apre la [Libreria multimediale](Gestione-Libreria-multimediale#inserire-unimmagine-o-un-video) per aggiungere un'immagine o un video al testo. |
 
-Selezionare prima del testo per formattarlo, oppure fare clic su un pulsante e scrivere. Si possono anche scrivere i simboli a mano; questo tipo di testo si chiama *Markdown*. L'**Anteprima** mostra il risultato mentre si scrive.
+Selezionare prima del testo per formattarlo, oppure fare clic su un pulsante e scrivere. Facendo di nuovo clic sullo stesso pulsante si toglie la formattazione. Grassetto e corsivo possono stare insieme: mettendo in grassetto una parte di una frase in corsivo, resta anche in corsivo. Si possono anche scrivere i simboli a mano; questo tipo di testo si chiama *Markdown*. L'**Anteprima** mostra il risultato mentre si scrive.
 
 Alcune regole:
 
