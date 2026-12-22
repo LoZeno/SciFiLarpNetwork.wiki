@@ -17,7 +17,7 @@ One network is the **default network**. Every PC always has it, and so does ever
 | Network list | Every network, with its code in square brackets. The default network is marked **(Default)**. |
 | **New** | Creates a network. |
 | **Edit** | Opens the selected network for changes. |
-| **Make default** | Makes the selected network the default one. The old default stops being the default, but characters with an open inbox in it keep it as a group network. |
+| **Make default** | Makes the selected network the default one. The old default stops being the default, but characters with an open inbox in it, or with something in their [Storage](Web-Storage) there, keep it as a group network. |
 | **Disable** / **Enable** | Disables the selected network, or enables it again. |
 
 If no network is the default, a warning above the list tells you to choose one.
@@ -66,7 +66,7 @@ Each theme has a background picture: a metal plate, a coloured grid and a disc w
 
 The default network must be enabled.
 
-Every PC, and every NPC that has the default network, now has the new default network. Changing the default never closes an inbox: a character with an open inbox in the old default keeps that network as a group network, with its inbox and messages. The confirmation tells you how many characters keep it, for example *3 characters keep the current default as a group network, so their inboxes stay open.* When there are none, it does not mention them.
+Every PC, and every NPC that has the default network, now has the new default network. Changing the default never closes an inbox or a Storage: a character with an open inbox in the old default, or with folders or files in its [Storage](Web-Storage) there, keeps that network as a group network, with its inbox, messages and files. A character that an administrator had already removed from the network does not get it back. The confirmation tells you how many characters keep it, each counted once, for example *3 characters keep the current default as a group network, so their inboxes and Storages stay open.* When there are none, it does not mention them.
 
 ## Disable or enable a network
 
