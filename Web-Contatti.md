@@ -2,7 +2,7 @@
 
 # Contatti
 
-La rubrica di un personaggio che ha fatto l'accesso: gli [indirizzi delle caselle](Glossario#indirizzo-della-casella) di altre persone, ognuno con un nome e delle note. Si apre con il pulsante **Contatti** nella [home del personaggio](Web-Home-del-personaggio).
+La rubrica di un personaggio che ha fatto l'accesso: gli [indirizzi delle caselle](Glossario#indirizzo-della-casella) di altre persone, ognuno con un nome e delle note. Si apre con il pulsante **Contatti** nella [home del personaggio](Web-Home-del-personaggio), o da [**Navigazione**](App-web#spostarsi-nellapp).
 
 Da preparare prima: una [casella](Gestione-Giocatori-e-personaggi#caselle) aperta per il personaggio su questa rete. Senza, il pulsante **Contatti** non compare.
 
@@ -12,10 +12,9 @@ Da preparare prima: una [casella](Gestione-Giocatori-e-personaggi#caselle) apert
 
 | Parte | Che cos'è |
 | --- | --- |
-| **Aggiungi contatto** | Apre il modulo per un nuovo contatto |
 | **Cerca nei contatti** | Mostra solo i contatti che hanno il testo scritto nel nome, nell'indirizzo o nelle note |
-| I contatti | Il nome, l'indirizzo e la prima riga delle note di ogni contatto. Fare clic su un contatto per aprirlo. |
-| **Indietro** | Torna alla home del personaggio |
+| I contatti | Il nome, l'indirizzo e la prima riga delle note di ogni contatto. Fare clic su un contatto per aprirlo. Un elenco lungo si può scorrere. |
+| **Aggiungi contatto** | Apre il modulo per un nuovo contatto. È sempre visibile, sotto l'elenco. |
 
 ## Aggiungere un contatto
 
@@ -43,19 +42,37 @@ Selezionare del testo e fare clic su un pulsante sopra le **Note**, oppure fare 
 
 L'**Anteprima** mostra il risultato mentre si scrive. Su un telefono, usare le schede **Scrivi** e **Anteprima** per passare dall'una all'altra.
 
+![Il modulo su un telefono, con le sue schede](images/it/contacts-7-form-phone.png)
+
 Nelle note non si possono aggiungere immagini e video.
 
 ## Aprire, modificare o eliminare un contatto
 
-Fare clic su un contatto nell'elenco per vedere il suo indirizzo e tutte le sue note.
+Fare clic su un contatto nell'elenco per vedere il suo indirizzo e tutte le sue note. Si apre davanti all'elenco, che diventa più scuro.
 
 ![I dettagli di un contatto](images/it/contacts-3-details.png)
 
-- Per modificarlo, fare clic su **Modifica contatto**, poi su **Salva**.
+- Per modificarlo, fare clic su **Modifica contatto**, poi su **Salva**. Il riquadro si allarga e diventa il modulo.
 - Per eliminarlo, fare clic su **Elimina contatto**, poi di nuovo su **Elimina contatto** nell'avviso. Un contatto eliminato non si può recuperare.
-- Per tornare all'elenco, fare clic su **Contatti**.
+- Per tornare all'elenco, fare clic su **Chiudi**, oppure accanto al riquadro, o premere Esc.
 
 ![L'avviso prima di eliminare un contatto](images/it/contacts-4-remove.png)
+
+Su un telefono, un contatto occupa tutta la larghezza:
+
+![I dettagli di un contatto su un telefono](images/it/contacts-6-details-phone.png)
+
+## Uscire senza perdere il testo
+
+Se si lascia il modulo prima di salvare, l'app chiede **Vuoi salvare le modifiche prima di uscire?**
+
+![La domanda sul testo non salvato](images/it/contacts-5-unsaved.png)
+
+- **Salva** salva il contatto e poi prosegue.
+- **Non salvare** butta via il testo e prosegue.
+- **Resta** torna al modulo, con il testo scritto.
+
+Il pulsante **Annulla** del modulo non chiede niente.
 
 ## Da sapere
 
