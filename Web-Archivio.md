@@ -12,7 +12,8 @@ Ogni personaggio ha un [Archivio](Glossario#archivio) su ciascuna rete che ha, s
 
 | Parte | Che cos'è |
 | --- | --- |
-| **Per nome** / **Per data** | Ordina l'albero per nome, dalla A alla Z, o per data di creazione, dal più vecchio. Le cartelle vengono sempre prima dei file. |
+| **Per nome** / **Per creazione** / **Per ultima modifica** | Ordina l'albero per nome, dalla A alla Z, per data di creazione, dal più vecchio, o per ultima modifica, dal più recente. Le cartelle vengono sempre prima dei file. |
+| Data su ogni riga | Quando la cartella o il file è stato creato, se l'albero è ordinato per creazione. Altrimenti, quando è stato modificato l'ultima volta. Aggiungere, modificare e rinominare sono modifiche. Spostare no. |
 | L'albero | Le cartelle e i file. Fai clic su una cartella per aprirla o chiuderla. Fai clic su un file per leggerlo. |
 | **⋯** accanto a una cartella | Apre quello che puoi fare con la cartella: rinominarla, spostarla o eliminarla. |
 | **Nuovo file** / **Nuova cartella** | Apre il modulo per un nuovo file o una nuova cartella. |
