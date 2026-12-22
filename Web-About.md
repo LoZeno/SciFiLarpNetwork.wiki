@@ -48,5 +48,6 @@ The page still shows the web client's version. It says **The server's informatio
 
 ## Good to know
 
+- Opened from a page of a signed-in character, it has the same bar and [**Navigation**](Web-App#move-around) as the other pages. Opened directly, or from a screen before sign-in, it is blue and has neither, so it never shows the character someone else left signed in.
 - The page has no **Language** list. It keeps the language of the screen you came from.
 - The venue may have no internet. Then the links do not open, but the rest of the page works.
