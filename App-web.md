@@ -38,6 +38,34 @@ L'app web ha bisogno dei dati dell'app di gestione. Prepararli in questo ordine:
 
 Ogni rete ha i suoi colori e il suo sfondo, presi dal suo [tema](Gestione-Reti#i-temi). Le schermate che non appartengono a una sola rete, come la registrazione del dispositivo e la selezione della rete, sono blu.
 
+Quando il giocatore passa a un'altra schermata, i riquadri si chiudono in una linea luminosa e da lì si aprono quelli nuovi. La linea pulsa finché la nuova schermata non è pronta. Su un dispositivo impostato per ridurre il movimento, le schermate cambiano subito.
+
+## Spostarsi nell'app
+
+Ogni pagina di un personaggio che ha fatto l'accesso ha la stessa barra in alto e un pulsante **Navigazione** in basso a sinistra.
+
+![Il riquadro Navigazione aperto](images/it/web-navigation-1-open.png)
+
+1. Portare il mouse su **Navigazione**. Su uno schermo touch, toccarlo. Si apre l'elenco delle aree.
+2. Fare clic su un'area: **Home**, o una delle [funzioni](Web-Home-del-personaggio#funzioni) del personaggio. L'area in cui ci si trova è evidenziata.
+
+Per chiudere l'elenco senza scegliere, allontanare il mouse, toccare fuori dall'elenco o premere Esc.
+
+Su un telefono l'elenco si apre allo stesso modo:
+
+![Il riquadro Navigazione aperto su un telefono](images/it/web-navigation-2-phone.png)
+
+La barra in alto mostra:
+
+| Parte | Che cos'è |
+| --- | --- |
+| L'ora | L'ora del dispositivo. Sui telefoni non compare. |
+| **Connesso** o **Nessuna connessione** | Se il server risponde. Torna com'era da solo quando il server risponde di nuovo. |
+| [**Informazioni**](Web-Informazioni) | Le versioni dell'app web e del server |
+| [**Esci**](Web-Accesso-alla-rete#uscire) | Fa uscire il personaggio dal dispositivo |
+
+Se si lascia un modulo con del testo non salvato, l'app chiede **Vuoi salvare le modifiche prima di uscire?** Fare clic su **Salva**, **Non salvare**, oppure **Resta** per continuare a scrivere.
+
 ## Lingua
 
 L'app web è in inglese e in italiano. L'elenco **Lingua** è in alto a destra nella registrazione del dispositivo, nella selezione della rete, nell'accesso alla rete e nelle credenziali di accesso. Dopo l'accesso di un personaggio la lingua non si può più cambiare.
