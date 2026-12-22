@@ -23,6 +23,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | Feature | What it is for | Who sees it |
 | --- | --- | --- |
 | [**Contacts**](Web-Contacts) | The character's address book | Characters with an open inbox on this network |
+| [**Storage**](Web-Storage) | The character's personal files | Every character |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 
