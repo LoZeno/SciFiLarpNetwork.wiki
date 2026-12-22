@@ -58,4 +58,4 @@ Un testo può mostrare fino a 10 immagini e video.
 
    ![Conferma della rimozione](images/it/media-3-remove-confirm.png)
 
-Il file viene eliminato. Un'immagine o un video ancora usato da una notizia, un messaggio o un datapad non si può rimuovere: la libreria mostra un errore. Toglierlo prima da quei testi.
+Il file viene eliminato. Un'immagine o un video ancora usato da una notizia, un messaggio, un datapad o un file nell'[Archivio](Web-Archivio) di un giocatore non si può rimuovere: la libreria mostra un errore. Toglierlo prima da quei testi. Un file nell'Archivio conserva le immagini e i video di ciò da cui è stato copiato finché il giocatore non li toglie o non elimina il file.
