@@ -2,7 +2,7 @@
 
 # Contacts
 
-The address book of a signed-in character: the [inbox addresses](Glossary#inbox-address) of other people, each with a name and notes. Open it with the **Contacts** button on the [character home](Web-Character-Home).
+The address book of a signed-in character: the [inbox addresses](Glossary#inbox-address) of other people, each with a name and notes. Open it with the **Contacts** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Set up first: an open [inbox](Management-Players-and-Characters#inboxes) for the character on this network. Without one, the **Contacts** button is missing.
 
@@ -12,10 +12,9 @@ Set up first: an open [inbox](Management-Players-and-Characters#inboxes) for the
 
 | Part | What it is |
 | --- | --- |
-| **Add contact** | Opens the form for a new contact |
 | **Search contacts** | Shows only the contacts with the typed text in their name, address or notes |
-| The contacts | The name, the address and the first line of the notes of each contact. Click one to open it. |
-| **Back** | Goes back to the character home |
+| The contacts | The name, the address and the first line of the notes of each contact. Click one to open it. A long list scrolls. |
+| **Add contact** | Opens the form for a new contact. It is always in view, below the list. |
 
 ## Add a contact
 
@@ -43,19 +42,37 @@ Select some text, then click a button above the **Notes**, or click a button and
 
 The **Preview** shows the result as you type. On a phone, use the **Write** and **Preview** tabs to go from one to the other.
 
+![The form on a phone, with its tabs](images/en/contacts-7-form-phone.png)
+
 Pictures and videos cannot be added to the notes.
 
 ## Open, change or remove a contact
 
-Click a contact in the list to see its address and all its notes.
+Click a contact in the list to see its address and all its notes. It opens in front of the list, which gets darker.
 
 ![The details of a contact](images/en/contacts-3-details.png)
 
-- To change it, click **Edit contact**, then **Save**.
+- To change it, click **Edit contact**, then **Save**. The panel grows into the form.
 - To remove it, click **Remove contact**, then **Remove contact** again in the warning. A removed contact cannot be brought back.
-- To go back to the list, click **Contacts**.
+- To go back to the list, click **Close**, or click beside the panel, or press Escape.
 
 ![The warning before a contact is removed](images/en/contacts-4-remove.png)
+
+On a phone, a contact takes the whole width:
+
+![The details of a contact on a phone](images/en/contacts-6-details-phone.png)
+
+## Leave without losing your text
+
+If you leave the form before saving, the app asks **Save your changes before you leave?**
+
+![The question about text that is not saved](images/en/contacts-5-unsaved.png)
+
+- **Save** saves the contact, then goes on.
+- **Don't save** throws the text away and goes on.
+- **Stay** goes back to the form, with your text.
+
+The form's own **Cancel** button does not ask.
 
 ## Good to know
 
