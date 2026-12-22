@@ -23,6 +23,8 @@ Set up first: [Network selection](Web-Network-Selection), and for each character
 
 If the camera does not start, close other apps that use it and check that the browser may use the camera. You can also pick a photo of the card with **Decode a QR code from an image on this device**, or type the code instead.
 
+Only one way to sign in is open at a time. Opening another one closes it, and stops the camera.
+
 ## Type the access code
 
 Use this when the card cannot be scanned.
