@@ -30,6 +30,7 @@
 - [Sign-in credentials](Web-Sign-In-Credentials)
 - [Character home](Web-Character-Home)
 - [Contacts](Web-Contacts)
+- [Storage](Web-Storage)
 - [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
@@ -64,6 +65,7 @@
 - [Credenziali di accesso](Web-Credenziali-di-accesso)
 - [Home del personaggio](Web-Home-del-personaggio)
 - [Contatti](Web-Contatti)
+- [Archivio](Web-Archivio)
 - [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**
