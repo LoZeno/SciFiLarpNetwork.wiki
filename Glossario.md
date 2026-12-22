@@ -34,6 +34,12 @@ Nasconde dagli elenchi e dalle nuove scelte qualcosa che non si usa più, senza 
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) · [Attitudini e abilità](Gestione-Attitudini-e-abilita#archiviare-unattitudine-o-unabilità) · [Eventi](Gestione-Eventi) · [Oggetti](Gestione-Oggetti) · [Sostanze](Gestione-Sostanze) · [Datapad](Gestione-Datapad) · [Condizioni](Gestione-Condizioni)
 
+### Archivio
+
+I file personali di un personaggio su una rete: cartelle e file che solo il personaggio legge e cambia. Un personaggio ha un Archivio su ogni rete che ha; conserva i suoi file quando perde la rete e si riapre quando la riottiene. Contiene al massimo 200 cartelle e file.
+
+Vedi: [Archivio](Web-Archivio) · [Reti](Gestione-Reti#scegliere-la-rete-predefinita)
+
 ### Attitudine
 
 Un gruppo di abilità, come una professione o una scuola. Un personaggio sceglie fino a 5 attitudini e acquista le abilità tramite esse.
@@ -48,9 +54,9 @@ Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-
 
 ### Cartella
 
-Un gruppo con un nome di file e altre cartelle in un datapad, mostrato ad albero.
+Un gruppo con un nome di file e altre cartelle in un datapad o in un [Archivio](#archivio), mostrato ad albero.
 
-Vedi: [Datapad](Gestione-Datapad#aggiungere-cartelle-e-file)
+Vedi: [Datapad](Gestione-Datapad#aggiungere-cartelle-e-file) · [Archivio](Web-Archivio#aggiungere-un-file-o-una-cartella)
 
 ### Casella
 
