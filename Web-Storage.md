@@ -12,7 +12,8 @@ Every character has a [Storage](Glossary#storage) on each network it has, with n
 
 | Part | What it is |
 | --- | --- |
-| **By name** / **By date** | Sorts the tree by name, A to Z, or by creation date, oldest first. Folders always come before files. |
+| **By name** / **By creation** / **By last change** | Sorts the tree by name, A to Z, by creation date, oldest first, or by last change, newest first. Folders always come before files. |
+| Date on each row | When the folder or file was created, while the tree is sorted by creation. Otherwise, when it last changed. Adding, editing and renaming are changes. Moving is not. |
 | The tree | The folders and files. Click a folder to open or close it. Click a file to read it. |
 | **⋯** next to a folder | Opens what you can do with the folder: rename, move or remove it. |
 | **New file** / **New folder** | Opens the form for a new file or folder. |
