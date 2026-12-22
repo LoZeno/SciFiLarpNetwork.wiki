@@ -23,6 +23,8 @@ Da preparare prima: [Selezione della rete](Web-Selezione-della-rete) e, per ogni
 
 Se la fotocamera non si avvia, chiudere le altre app che la usano e controllare che il browser abbia il permesso di usarla. Si può anche scegliere una foto della tessera con **Decodifica un codice QR da un'immagine presente sul dispositivo**, oppure digitare il codice.
 
+Si può aprire un solo modo di accedere alla volta. Aprendone un altro, quello di prima si chiude e la fotocamera si ferma.
+
 ## Digitare il codice di accesso
 
 Da usare quando non si può scansionare la tessera.
