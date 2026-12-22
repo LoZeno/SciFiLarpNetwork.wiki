@@ -229,6 +229,12 @@ Il file Typst che decide l'aspetto di un tipo di cartellino stampato. Ogni tipo 
 
 Vedi: [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
 
+### Navigazione
+
+Il pulsante in basso a sinistra in ogni pagina di un [personaggio](#personaggio) che ha fatto l'accesso nell'app web. Apre l'elenco delle aree che il personaggio può usare.
+
+Vedi: [Spostarsi nell'app](App-web#spostarsi-nellapp)
+
 ### Non recapitato
 
 Un destinatario che un [messaggio](#messaggio) non ha raggiunto: una casella sconosciuta, una casella chiusa, un personaggio archiviato, o un personaggio senza reti in comune con il mittente. Se un destinatario è raggiunto si decide una volta sola, all'invio del messaggio. I giocatori non lo sanno mai; gli organizzatori vedono l'indirizzo segnato **Non recapitato**.
