@@ -38,6 +38,34 @@ The web app needs data from the Management app. Prepare it in this order:
 
 Each network has its own colours and background, from its [theme](Management-Networks#the-themes). Screens that do not belong to one network, such as device registration and network selection, are blue.
 
+When the player goes to another screen, the panels fold into a bright line and the next ones open from it. The line keeps pulsing while the next screen loads. On a device set to show less motion, the screens change at once.
+
+## Move around
+
+Every page of a signed-in character has the same bar at the top and a **Navigation** button at the bottom left.
+
+![The open Navigation panel](images/en/web-navigation-1-open.png)
+
+1. Point at **Navigation** with the mouse. On a touch screen, tap it. The list of areas rolls up.
+2. Click an area: **Home**, or one of the character's [features](Web-Character-Home#features). The area you are in is highlighted.
+
+To close the list without choosing, move the mouse away, tap outside it, or press Escape.
+
+On a phone the list opens the same way:
+
+![The open Navigation panel on a phone](images/en/web-navigation-2-phone.png)
+
+The bar at the top shows:
+
+| Part | What it is |
+| --- | --- |
+| The time | The time of the device. Phones do not show it. |
+| **Connected** or **No connection** | Whether the server answers. It changes back by itself when the server is there again. |
+| [**About**](Web-About) | The versions of the web app and the server |
+| [**Sign out**](Web-Network-Sign-In#sign-out) | Signs the character out of the device |
+
+If you leave a form with text that is not saved, the app asks **Save your changes before you leave?** Click **Save**, **Don't save**, or **Stay** to go on writing.
+
 ## Language
 
 The web app is in English and Italian. The **Language** list is at the top right of device registration, network selection, network sign-in and sign-in credentials. Once a character is signed in, the language cannot be changed.
