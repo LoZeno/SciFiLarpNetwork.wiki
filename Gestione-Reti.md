@@ -17,7 +17,7 @@ Una rete è la **rete predefinita**. Ogni PG la ha sempre, e così ogni PNG da c
 | Elenco delle reti | Tutte le reti, con il codice tra parentesi quadre. La rete predefinita è indicata con **(Predefinita)**. |
 | **Nuova** | Crea una rete. |
 | **Modifica** | Apre la rete selezionata per modificarla. |
-| **Imposta come predefinita** | Rende predefinita la rete selezionata. La vecchia rete predefinita smette di esserlo, ma i personaggi con una casella aperta in essa la mantengono come rete di gruppo. |
+| **Imposta come predefinita** | Rende predefinita la rete selezionata. La vecchia rete predefinita smette di esserlo, ma i personaggi con una casella aperta in essa, o con qualcosa nel loro [Archivio](Web-Archivio) lì, la mantengono come rete di gruppo. |
 | **Disattiva** / **Attiva** | Disattiva la rete selezionata, o la riattiva. |
 
 Se nessuna rete è predefinita, un avviso sopra l'elenco chiede di sceglierne una.
@@ -66,7 +66,7 @@ Ogni tema ha un'immagine di sfondo: una piastra di metallo, una griglia colorata
 
 La rete predefinita deve essere attiva.
 
-Ogni PG, e ogni PNG che ha la rete predefinita, ora ha la nuova rete predefinita. Cambiare la rete predefinita non chiude mai una casella: un personaggio con una casella aperta nella vecchia rete predefinita mantiene quella rete come rete di gruppo, con la sua casella e i suoi messaggi. La conferma indica quanti personaggi la mantengono, per esempio *3 personaggi mantengono l'attuale rete predefinita come rete di gruppo, così le loro caselle restano aperte.* Se non ce ne sono, non li nomina.
+Ogni PG, e ogni PNG che ha la rete predefinita, ora ha la nuova rete predefinita. Cambiare la rete predefinita non chiude mai una casella né un Archivio: un personaggio con una casella aperta nella vecchia rete predefinita, o con cartelle o file nel suo [Archivio](Web-Archivio) lì, mantiene quella rete come rete di gruppo, con la sua casella, i suoi messaggi e i suoi file. Un personaggio da cui un amministratore aveva già tolto la rete non la riottiene. La conferma indica quanti personaggi la mantengono, contando ciascuno una volta, per esempio *3 personaggi mantengono l'attuale rete predefinita come rete di gruppo, così le loro caselle e i loro Archivi restano aperti.* Se non ce ne sono, non li nomina.
 
 ## Disattivare o attivare una rete
 
