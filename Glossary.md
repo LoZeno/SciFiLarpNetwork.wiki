@@ -217,6 +217,12 @@ An in-game message from one character's [inbox](#inbox) to the inboxes of one or
 
 See: [Messages](Management-Messages)
 
+### Navigation
+
+The button at the bottom left of every page of a signed-in [character](#character) in the web app. It opens the list of the areas the character can use.
+
+See: [Move around](Web-App#move-around)
+
 ### Network
 
 An in-game computer network of your setting, for example one for each government or faction. It has a name, a theme and a code that never changes.
