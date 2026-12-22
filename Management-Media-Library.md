@@ -58,4 +58,4 @@ A text can show up to 10 pictures and videos.
 
    ![Confirming the removal](images/en/media-3-remove-confirm.png)
 
-The file is deleted. A picture or video that a story, message or datapad still uses cannot be removed: the library shows an error. Take it out of those texts first.
+The file is deleted. A picture or video that a story, message, datapad or a player's [Storage](Web-Storage) file still uses cannot be removed: the library shows an error. Take it out of those texts first. A file in a Storage keeps the pictures and videos of what it was copied from until the player removes them or the file.
