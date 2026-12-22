@@ -1,0 +1,70 @@
+🇬🇧 [English version](Web-Storage) · [Torna alla panoramica](App-web)
+
+# Archivio
+
+I file personali di un personaggio che ha fatto l'accesso: note e copie tenute in cartelle. Aprilo con il pulsante **Archivio** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
+
+Ogni personaggio ha un [Archivio](Glossario#archivio) su ciascuna rete che ha, senza preparare nulla. Un personaggio che ha fatto l'accesso a una rete vede solo l'Archivio di quella rete.
+
+![L'Archivio di un personaggio](images/it/storage-1-tree.png)
+
+## Che cosa mostra la pagina
+
+| Parte | Che cos'è |
+| --- | --- |
+| **Per nome** / **Per data** | Ordina l'albero per nome, dalla A alla Z, o per data di creazione, dal più vecchio. Le cartelle vengono sempre prima dei file. |
+| L'albero | Le cartelle e i file. Fai clic su una cartella per aprirla o chiuderla. Fai clic su un file per leggerlo. |
+| **⋯** accanto a una cartella | Apre quello che puoi fare con la cartella: rinominarla, spostarla o eliminarla. |
+| **Nuovo file** / **Nuova cartella** | Apre il modulo per un nuovo file o una nuova cartella. |
+
+## Aggiungere un file o una cartella
+
+1. Fai clic su **Nuovo file** o **Nuova cartella**.
+2. Scegli la **Cartella** in cui va. **Archivio (inizio)** è la cima dell'albero.
+3. Scrivi il **Titolo** del file, o il **Nome della cartella**, fino a 128 caratteri.
+4. Per un file, scrivi il **Testo**, fino a 20.000 caratteri. I pulsanti sopra formattano il testo, come nei [Contatti](Web-Contatti#formattare-le-note).
+5. Fai clic su **Salva**.
+
+![Un nuovo file](images/it/storage-3-new-file.png)
+
+Due elementi nella stessa cartella non possono avere lo stesso nome. I giocatori non possono aggiungere immagini e video.
+
+## Leggere, modificare, spostare o eliminare un file
+
+Fai clic su un file per leggerlo. Le immagini e i video che contiene vengono mostrati.
+
+![Un file con un'immagine](images/it/storage-2-file.png)
+
+- Per cambiarlo, fai clic su **Modifica file**, poi su **Salva**. Le immagini e i video già presenti in un file copiato possono restare o essere tolti, ma non se ne possono aggiungere di nuovi.
+- Per metterlo in un'altra cartella, fai clic su **Sposta file**, scegli la **Cartella**, poi fai clic su **Sposta**.
+- Per eliminarlo, fai clic su **Elimina file**, poi di nuovo su **Elimina file** nell'avviso.
+- Per tornare all'albero, fai clic su **Chiudi**.
+
+![Spostare un file](images/it/storage-5-move.png)
+
+![L'avviso prima di eliminare un file](images/it/storage-6-remove.png)
+
+## Rinominare, spostare o eliminare una cartella
+
+Fai clic su **⋯** accanto alla cartella.
+
+![Cosa si può fare con una cartella](images/it/storage-4-folder.png)
+
+- **Rinomina cartella** ne cambia il nome.
+- **Sposta cartella** la mette, con tutto quello che contiene, in un'altra cartella. Una cartella non può andare dentro sé stessa.
+- **Elimina cartella** la elimina. Si può eliminare solo una cartella vuota: prima sposta o elimina quello che contiene.
+
+Su un telefono, l'albero occupa tutta la larghezza:
+
+![L'Archivio su un telefono](images/it/storage-8-tree-phone.png)
+
+## Da sapere
+
+- Un Archivio contiene al massimo 200 cartelle e file. Quando è pieno, l'app dice **Il tuo Archivio è pieno. Elimina qualcosa per fare spazio.**
+- Se il personaggio ha fatto l'accesso su due dispositivi e da entrambi si cambia lo stesso file, il secondo vede **È stato modificato su un altro dispositivo. Copia il tuo testo, poi ricarica.** Copia il tuo testo, fai clic su **Ricarica** e rifai la modifica. Per uno spostamento o un'eliminazione, dice **È stato modificato su un altro dispositivo. Ricaricalo e riprova.**
+- Se la connessione cade mentre salvi, fai di nuovo clic su **Salva**. Niente viene aggiunto due volte.
+- Un personaggio che perde una rete conserva lì il suo Archivio: si riapre, uguale, quando il personaggio riottiene la rete.
+- Quando i master cambiano la [rete predefinita](Glossario#rete-predefinita), un personaggio il cui Archivio lì contiene qualcosa mantiene quella rete come rete di gruppo.
+- La copia di messaggi e file dei datapad nell'Archivio arriverà con aggiornamenti successivi.
+
+![Una modifica fatta su un altro dispositivo](images/it/storage-7-changed.png)
