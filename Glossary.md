@@ -135,9 +135,9 @@ See: [Events](Management-Events#close-the-event) · [Players and Characters](Man
 
 ### Folder
 
-A named group of files and other folders in a datapad, shown as a tree.
+A named group of files and other folders in a datapad or a [Storage](#storage), shown as a tree.
 
-See: [Datapads](Management-Datapads#add-folders-and-files)
+See: [Datapads](Management-Datapads#add-folders-and-files) · [Storage](Web-Storage#add-a-file-or-a-folder)
 
 ### Free points
 
@@ -342,6 +342,12 @@ See: [Species and character types](Management-Species-and-Character-Types) · [P
 Your own value that every character has, for example "Health" or "Rank". It is a number or a text, and is printed on the character card.
 
 See: [Players and Characters](Management-Players-and-Characters#character-stats)
+
+### Storage
+
+The personal files of a character on one network: folders and files that only the character reads and changes. A character has one Storage on each network it has; it keeps its files when the network is lost, and opens again when the network comes back. It holds up to 200 folders and files.
+
+See: [Storage](Web-Storage) · [Networks](Management-Networks#choose-the-default-network)
 
 ### Substance
 
