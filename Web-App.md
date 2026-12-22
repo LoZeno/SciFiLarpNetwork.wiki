@@ -20,6 +20,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Sign-in credentials](Web-Sign-In-Credentials) | Players | Create or replace a character's username and password with its access card |
 | [Character home](Web-Character-Home) | Players | See who is signed in, the character's inbox address and the features it can open |
 | [Contacts](Web-Contacts) | Players | Keep the inbox addresses of other people, with a name and notes |
+| [Storage](Web-Storage) | Players | Keep personal files in folders, on each network |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 
 A device with only one network skips network selection.
