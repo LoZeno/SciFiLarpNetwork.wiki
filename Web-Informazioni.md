@@ -48,5 +48,6 @@ La pagina mostra comunque la versione del client web. Dice **Non è stato possib
 
 ## Da sapere
 
+- Aperta da una pagina di un personaggio che ha fatto l'accesso, ha la stessa barra e la stessa [**Navigazione**](App-web#spostarsi-nellapp) delle altre. Aperta direttamente, o da una schermata prima dell'accesso, è blu e non le ha, così non mostra mai il personaggio che qualcun altro ha lasciato collegato.
 - La pagina non ha l'elenco **Lingua**. Mantiene la lingua della schermata da cui si è arrivati.
 - Il luogo dell'evento potrebbe non avere internet. In quel caso i collegamenti non si aprono, ma il resto della pagina funziona.
