@@ -12,10 +12,11 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 
 | Parte | Che cos'è |
 | --- | --- |
-| La barra in alto | Il nome della rete, con [**Informazioni**](Web-Informazioni) ed [**Esci**](Web-Accesso-alla-rete#uscire) a destra |
+| La barra in alto | Il nome della rete, l'ora, lo stato della connessione, [**Informazioni**](Web-Informazioni) ed [**Esci**](Web-Accesso-alla-rete#uscire) |
 | Il titolo del riquadro | Il titolo e il nome del personaggio |
 | **Indirizzo della casella** | L'[indirizzo](Glossario#indirizzo-della-casella) del personaggio su questa rete, da dare agli altri giocatori. Manca quando il personaggio non ha una casella aperta su questa rete. |
 | Le funzioni | Un pulsante per ogni funzione che il personaggio può aprire |
+| **Navigazione** | Apre l'elenco delle stesse funzioni da qualsiasi pagina: vedi [Spostarsi nell'app](App-web#spostarsi-nellapp) |
 
 ## Funzioni
 
@@ -27,7 +28,7 @@ Altre funzioni sono ancora in costruzione e compariranno qui man mano che sarann
 
 Alcune funzioni richiederanno un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione. Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
 
-Dopo una modifica alle abilità del personaggio, riaprire la pagina per vedere le nuove funzioni. Il personaggio non deve accedere di nuovo.
+Dopo una modifica alle abilità del personaggio, passare a un'altra pagina o riaprire questa per vedere le nuove funzioni. Il personaggio non deve accedere di nuovo.
 
 ## Da sapere
 
