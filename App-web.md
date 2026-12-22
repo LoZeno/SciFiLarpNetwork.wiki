@@ -20,6 +20,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Credenziali di accesso](Web-Credenziali-di-accesso) | I giocatori | Creare o sostituire il nome utente e la password di un personaggio con la sua tessera di accesso |
 | [Home del personaggio](Web-Home-del-personaggio) | I giocatori | Vedere chi è collegato, l'indirizzo della casella del personaggio e le funzioni che può aprire |
 | [Contatti](Web-Contatti) | I giocatori | Tenere gli indirizzi delle caselle di altre persone, con un nome e delle note |
+| [Archivio](Web-Archivio) | I giocatori | Tenere file personali in cartelle, su ogni rete |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |
 
 Un dispositivo con una sola rete salta la selezione della rete.
