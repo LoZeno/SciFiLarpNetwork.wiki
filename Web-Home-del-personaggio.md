@@ -23,6 +23,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | Funzione | A cosa serve | Chi la vede |
 | --- | --- | --- |
 | [**Contatti**](Web-Contatti) | La rubrica del personaggio | I personaggi con una casella aperta su questa rete |
+| [**Archivio**](Web-Archivio) | I file personali del personaggio | Tutti i personaggi |
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 
