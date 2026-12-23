@@ -27,8 +27,6 @@ La schermata si apre con **Giocatori e personaggi** nell'elenco di navigazione.
 | **Modifica** | Modifica il giocatore selezionato. |
 | **Rendi inattivo** / **Rendi attivo** | Indica un giocatore che non gioca più, o lo riattiva. |
 | **Archivia** / **Ripristina** | Nasconde dall'elenco un giocatore inattivo. |
-| **Statistiche dei personaggi…** | Apre l'elenco delle statistiche che ogni personaggio ha (vedi [Statistiche dei personaggi](#statistiche-dei-personaggi)). |
-| **File personali…** | Mostra le cartelle e i file del personaggio selezionato, su ognuna delle sue reti (vedi [File personali](Gestione-File-personali)). Attivo quando è selezionato un solo personaggio. Possono usarlo anche i lettori. |
 
 ### Personaggi (lato destro)
 
@@ -37,6 +35,7 @@ La schermata si apre con **Giocatori e personaggi** nell'elenco di navigazione.
 | Casella di ricerca e **Cerca** | Trova i personaggi di **tutti** i giocatori per nome o per numero. |
 | Casella **Identificativo QR** e **Trova da QR** | Trova il personaggio il cui cartellino ha questo codice QR. |
 | **Mostra archiviati** | Mostra anche i personaggi archiviati. |
+| **File personali…** | Mostra le cartelle e i file del personaggio selezionato, su ognuna delle sue reti (vedi [File personali](Gestione-File-personali)). Attivo quando è selezionato un solo personaggio. Possono usarlo anche i lettori. |
 | **Torna ai personaggi del giocatore** | Esce dalla ricerca e mostra di nuovo i personaggi del giocatore selezionato. |
 | Elenco dei personaggi | I personaggi del giocatore selezionato (o i risultati della ricerca), ognuno con numero e stato. Un personaggio con [nome utente e password](Web-Credenziali-di-accesso) per l'app web mostra anche il suo **Nome utente di accesso**. |
 | **Precedente** / **Successiva** | Passa da una pagina all'altra. |
@@ -175,17 +174,11 @@ Un nome in rosso si può comunque scegliere e aggiungere. I prerequisiti devono 
 
 ## Statistiche dei personaggi
 
-Fare clic su **Statistiche dei personaggi…** sotto l'elenco dei giocatori per vedere tutte le statistiche.
-
-![La finestra Statistiche dei personaggi](images/it/players-11-stats.png)
-
-- Selezionare una statistica, scrivere un **Nuovo nome** e fare clic su **Rinomina**. Ogni personaggio mantiene il suo valore.
-- **Archivia** nasconde una statistica dalla finestra del personaggio e dai cartellini. I personaggi mantengono i loro valori. Spuntare **Mostra archiviate** e fare clic su **Ripristina** per rimetterla.
-- Le nuove statistiche si aggiungono dalla finestra del personaggio, come spiegato sopra.
+Le statistiche si aggiungono dalla finestra del personaggio, come spiegato in [Aggiungere una nuova statistica](#aggiungere-una-nuova-statistica). Per vedere tutte le statistiche, rinominarne una o archiviarla, aprire **Statistiche dei personaggi** nell'elenco di navigazione (vedi [Statistiche dei personaggi](Gestione-Statistiche-dei-personaggi)).
 
 ## File personali
 
-Selezionare un personaggio e fare clic su **File personali…** sotto l'elenco dei giocatori per leggere le cartelle e i file che conserva nel suo [Archivio](Glossario#archivio) su ogni rete. Vedi [File personali](Gestione-File-personali).
+Selezionare un personaggio e fare clic su **File personali…**, accanto a **Mostra archiviati** sopra l'elenco dei personaggi, per leggere le cartelle e i file che conserva nel suo [Archivio](Glossario#archivio) su ogni rete. Vedi [File personali](Gestione-File-personali).
 
 ## Rendere inattivo un giocatore
 

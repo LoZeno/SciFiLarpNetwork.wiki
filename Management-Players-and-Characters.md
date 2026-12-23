@@ -27,8 +27,6 @@ Open the screen with **Players and Characters** in the navigation list.
 | **Edit** | Changes the selected player. |
 | **Make inactive** / **Make active** | Marks a player who no longer plays, or brings them back. |
 | **Archive** / **Unarchive** | Hides an inactive player from the list. |
-| **Character stats…** | Opens the list of stats that every character has (see [Character stats](#character-stats)). |
-| **Personal files…** | Shows the folders and files of the selected character, on each of its networks (see [Personal files](Management-Personal-Files)). On when one character is selected. Readers can use it too. |
 
 ### Characters (right side)
 
@@ -37,6 +35,7 @@ Open the screen with **Players and Characters** in the navigation list.
 | Search box and **Search** | Finds characters of **every** player by name or by number. |
 | **QR identifier** box and **Find by QR** | Finds the character whose card has this QR code. |
 | **Show archived** | Also shows archived characters. |
+| **Personal files…** | Shows the folders and files of the selected character, on each of its networks (see [Personal files](Management-Personal-Files)). On when one character is selected. Readers can use it too. |
 | **Back to the player's characters** | Leaves the search and shows the selected player's characters again. |
 | Character list | The characters of the selected player (or the search results), each with number and status. A character with a [username and password](Web-Sign-In-Credentials) for the web app also shows its **Sign-in username**. |
 | **Previous** / **Next** | Moves between pages. |
@@ -175,17 +174,11 @@ You can still choose a name in red and add it. The prerequisites must be met onl
 
 ## Character stats
 
-Click **Character stats…** under the player list to see every stat.
-
-![The Character stats window](images/en/players-11-stats.png)
-
-- Select a stat, type a **New name** and click **Rename**. Every character keeps its value.
-- **Archive** hides a stat from the character dialog and from the cards. Characters keep their values. Tick **Show archived** and click **Unarchive** to bring it back.
-- New stats are added from the character dialog, as explained above.
+You add stats from the character dialog, as explained in [Add a new stat](#add-a-new-stat). To see every stat, rename one or archive it, open **Character stats** in the navigation list (see [Character stats](Management-Character-Stats)).
 
 ## Personal files
 
-Select a character and click **Personal files…** under the player list to read the folders and files it keeps in its [Storage](Glossary#storage) on each network. See [Personal files](Management-Personal-Files).
+Select a character and click **Personal files…**, next to **Show archived** above the character list, to read the folders and files it keeps in its [Storage](Glossary#storage) on each network. See [Personal files](Management-Personal-Files).
 
 ## Make a player inactive
 
