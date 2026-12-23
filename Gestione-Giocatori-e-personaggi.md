@@ -32,10 +32,9 @@ La schermata si apre con **Giocatori e personaggi** nell'elenco di navigazione.
 
 | Controllo | A cosa serve |
 | --- | --- |
-| Casella di ricerca e **Cerca** | Trova i personaggi di **tutti** i giocatori per nome o per numero. |
+| Casella di ricerca e **Cerca** | Trova i personaggi di **tutti** i giocatori per nome, per numero o per [etichetta dell'Archivio](Gestione-File-personali#etichette-degli-archivi). |
 | Casella **Identificativo QR** e **Trova da QR** | Trova il personaggio il cui cartellino ha questo codice QR. |
 | **Mostra archiviati** | Mostra anche i personaggi archiviati. |
-| **File personali…** | Mostra le cartelle e i file del personaggio selezionato, su ognuna delle sue reti (vedi [File personali](Gestione-File-personali)). Attivo quando è selezionato un solo personaggio. Possono usarlo anche i lettori. |
 | **Torna ai personaggi del giocatore** | Esce dalla ricerca e mostra di nuovo i personaggi del giocatore selezionato. |
 | Elenco dei personaggi | I personaggi del giocatore selezionato (o i risultati della ricerca), ognuno con numero e stato. Un personaggio con [nome utente e password](Web-Credenziali-di-accesso) per l'app web mostra anche il suo **Nome utente di accesso**. |
 | **Precedente** / **Successiva** | Passa da una pagina all'altra. |
@@ -178,7 +177,7 @@ Le statistiche si aggiungono dalla finestra del personaggio, come spiegato in [A
 
 ## File personali
 
-Selezionare un personaggio e fare clic su **File personali…**, accanto a **Mostra archiviati** sopra l'elenco dei personaggi, per leggere le cartelle e i file che conserva nel suo [Archivio](Glossario#archivio) su ogni rete. Vedi [File personali](Gestione-File-personali).
+Per leggere le cartelle e i file che un personaggio conserva nel suo [Archivio](Glossario#archivio) su ogni rete, aprire **File personali** nell'elenco di navigazione (vedi [File personali](Gestione-File-personali)).
 
 ## Rendere inattivo un giocatore
 

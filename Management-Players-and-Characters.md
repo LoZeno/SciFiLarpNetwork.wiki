@@ -32,10 +32,9 @@ Open the screen with **Players and Characters** in the navigation list.
 
 | Control | What it does |
 | --- | --- |
-| Search box and **Search** | Finds characters of **every** player by name or by number. |
+| Search box and **Search** | Finds characters of **every** player by name, by number, or by a [Storage label](Management-Personal-Files#storage-labels). |
 | **QR identifier** box and **Find by QR** | Finds the character whose card has this QR code. |
 | **Show archived** | Also shows archived characters. |
-| **Personal files…** | Shows the folders and files of the selected character, on each of its networks (see [Personal files](Management-Personal-Files)). On when one character is selected. Readers can use it too. |
 | **Back to the player's characters** | Leaves the search and shows the selected player's characters again. |
 | Character list | The characters of the selected player (or the search results), each with number and status. A character with a [username and password](Web-Sign-In-Credentials) for the web app also shows its **Sign-in username**. |
 | **Previous** / **Next** | Moves between pages. |
@@ -178,7 +177,7 @@ You add stats from the character dialog, as explained in [Add a new stat](#add-a
 
 ## Personal files
 
-Select a character and click **Personal files…**, next to **Show archived** above the character list, to read the folders and files it keeps in its [Storage](Glossary#storage) on each network. See [Personal files](Management-Personal-Files).
+To read the folders and files a character keeps in their [Storage](Glossary#storage) on each network, open **Personal files** in the navigation list (see [Personal files](Management-Personal-Files)).
 
 ## Make a player inactive
 
