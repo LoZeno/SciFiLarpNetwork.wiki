@@ -341,7 +341,7 @@ See: [Species and character types](Management-Species-and-Character-Types) · [P
 
 Your own value that every character has, for example "Health" or "Rank". It is a number or a text, and is printed on the character card.
 
-See: [Players and Characters](Management-Players-and-Characters#character-stats)
+See: [Character stats](Management-Character-Stats) · [Players and Characters](Management-Players-and-Characters#add-a-new-stat)
 
 ### Storage
 

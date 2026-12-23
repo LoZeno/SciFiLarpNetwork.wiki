@@ -353,7 +353,7 @@ Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio) · [
 
 Un valore proprio che ogni personaggio ha, per esempio "Salute" o "Grado". È un numero o un testo, e viene stampato sul cartellino del personaggio.
 
-Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#statistiche-dei-personaggi)
+Vedi: [Statistiche dei personaggi](Gestione-Statistiche-dei-personaggi) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#aggiungere-una-nuova-statistica)
 
 ### Tema
 
