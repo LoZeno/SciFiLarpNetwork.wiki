@@ -10,7 +10,7 @@ Messages need characters with inboxes as sender and recipients, so create the [p
 
 ## How inboxes are shown
 
-The app shows an inbox as the character's running number, name and [inbox address](Glossary#inbox-address), for example `2 - Vex Tarn [#vex-tarn@core-planets]`. Archived characters are marked **(Archived)**.
+The app shows an inbox as the character's running number, name and [inbox address](Glossary#inbox-address), for example `2 - Vex Tarn [#vex-tarn@core-worlds]`. Archived characters are marked **(Archived)**.
 
 ## Who receives a message
 

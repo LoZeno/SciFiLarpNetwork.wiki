@@ -10,7 +10,7 @@ I messaggi hanno bisogno di personaggi con caselle come mittente e destinatari, 
 
 ## Come sono mostrate le caselle
 
-L'app mostra una casella con il numero progressivo e il nome del personaggio e l'[indirizzo della casella](Glossario#indirizzo-della-casella), per esempio `2 - Vex Tarn [#vex-tarn@core-planets]`. I personaggi archiviati sono segnati con **(Archiviato)**.
+L'app mostra una casella con il numero progressivo e il nome del personaggio e l'[indirizzo della casella](Glossario#indirizzo-della-casella), per esempio `2 - Vex Tarn [#vex-tarn@core-worlds]`. I personaggi archiviati sono segnati con **(Archiviato)**.
 
 ## Chi riceve un messaggio
 
