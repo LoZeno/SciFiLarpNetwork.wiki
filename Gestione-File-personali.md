@@ -18,6 +18,7 @@ Prima di iniziare servono:
 | Controllo | A cosa serve |
 | --- | --- |
 | **Cerca per nome, numero o etichetta dell'Archivio** | Trova i personaggi per nome, per numero del personaggio o per etichetta di un Archivio, come `#3f2c…@crew`. Fare clic su **Cerca** o premere Invio. |
+| **Mostra archiviati** | Trova anche i personaggi archiviati, segnati **(Archiviato)**. I loro file si possono ancora leggere. Selezionarla o deselezionarla ripete l'ultima ricerca. |
 | **Personaggio** | Sceglie uno dei personaggi trovati. Se la ricerca ne trova uno solo, viene scelto subito. |
 | **Archivio** | Sceglie quale Archivio mostrare. Ce n'è uno per ogni rete che il personaggio ha, in ordine di nome della rete, ognuno con la sua etichetta (vedi [Etichette degli Archivi](#etichette-degli-archivi)). Un Archivio indicato con **(chiuso)** appartiene a una rete che il personaggio non ha più (vedi [Archivi chiusi](#archivi-chiusi)). Se il personaggio ha un solo Archivio, viene scelto subito e l'elenco è disattivato. |
 | **Ordine** | Ordina l'albero **Per nome**, dalla A alla Z, o **Per creazione**, dal più vecchio. Le cartelle vengono sempre prima dei file. |
@@ -28,7 +29,7 @@ Prima di iniziare servono:
 ## Vedere i file di un personaggio
 
 1. Fare clic su **File personali** nell'elenco di navigazione.
-2. Scrivere il nome, il numero o l'etichetta dell'Archivio del personaggio e fare clic su **Cerca**.
+2. Scrivere il nome, il numero o l'etichetta dell'Archivio del personaggio e fare clic su **Cerca**. Per un personaggio archiviato, selezionare anche **Mostra archiviati**.
 3. Se vengono trovati più personaggi, sceglierne uno in **Personaggio**.
 4. Scegliere un **Archivio**.
 5. Aprire le cartelle e fare clic su un file per leggerlo.

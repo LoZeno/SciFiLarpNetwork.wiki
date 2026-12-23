@@ -18,6 +18,7 @@ Before you start, you need:
 | Control | What it does |
 | --- | --- |
 | **Search by name, number or Storage label** | Finds characters by name, by character number, or by a Storage label such as `#3f2c…@crew`. Click **Search** or press Enter. |
+| **Show archived** | Also finds archived characters, marked **(Archived)**. Their files can still be read. Ticking or clearing it repeats the last search. |
 | **Character** | Chooses one of the characters found. When the search finds only one, it is chosen at once. |
 | **Storage** | Chooses which Storage to show. There is one for each network the character has, sorted by network name, each with its label (see [Storage labels](#storage-labels)). A Storage marked **(closed)** belongs to a network the character no longer has (see [Closed Storages](#closed-storages)). When the character has only one Storage, it is chosen at once and the list is switched off. |
 | **Order** | Sorts the tree **By name**, A to Z, or **By creation**, oldest first. Folders always come before files. |
@@ -28,7 +29,7 @@ Before you start, you need:
 ## See the files of a character
 
 1. Click **Personal files** in the navigation list.
-2. Type the character's name, number or Storage label, and click **Search**.
+2. Type the character's name, number or Storage label, and click **Search**. For an archived character, tick **Show archived** too.
 3. If more than one character is found, choose one in **Character**.
 4. Choose a **Storage**.
 5. Open the folders and click a file to read it.
