@@ -22,6 +22,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 
 | Feature | What it is for | Who sees it |
 | --- | --- | --- |
+| [**Messages**](Web-Messages) | The messages of the character's inbox. The button says how many are unread, for example **Messages: 2 unread**, or **Messages: no unread**. The number changes by itself when a message arrives or is read. | Characters with an open inbox on this network |
 | [**Contacts**](Web-Contacts) | The character's address book | Characters with an open inbox on this network |
 | [**Storage**](Web-Storage) | The character's personal files | Every character |
 

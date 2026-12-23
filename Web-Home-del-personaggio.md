@@ -22,6 +22,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 
 | Funzione | A cosa serve | Chi la vede |
 | --- | --- | --- |
+| [**Messaggi**](Web-Messaggi) | I messaggi della casella del personaggio. Il pulsante dice quanti sono da leggere, per esempio **Messaggi: 2 da leggere**, oppure **Messaggi: niente da leggere**. Il numero cambia da solo quando un messaggio arriva o viene letto. | I personaggi con una casella aperta su questa rete |
 | [**Contatti**](Web-Contatti) | La rubrica del personaggio | I personaggi con una casella aperta su questa rete |
 | [**Archivio**](Web-Archivio) | I file personali del personaggio | Tutti i personaggi |
 
