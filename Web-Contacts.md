@@ -74,6 +74,20 @@ If you leave the form before saving, the app asks **Save your changes before you
 
 The form's own **Cancel** button does not ask.
 
+## Contacts that follow a sender
+
+You can also add the sender of a received message with **Add to contacts** in [Messages](Web-Messages#add-the-sender-to-your-contacts). The address is filled in, and the name is the sender's inbox name, which you can change.
+
+A contact added this way follows the sender's inbox. If that inbox is renamed, the contact shows the new address, and your messages still reach it. Changing the contact's name or notes keeps this. Changing its **Address** stops it: the contact then becomes one added by hand, and goes to the address as written.
+
+If you already added the sender's address by hand, **Add to contacts** offers **Link to this sender** instead. That contact keeps its name and notes, and follows the inbox from then on.
+
+## Write to a contact
+
+In a new message in [Messages](Web-Messages#pick-contacts-as-recipients), click **Choose contact** and click a contact to make it a recipient. A contact that follows a sender reaches that inbox under its current name. A contact added by hand goes to its address as written.
+
+If a chosen contact that follows a sender is removed, or its address is changed, before the message is sent, the message is not sent: remove the contact from the recipients and choose it again.
+
 ## Good to know
 
 - The contacts belong to the character's inbox on this network. On another network the same character has other contacts.

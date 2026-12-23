@@ -74,6 +74,20 @@ Se si lascia il modulo prima di salvare, l'app chiede **Vuoi salvare le modifich
 
 Il pulsante **Annulla** del modulo non chiede niente.
 
+## Contatti che seguono un mittente
+
+Si può aggiungere anche il mittente di un messaggio ricevuto, con **Aggiungi ai contatti** nei [Messaggi](Web-Messaggi#aggiungere-il-mittente-ai-contatti). L'indirizzo è già scritto, e il nome è il nome della casella del mittente, che si può cambiare.
+
+Un contatto aggiunto così segue la casella del mittente. Se quella casella viene rinominata, il contatto mostra il nuovo indirizzo, e i messaggi la raggiungono ancora. Cambiare il nome o le note del contatto non cambia questo. Cambiare il suo **Indirizzo** sì: il contatto diventa allora uno aggiunto a mano, e va all'indirizzo così com'è scritto.
+
+Se l'indirizzo del mittente era già stato aggiunto a mano, **Aggiungi ai contatti** propone invece **Collega a questo mittente**. Quel contatto tiene il nome e le note, e da quel momento segue la casella.
+
+## Scrivere a un contatto
+
+In un nuovo messaggio nei [Messaggi](Web-Messaggi#scegliere-i-contatti-come-destinatari), fare clic su **Scegli contatto** e poi su un contatto per farlo diventare un destinatario. Un contatto che segue un mittente raggiunge quella casella con il suo nome attuale. Un contatto aggiunto a mano va al suo indirizzo così com'è scritto.
+
+Se un contatto scelto che segue un mittente viene eliminato, o ne viene cambiato l'indirizzo, prima dell'invio, il messaggio non parte: togliere il contatto dai destinatari e sceglierlo di nuovo.
+
 ## Da sapere
 
 - I contatti appartengono alla casella del personaggio su questa rete. Su un'altra rete lo stesso personaggio ha altri contatti.
