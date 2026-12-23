@@ -30,6 +30,7 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | [Eventi](Gestione-Eventi) | Giorni dell'evento, personaggi iscritti e punti esperienza |
 | [Stampe eventi](Gestione-Stampe-eventi) | Tutto ciò che va stampato per un evento, in un colpo solo |
 | [Messaggi](Gestione-Messaggi) | Leggere e inviare messaggi di gioco tra personaggi |
+| [File personali](Gestione-File-personali) | Trovare un personaggio e leggere le cartelle e i file dei suoi Archivi |
 | [Notizie](Gestione-Notizie) | Le notizie mostrate su ogni rete |
 | [Oggetti](Gestione-Oggetti) | Oggetti di gioco, i loro componenti e i cartellini stampati |
 | [Sostanze](Gestione-Sostanze) | Ingredienti, medicinali, tossine e droghe, con ricette e cartellini |
@@ -37,7 +38,7 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | [Condizioni](Gestione-Condizioni) | Malattie, impianti e altre condizioni che un personaggio può avere |
 | [Modelli dei cartellini](Gestione-Modelli-dei-cartellini) | L'aspetto di ogni cartellino stampato |
 
-La [Libreria multimediale](Gestione-Libreria-multimediale) non è nell'elenco di navigazione: si apre dalle schermate Notizie, Messaggi e Datapad. Nemmeno i [File personali](Gestione-File-personali) di un personaggio sono nell'elenco: si aprono dalla schermata Giocatori e personaggi.
+La [Libreria multimediale](Gestione-Libreria-multimediale) non è nell'elenco di navigazione: si apre dalle schermate Notizie, Messaggi e Datapad.
 
 ## Ordine consigliato per un nuovo gioco
 

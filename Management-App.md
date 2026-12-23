@@ -30,6 +30,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [Events](Management-Events) | Event days, registered characters and experience points |
 | [Event printing](Management-Event-Printing) | Everything to print for one event, in one go |
 | [Messages](Management-Messages) | Read and send in-game messages between characters |
+| [Personal files](Management-Personal-Files) | Find a character and read the folders and files in their Storages |
 | [News](Management-News) | News stories shown on each network |
 | [Items](Management-Items) | Game objects, their components and their printed cards |
 | [Substances](Management-Substances) | Ingredients, medicines, toxins and drugs, with recipes and cards |
@@ -37,7 +38,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [Conditions](Management-Conditions) | Diseases, implants and other conditions a character can have |
 | [Card templates](Management-Card-Templates) | The look of every printed card |
 
-The [Media library](Management-Media-Library) is not in the navigation list: you open it from the News, Messages and Datapads screens. The [Personal files](Management-Personal-Files) of a character are not in the list either: you open them from the Players and Characters screen.
+The [Media library](Management-Media-Library) is not in the navigation list: you open it from the News, Messages and Datapads screens.
 
 ## Suggested order for a new game
 
