@@ -28,6 +28,7 @@ La schermata si apre con **Giocatori e personaggi** nell'elenco di navigazione.
 | **Rendi inattivo** / **Rendi attivo** | Indica un giocatore che non gioca più, o lo riattiva. |
 | **Archivia** / **Ripristina** | Nasconde dall'elenco un giocatore inattivo. |
 | **Statistiche dei personaggi…** | Apre l'elenco delle statistiche che ogni personaggio ha (vedi [Statistiche dei personaggi](#statistiche-dei-personaggi)). |
+| **File personali…** | Mostra le cartelle e i file del personaggio selezionato, su ognuna delle sue reti (vedi [File personali](Gestione-File-personali)). Attivo quando è selezionato un solo personaggio. Possono usarlo anche i lettori. |
 
 ### Personaggi (lato destro)
 
@@ -181,6 +182,10 @@ Fare clic su **Statistiche dei personaggi…** sotto l'elenco dei giocatori per 
 - Selezionare una statistica, scrivere un **Nuovo nome** e fare clic su **Rinomina**. Ogni personaggio mantiene il suo valore.
 - **Archivia** nasconde una statistica dalla finestra del personaggio e dai cartellini. I personaggi mantengono i loro valori. Spuntare **Mostra archiviate** e fare clic su **Ripristina** per rimetterla.
 - Le nuove statistiche si aggiungono dalla finestra del personaggio, come spiegato sopra.
+
+## File personali
+
+Selezionare un personaggio e fare clic su **File personali…** sotto l'elenco dei giocatori per leggere le cartelle e i file che conserva nel suo [Archivio](Glossario#archivio) su ogni rete. Vedi [File personali](Gestione-File-personali).
 
 ## Rendere inattivo un giocatore
 

@@ -28,6 +28,7 @@ Open the screen with **Players and Characters** in the navigation list.
 | **Make inactive** / **Make active** | Marks a player who no longer plays, or brings them back. |
 | **Archive** / **Unarchive** | Hides an inactive player from the list. |
 | **Character stats…** | Opens the list of stats that every character has (see [Character stats](#character-stats)). |
+| **Personal files…** | Shows the folders and files of the selected character, on each of its networks (see [Personal files](Management-Personal-Files)). On when one character is selected. Readers can use it too. |
 
 ### Characters (right side)
 
@@ -181,6 +182,10 @@ Click **Character stats…** under the player list to see every stat.
 - Select a stat, type a **New name** and click **Rename**. Every character keeps its value.
 - **Archive** hides a stat from the character dialog and from the cards. Characters keep their values. Tick **Show archived** and click **Unarchive** to bring it back.
 - New stats are added from the character dialog, as explained above.
+
+## Personal files
+
+Select a character and click **Personal files…** under the player list to read the folders and files it keeps in its [Storage](Glossary#storage) on each network. See [Personal files](Management-Personal-Files).
 
 ## Make a player inactive
 
