@@ -27,9 +27,9 @@ Prima di iniziare servono:
 ## Vedere i file di un personaggio
 
 1. In [Giocatori e personaggi](Gestione-Giocatori-e-personaggi), selezionare il giocatore, poi il personaggio. Selezionare un solo personaggio.
-2. Fare clic su **File personali…** sotto l'elenco dei giocatori.
+2. Fare clic su **File personali…**, accanto a **Mostra archiviati** sopra l'elenco dei personaggi.
 
-   ![Il pulsante File personali… sotto l'elenco dei giocatori](images/it/players-2-character-selected.png)
+   ![Il pulsante File personali… accanto a Mostra archiviati, sopra l'elenco dei personaggi](images/it/players-2-character-selected.png)
 
 3. Scegliere un **Archivio**.
 4. Aprire le cartelle e fare clic su un file per leggerlo.

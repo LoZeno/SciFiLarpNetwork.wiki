@@ -27,9 +27,9 @@ Before you start, you need:
 ## See the files of a character
 
 1. In [Players and Characters](Management-Players-and-Characters), select the player, then the character. Select only one character.
-2. Click **Personal files…** under the player list.
+2. Click **Personal files…**, next to **Show archived** above the character list.
 
-   ![The Personal files… button under the player list](images/en/players-2-character-selected.png)
+   ![The Personal files… button next to Show archived, above the character list](images/en/players-2-character-selected.png)
 
 3. Choose a **Storage**.
 4. Open the folders and click a file to read it.
