@@ -66,4 +66,5 @@ Per ora ogni cartella e ogni file di un Archivio è al livello 0, quindi non com
 
 - La schermata mostra l'Archivio com'era quando è stato caricato. Fare clic su **Ricarica** per vedere le modifiche successive.
 - Se un file è stato rimosso dopo il caricamento dell'albero, facendo clic su di esso compare **Non è stato possibile trovare le informazioni richieste.** Fare clic su **Ricarica**.
+- Se la rete non risponde durante il caricamento, compare un errore. Fare clic su **Ricarica** per riprovare.
 - Gli orari sono mostrati nel fuso orario del computer.

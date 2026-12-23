@@ -66,4 +66,5 @@ For now, every folder and file in a Storage is at level 0, so no level and no ga
 
 - The screen shows the Storage as it was when it loaded. Click **Reload** to see later changes.
 - If a file was removed after the tree loaded, clicking it shows **The requested information could not be found.** Click **Reload**.
+- If the network fails while loading, an error appears. Click **Reload** to try again.
 - Times are shown in your computer's time zone.
