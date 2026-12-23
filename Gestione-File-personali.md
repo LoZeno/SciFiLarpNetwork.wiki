@@ -34,7 +34,7 @@ Prima di iniziare servono:
 4. Scegliere un **Archivio**.
 5. Aprire le cartelle e fare clic su un file per leggerlo.
 
-Se nulla corrisponde, la schermata mostra **Nessun risultato trovato.** Un Archivio che il personaggio non ha mai usato mostra **Questo Archivio non ha cartelle né file.** Un personaggio senza reti mostra **Questo personaggio non ha alcun Archivio.**
+Se nulla corrisponde, la schermata mostra **Nessun risultato trovato.** Se corrispondono più di 50 personaggi, sono elencati solo i primi 50 e la schermata chiede di scrivere una parte più lunga del nome, o il numero. Un Archivio che il personaggio non ha mai usato mostra **Questo Archivio non ha cartelle né file.** Un personaggio senza reti mostra **Questo personaggio non ha alcun Archivio.**
 
 Un file o una cartella mostra come **Ultima modifica** il momento in cui è stato aggiunto, modificato o rinominato. Spostarlo in un'altra cartella non la cambia.
 

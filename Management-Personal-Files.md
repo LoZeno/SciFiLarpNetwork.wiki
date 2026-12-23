@@ -34,7 +34,7 @@ Before you start, you need:
 4. Choose a **Storage**.
 5. Open the folders and click a file to read it.
 
-If nothing matches, the screen shows **No results found.** A Storage the character never used shows **This Storage has no folders or files.** A character with no networks shows **This character has no Storage.**
+If nothing matches, the screen shows **No results found.** If more than 50 characters match, only the first 50 are listed, and the screen says to type more of the name, or the number. A Storage the character never used shows **This Storage has no folders or files.** A character with no networks shows **This character has no Storage.**
 
 A file or folder shows **Last changed** when it was added, edited or renamed. Moving it to another folder does not change it.
 
