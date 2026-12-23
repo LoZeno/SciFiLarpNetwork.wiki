@@ -36,7 +36,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [Conditions](Management-Conditions) | Diseases, implants and other conditions a character can have |
 | [Card templates](Management-Card-Templates) | The look of every printed card |
 
-The [Media library](Management-Media-Library) is not in the navigation list: you open it from the News, Messages and Datapads screens.
+The [Media library](Management-Media-Library) is not in the navigation list: you open it from the News, Messages and Datapads screens. The [Personal files](Management-Personal-Files) of a character are not in the list either: you open them from the Players and Characters screen.
 
 ## Suggested order for a new game
 

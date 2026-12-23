@@ -36,7 +36,7 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | [Condizioni](Gestione-Condizioni) | Malattie, impianti e altre condizioni che un personaggio può avere |
 | [Modelli dei cartellini](Gestione-Modelli-dei-cartellini) | L'aspetto di ogni cartellino stampato |
 
-La [Libreria multimediale](Gestione-Libreria-multimediale) non è nell'elenco di navigazione: si apre dalle schermate Notizie, Messaggi e Datapad.
+La [Libreria multimediale](Gestione-Libreria-multimediale) non è nell'elenco di navigazione: si apre dalle schermate Notizie, Messaggi e Datapad. Nemmeno i [File personali](Gestione-File-personali) di un personaggio sono nell'elenco: si aprono dalla schermata Giocatori e personaggi.
 
 ## Ordine consigliato per un nuovo gioco
 
