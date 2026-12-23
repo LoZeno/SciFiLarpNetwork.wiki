@@ -2,9 +2,9 @@
 
 # File personali
 
-La finestra **File personali** mostra l'[Archivio](Glossario#archivio) di un personaggio: le cartelle e i file che conserva su ogni rete, come il personaggio li vede nell'[app web](Web-Archivio). La finestra si limita a leggere. I personaggi cambiano i propri file nell'app web.
+La schermata **File personali** mostra gli [Archivi](Glossario#archivio) di un personaggio: le cartelle e i file che conserva su ogni rete, come il personaggio li vede nell'[app web](Web-Archivio). La schermata si limita a leggere. I personaggi cambiano i propri file nell'app web.
 
-Possono aprirla sia gli amministratori sia i lettori.
+Possono aprirla sia gli amministratori sia i lettori. Si trova nell'elenco di navigazione, dopo **Messaggi**.
 
 Prima di iniziare servono:
 
@@ -17,40 +17,52 @@ Prima di iniziare servono:
 
 | Controllo | A cosa serve |
 | --- | --- |
-| **Archivio** | Sceglie quale Archivio mostrare. Ce n'è uno per ogni rete che il personaggio ha, in ordine di nome della rete. Un Archivio indicato con **(chiuso)** appartiene a una rete che il personaggio non ha più (vedi [Archivi chiusi](#archivi-chiusi)). Se il personaggio ha un solo Archivio, viene scelto subito. |
+| **Cerca per nome, numero o etichetta dell'Archivio** | Trova i personaggi per nome, per numero del personaggio o per etichetta di un Archivio, come `#3f2c…@crew`. Fare clic su **Cerca** o premere Invio. |
+| **Personaggio** | Sceglie uno dei personaggi trovati. Se la ricerca ne trova uno solo, viene scelto subito. |
+| **Archivio** | Sceglie quale Archivio mostrare. Ce n'è uno per ogni rete che il personaggio ha, in ordine di nome della rete, ognuno con la sua etichetta (vedi [Etichette degli Archivi](#etichette-degli-archivi)). Un Archivio indicato con **(chiuso)** appartiene a una rete che il personaggio non ha più (vedi [Archivi chiusi](#archivi-chiusi)). Se il personaggio ha un solo Archivio, viene scelto subito e l'elenco è disattivato. |
 | **Ordine** | Ordina l'albero **Per nome**, dalla A alla Z, o **Per creazione**, dal più vecchio. Le cartelle vengono sempre prima dei file. |
 | **Cartelle e file** | L'albero dell'Archivio scelto. Fare clic sulla freccia accanto a una cartella per aprirla o chiuderla. Fare clic su una cartella o su un file per vederlo a destra. |
-| **Elemento selezionato** | Il nome della cartella o del file e il suo [livello di cifratura](Glossario#livello-di-cifratura). Per un file, il suo testo, con immagini e video. |
-| **Ricarica** | Carica di nuovo l'Archivio, per vedere le ultime modifiche del personaggio. Le cartelle aperte restano aperte. |
-| **Chiudi** | Chiude la finestra. |
+| **Elemento selezionato** | Il nome della cartella o del file, quando è stato creato, quando è stato modificato l'ultima volta e il suo [livello di cifratura](Glossario#livello-di-cifratura). Per un file, il suo testo, con immagini e video. |
+| **Ricarica** | Carica di nuovo gli Archivi, per vedere le ultime modifiche del personaggio. L'Archivio scelto, le cartelle aperte e l'elemento selezionato restano. |
 
 ## Vedere i file di un personaggio
 
-1. In [Giocatori e personaggi](Gestione-Giocatori-e-personaggi), selezionare il giocatore, poi il personaggio. Selezionare un solo personaggio.
-2. Fare clic su **File personali…**, accanto a **Mostra archiviati** sopra l'elenco dei personaggi.
+1. Fare clic su **File personali** nell'elenco di navigazione.
+2. Scrivere il nome, il numero o l'etichetta dell'Archivio del personaggio e fare clic su **Cerca**.
+3. Se vengono trovati più personaggi, sceglierne uno in **Personaggio**.
+4. Scegliere un **Archivio**.
+5. Aprire le cartelle e fare clic su un file per leggerlo.
 
-   ![Il pulsante File personali… accanto a Mostra archiviati, sopra l'elenco dei personaggi](images/it/players-2-character-selected.png)
+Se nulla corrisponde, la schermata mostra **Nessun risultato trovato.** Un Archivio che il personaggio non ha mai usato mostra **Questo Archivio non ha cartelle né file.** Un personaggio senza reti mostra **Questo personaggio non ha alcun Archivio.**
 
-3. Scegliere un **Archivio**.
-4. Aprire le cartelle e fare clic su un file per leggerlo.
+Un file o una cartella mostra come **Ultima modifica** il momento in cui è stato aggiunto, modificato o rinominato. Spostarlo in un'altra cartella non la cambia.
 
-Un Archivio che il personaggio non ha mai usato mostra **Questo Archivio non ha cartelle né file.** Un personaggio senza reti mostra **Questo personaggio non ha alcun Archivio.**
+## Etichette degli Archivi
+
+Ogni Archivio che il personaggio ha usato mostra la sua etichetta, per esempio `Crew · #3f2c9a10-…@crew`: l'identificativo dell'Archivio, poi `@` e il codice della rete. È la stessa etichetta che un hacker vede per un account senza una casella di posta aperta, così si capisce di quale Archivio parla un giocatore.
+
+Per trovare il personaggio da un'etichetta, scriverla nella ricerca. La ricerca accetta anche il solo identificativo, con o senza `#`, e non distingue maiuscole e minuscole nel codice della rete. Un'etichetta con il codice di un'altra rete non trova nulla.
+
+Un Archivio che nessuno ha ancora usato non ha un identificativo, quindi mostra **Non ancora usato**. Aprirlo qui non gliene assegna uno.
+
+Anche la ricerca dei personaggi in [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) trova i personaggi per etichetta.
 
 ## Archivi chiusi
 
-Quando un personaggio perde una rete, conserva il suo Archivio su quella rete, ma non può aprirlo nell'app web. La finestra lo elenca comunque, indicato con **(chiuso)**, così si può leggere ciò che contiene. L'Archivio si riapre, invariato, quando il personaggio riottiene la rete.
+Quando un personaggio perde una rete, conserva il suo Archivio su quella rete, ma non può aprirlo nell'app web. La schermata lo elenca comunque, indicato con **(chiuso)**, così si può leggere ciò che contiene. L'Archivio si riapre, invariato, quando il personaggio riottiene la rete.
 
 Una rete che il personaggio non ha più compare solo se il suo Archivio contiene qualcosa.
 
-![Un Archivio chiuso](images/it/personal-files-2-closed-storage.png)
+![L'elenco degli Archivi, con un Archivio chiuso e uno non ancora usato](images/it/personal-files-2-closed-storage.png)
 
 ## Livelli di cifratura
 
-La finestra mostra ogni cartella e ogni file, qualunque sia il suo livello. Una cartella o un file con un livello diverso da 0 lo mostra nell'albero, per esempio "Contatti (livello 2)". Un elemento che richiede un [hack a parte](Glossario#hack-a-parte) è indicato anche con **[hack a parte]**, e il riquadro **Elemento selezionato** spiega perché.
+La schermata mostra ogni cartella e ogni file, qualunque sia il suo livello. Una cartella o un file con un livello diverso da 0 lo mostra nell'albero, per esempio "Contatti (livello 2)". Un elemento che richiede un [hack a parte](Glossario#hack-a-parte) è indicato anche con **[hack a parte]**, e il riquadro **Elemento selezionato** spiega perché.
 
 Per ora ogni cartella e ogni file di un Archivio è al livello 0, quindi non compaiono ancora livelli né hack a parte. I livelli negli Archivi arrivano con un aggiornamento successivo.
 
 ## Da sapere
 
-- La finestra mostra l'Archivio com'era quando è stata aperta. Fare clic su **Ricarica** per vedere le modifiche successive.
+- La schermata mostra l'Archivio com'era quando è stato caricato. Fare clic su **Ricarica** per vedere le modifiche successive.
 - Se un file è stato rimosso dopo il caricamento dell'albero, facendo clic su di esso compare **Non è stato possibile trovare le informazioni richieste.** Fare clic su **Ricarica**.
+- Gli orari sono mostrati nel fuso orario del computer.
