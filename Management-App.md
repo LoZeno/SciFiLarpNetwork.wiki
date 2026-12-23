@@ -21,9 +21,10 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | Navigation entry | What it is for |
 | --- | --- |
 | [Administrator accounts](Management-Administrator-Accounts) | Who can sign in to the Management app, and what they can do |
-| [Players and Characters](Management-Players-and-Characters) | The real people, their characters, character stats and character cards |
+| [Players and Characters](Management-Players-and-Characters) | The real people, their characters and character cards |
 | [Talents and skills](Management-Talents-and-Skills) | The skills characters can learn, grouped into talents |
 | [Species and character types](Management-Species-and-Character-Types) | The species of characters, with their baseline skills, and the character types, with their talent limits and baseline talents |
+| [Character stats](Management-Character-Stats) | The stats every character has, to rename or archive them |
 | [Networks](Management-Networks) | The in-game networks (for example, one per faction or government) |
 | [Registered devices](Management-Registered-Devices) | The browsers players use at the venue, the networks each one opens, and the codes that register new ones |
 | [Events](Management-Events) | Event days, registered characters and experience points |

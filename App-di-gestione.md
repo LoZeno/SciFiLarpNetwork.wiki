@@ -21,9 +21,10 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | Voce di navigazione | A cosa serve |
 | --- | --- |
 | [Account amministratore](Gestione-Account-amministratore) | Chi può accedere all'app di gestione e cosa può fare |
-| [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) | Le persone reali, i loro personaggi, le statistiche e i cartellini dei personaggi |
+| [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) | Le persone reali, i loro personaggi e i cartellini dei personaggi |
 | [Attitudini e abilità](Gestione-Attitudini-e-abilita) | Le abilità che i personaggi possono apprendere, raggruppate in attitudini |
 | [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio) | Le specie dei personaggi, con le loro abilità di base, e i tipi di personaggio, con i loro limiti di attitudini e attitudini di base |
+| [Statistiche dei personaggi](Gestione-Statistiche-dei-personaggi) | Le statistiche che ogni personaggio ha, per rinominarle o archiviarle |
 | [Reti](Gestione-Reti) | Le reti di gioco (per esempio una per fazione o governo) |
 | [Dispositivi registrati](Gestione-Dispositivi-registrati) | I browser che i giocatori usano sul luogo dell'evento, le reti che ognuno apre, e i codici che registrano quelli nuovi |
 | [Eventi](Gestione-Eventi) | Giorni dell'evento, personaggi iscritti e punti esperienza |
