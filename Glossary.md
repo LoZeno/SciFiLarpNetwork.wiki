@@ -345,9 +345,9 @@ See: [Players and Characters](Management-Players-and-Characters#character-stats)
 
 ### Storage
 
-The personal files of a character on one network: folders and files that only the character reads and changes. A character has one Storage on each network it has; it keeps its files when the network is lost, and opens again when the network comes back. It holds up to 200 folders and files.
+The personal files of a character on one network: folders and files that only the character changes. Organisers can read them in the Management app. A character has one Storage on each network it has; it keeps its files when the network is lost, and opens again when the network comes back. Until then the Storage is **closed**: the character cannot open it, but the Management app still shows it. It holds up to 200 folders and files.
 
-See: [Storage](Web-Storage) · [Networks](Management-Networks#choose-the-default-network)
+See: [Storage](Web-Storage) · [Personal files](Management-Personal-Files) · [Networks](Management-Networks#choose-the-default-network)
 
 ### Substance
 

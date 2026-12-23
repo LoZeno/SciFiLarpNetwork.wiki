@@ -36,9 +36,9 @@ Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi) · [Attitudini e
 
 ### Archivio
 
-I file personali di un personaggio su una rete: cartelle e file che solo il personaggio legge e cambia. Un personaggio ha un Archivio su ogni rete che ha; conserva i suoi file quando perde la rete e si riapre quando la riottiene. Contiene al massimo 200 cartelle e file.
+I file personali di un personaggio su una rete: cartelle e file che solo il personaggio cambia. Gli organizzatori possono leggerli nell'app di gestione. Un personaggio ha un Archivio su ogni rete che ha; conserva i suoi file quando perde la rete e si riapre quando la riottiene. Fino ad allora l'Archivio è **chiuso**: il personaggio non può aprirlo, ma l'app di gestione lo mostra comunque. Contiene al massimo 200 cartelle e file.
 
-Vedi: [Archivio](Web-Archivio) · [Reti](Gestione-Reti#scegliere-la-rete-predefinita)
+Vedi: [Archivio](Web-Archivio) · [File personali](Gestione-File-personali) · [Reti](Gestione-Reti#scegliere-la-rete-predefinita)
 
 ### Attitudine
 
