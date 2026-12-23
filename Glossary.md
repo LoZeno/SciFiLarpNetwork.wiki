@@ -25,6 +25,12 @@ Hides something that is no longer used from the lists and from new choices, with
 
 See: [Players and Characters](Management-Players-and-Characters) · [Talents and skills](Management-Talents-and-Skills#archive-a-talent-or-skill) · [Events](Management-Events) · [Items](Management-Items) · [Substances](Management-Substances) · [Datapads](Management-Datapads) · [Conditions](Management-Conditions)
 
+### Attachment
+
+A copy of a file from a character's [Storage](#storage) that a player sends with a [message](#message), up to 5 per message. The copy is made when the message is sent, so later changes to the file do not affect it. Recipients can save it to their own Storage.
+
+See: [Messages (web)](Web-Messages#attach-files) · [Messages](Management-Messages#messages-sent-by-players)
+
 ### Baseline skill
 
 A [skill](#skill) a character gets for free from its [species](#species), once or more. It costs no points, needs no [talent](#talent) and none of its prerequisites, and counts as owned for the prerequisites of other skills. Characters keep the baseline skills they got, even if the species later gives others, until you click **Update baseline talents and skills**.
@@ -81,9 +87,9 @@ See: [Conditions](Management-Conditions)
 
 ### Contact
 
-An entry in the address book a [character](#character) keeps in the web app: a name, an [inbox address](#inbox-address) and notes. The contacts belong to the character's [inbox](#inbox), so each [network](#network) has its own.
+An entry in the address book a [character](#character) keeps in the web app: a name, an [inbox address](#inbox-address) and notes. The contacts belong to the character's [inbox](#inbox), so each [network](#network) has its own. A contact added from a received message follows the sender's inbox, so it still reaches it after the inbox is renamed.
 
-See: [Contacts](Web-Contacts)
+See: [Contacts](Web-Contacts) · [Add the sender to your contacts](Web-Messages#add-the-sender-to-your-contacts)
 
 ### Copy
 
@@ -213,9 +219,9 @@ See: [Media library](Management-Media-Library)
 
 ### Message
 
-An in-game message from one character's [inbox](#inbox) to the inboxes of one or more characters. A recipient gets it only when its inbox is open and the two characters share a network; otherwise the recipient is [not delivered](#not-delivered). Organisers can read every message and send messages in the name of any character.
+An in-game message from one character's [inbox](#inbox) to the inboxes of one or more characters. A recipient gets it only when its inbox is open and the two characters share a network; otherwise the recipient is [not delivered](#not-delivered). Organisers can read every message and send messages in the name of any character. Players read and send the messages of their own inbox in the web app.
 
-See: [Messages](Management-Messages)
+See: [Messages](Management-Messages) · [Messages (web)](Web-Messages)
 
 ### Navigation
 

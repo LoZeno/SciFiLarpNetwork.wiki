@@ -22,6 +22,12 @@ Far accedere un [personaggio](#personaggio) a una [rete](#rete) su un [dispositi
 
 Vedi: [Accesso alla rete](Web-Accesso-alla-rete)
 
+### Allegato
+
+La copia di un file dell'[Archivio](#archivio) di un personaggio che un giocatore invia con un [messaggio](#messaggio), fino a 5 per messaggio. La copia è fatta al momento dell'invio, quindi le modifiche successive al file non la toccano. I destinatari possono salvarla nel proprio Archivio.
+
+Vedi: [Messaggi (web)](Web-Messaggi#allegare-file) · [Messaggi](Gestione-Messaggi#messaggi-inviati-dai-giocatori)
+
 ### Amministratore
 
 Un account che può vedere e modificare tutto nell'app di gestione, compresi gli altri account. C'è sempre almeno un amministratore.
@@ -93,9 +99,9 @@ Vedi: [Condizioni](Gestione-Condizioni)
 
 ### Contatto
 
-Una voce della rubrica che un [personaggio](#personaggio) tiene nell'app web: un nome, un [indirizzo della casella](#indirizzo-della-casella) e delle note. I contatti appartengono alla [casella](#casella) del personaggio, quindi ogni [rete](#rete) ha i suoi.
+Una voce della rubrica che un [personaggio](#personaggio) tiene nell'app web: un nome, un [indirizzo della casella](#indirizzo-della-casella) e delle note. I contatti appartengono alla [casella](#casella) del personaggio, quindi ogni [rete](#rete) ha i suoi. Un contatto aggiunto da un messaggio ricevuto segue la casella del mittente, quindi la raggiunge anche dopo che è stata rinominata.
 
-Vedi: [Contatti](Web-Contatti)
+Vedi: [Contatti](Web-Contatti) · [Aggiungere il mittente ai contatti](Web-Messaggi#aggiungere-il-mittente-ai-contatti)
 
 ### Copia
 
@@ -225,9 +231,9 @@ Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
 
 ### Messaggio
 
-Un messaggio di gioco dalla [casella](#casella) di un personaggio alle caselle di uno o più personaggi. Un destinatario lo riceve solo se la sua casella è aperta e i due personaggi hanno una rete in comune; altrimenti il destinatario è [non recapitato](#non-recapitato). Gli organizzatori possono leggere tutti i messaggi e inviarne a nome di qualsiasi personaggio.
+Un messaggio di gioco dalla [casella](#casella) di un personaggio alle caselle di uno o più personaggi. Un destinatario lo riceve solo se la sua casella è aperta e i due personaggi hanno una rete in comune; altrimenti il destinatario è [non recapitato](#non-recapitato). Gli organizzatori possono leggere tutti i messaggi e inviarne a nome di qualsiasi personaggio. I giocatori leggono e inviano i messaggi della propria casella nell'app web.
 
-Vedi: [Messaggi](Gestione-Messaggi)
+Vedi: [Messaggi](Gestione-Messaggi) · [Messaggi (web)](Web-Messaggi)
 
 ### Modello dei cartellini
 

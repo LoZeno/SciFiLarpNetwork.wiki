@@ -36,7 +36,7 @@ Un destinatario non raggiunto resta sul messaggio, segnato **Non recapitato**. G
 | **Nuovo** | Scrive un nuovo messaggio. |
 | **Rispondi** | Risponde al messaggio selezionato. |
 | **Libreria multimediale** | Apre la [Libreria multimediale](Gestione-Libreria-multimediale), le immagini e i video che i messaggi possono mostrare. |
-| **Messaggio** (lato destro) | Il messaggio selezionato: titolo, mittente, ora, l'amministratore che l'ha inviato, i destinatari e il testo. Un destinatario non raggiunto mostra il suo indirizzo seguito da **Non recapitato**. |
+| **Messaggio** (lato destro) | Il messaggio selezionato: titolo, mittente, ora, l'amministratore che l'ha inviato (oppure **Inviato dal giocatore**), i destinatari, il testo e gli eventuali **Allegati**. Un destinatario non raggiunto mostra il suo indirizzo seguito da **Non recapitato**. |
 | **Apri l'originale** | Compare quando il messaggio è una risposta: apre il messaggio a cui risponde. |
 
 L'elenco si aggiorna da solo quando qualcuno invia un nuovo messaggio. Se la connessione si interrompe, una nota lo segnala mentre l'app si ricollega.
@@ -91,5 +91,13 @@ Se qualcosa non va, la finestra mostra l'errore e resta aperta. Salvare di nuovo
    ![La finestra Rispondi al messaggio](images/it/messages-4-reply.png)
 
 3. Cambiare ciò che serve, scrivere il testo e fare clic su **Salva**.
+
+## Messaggi inviati dai giocatori
+
+Anche i giocatori inviano messaggi, dalla schermata **Messaggi** dell'[app web](Web-Messaggi). Compaiono nello stesso elenco. Al posto di un amministratore, i dettagli riportano **Inviato dal giocatore**.
+
+Un giocatore può allegare fino a 5 file del suo [Archivio](Web-Archivio). Il messaggio conserva una copia di ogni file com'era al momento dell'invio, quindi modificare o rimuovere il file in seguito non cambia nulla. Sotto il testo, **Allegati** mostra ogni copia con il suo titolo e il suo testo, immagini e video compresi. Gli allegati si possono solo leggere: gli amministratori non possono allegare file.
+
+Un'immagine o un video mostrato da un messaggio o da un allegato non può mai essere rimosso dalla [Libreria multimediale](Gestione-Libreria-multimediale).
 
 I messaggi non possono essere modificati né eliminati dopo l'invio.
