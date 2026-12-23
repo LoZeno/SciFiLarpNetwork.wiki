@@ -2,7 +2,7 @@
 
 # Species and character types
 
-Every character can have a **species** (for example "Vulcan") and a **character type** (for example "Starship pilot" or "Smuggler", or broader categories like "Biologic" and "Droid"). You keep both lists here.
+Every character can have a **species** (for example "Sylari") and a **character type** (for example "Starship pilot" or "Smuggler", or broader categories like "Biologic" and "Droid"). You keep both lists here.
 
 - A **species** can give **baseline skills**: skills every character of that species gets for free, for example "Logical thinking".
 - A **character type** can set a **talent limit** (how many talents a character can pick) and a **baseline talent** (a talent every character of that type gets for free).
