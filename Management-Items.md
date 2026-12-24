@@ -153,4 +153,4 @@ When a physical card is used up, lost or must stop working:
 
    ![Confirming the deactivation](images/en/items-11-deactivate-confirm.png)
 
-The copy can no longer be used in the game. **Turn back on** makes it work again. Copies are never deleted.
+The copy can no longer be used in the game. A player who scans its card in [Identify item](Web-Identify-Item) still sees the item, with the notice **Used up**. **Turn back on** makes it work again. Copies are never deleted.

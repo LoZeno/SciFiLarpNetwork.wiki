@@ -203,7 +203,7 @@ See: [Substances](Management-Substances#roles) · [Event printing](Management-Ev
 
 An object of the game, such as a weapon or a tool, with an [item type](#item-type) and a [rarity](#rarity). Each printed card of an item is a [copy](#copy) with its own QR code.
 
-See: [Items](Management-Items) · [Event printing](Management-Event-Printing)
+See: [Identify item](Web-Identify-Item) in the web app · [Items](Management-Items) in the Management app · [Event printing](Management-Event-Printing)
 
 ### Item type
 

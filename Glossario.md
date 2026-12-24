@@ -263,7 +263,7 @@ Vedi: [Notizie](Gestione-Notizie) · [Notizie (web)](Web-Notizie)
 
 Un oggetto del gioco, come un'arma o uno strumento, con un [tipo di oggetto](#tipo-di-oggetto) e una [rarità](#rarità). Ogni cartellino stampato di un oggetto è una [copia](#copia) con il proprio codice QR.
 
-Vedi: [Oggetti](Gestione-Oggetti) · [Stampe eventi](Gestione-Stampe-eventi)
+Vedi: [Identifica oggetto](Web-Identifica-oggetto) nell'app web · [Oggetti](Gestione-Oggetti) nell'app di gestione · [Stampe eventi](Gestione-Stampe-eventi)
 
 ### Personaggio
 

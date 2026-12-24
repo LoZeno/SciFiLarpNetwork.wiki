@@ -27,6 +27,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | [**Contatti**](Web-Contatti) | La rubrica del personaggio | I personaggi con una casella aperta su questa rete |
 | [**Archivio**](Web-Archivio) | I file personali del personaggio | Tutti i personaggi |
 | [**Datapad**](Web-Datapad) | Apre un datapad scansionando il suo cartellino o digitando il suo codice di accesso | Tutti i personaggi |
+| [**Identifica oggetto**](Web-Identifica-oggetto) | Mostra che cos'è un oggetto scansionando il suo cartellino | Tutti i personaggi |
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 

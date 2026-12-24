@@ -36,6 +36,7 @@
 - [Contacts](Web-Contacts)
 - [Storage](Web-Storage)
 - [Datapads](Web-Datapads)
+- [Identify item](Web-Identify-Item)
 - [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
@@ -76,6 +77,7 @@
 - [Contatti](Web-Contatti)
 - [Archivio](Web-Archivio)
 - [Datapad](Web-Datapad)
+- [Identifica oggetto](Web-Identifica-oggetto)
 - [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**

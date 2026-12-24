@@ -153,4 +153,4 @@ Quando un cartellino fisico è esaurito, perso o deve smettere di funzionare:
 
    ![Conferma della disattivazione](images/it/items-11-deactivate-confirm.png)
 
-La copia non può più essere usata nel gioco. **Riattiva** la fa funzionare di nuovo. Le copie non vengono mai eliminate.
+La copia non può più essere usata nel gioco. Un giocatore che scansiona il cartellino in [Identifica oggetto](Web-Identifica-oggetto) vede ancora l'oggetto, con l'avviso **Esaurito**. **Riattiva** la fa funzionare di nuovo. Le copie non vengono mai eliminate.
