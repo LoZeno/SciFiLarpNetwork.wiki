@@ -69,7 +69,7 @@ The list says **The message was hidden.** A hidden message disappears from this 
 
 ![A new message with a contact and an attachment](images/en/messages-3-compose.png)
 
-The list says **Your message was sent.** and the message appears in **Sent**. A sent message cannot be changed or taken back.
+The app says **Your message was sent.** and the message appears in **Sent**. After a reply, this shows inside the message you answered. A sent message cannot be changed or taken back.
 
 A message can have up to 200 recipients. An inbox that you reach more than once, for example by a contact and by its typed address, gets the message only once.
 
@@ -161,6 +161,8 @@ If the connection drops while you send, click **Send** again. If the first messa
 
 - **Send this one too** sends the message again, as it is now.
 - **Discard message** throws it away.
+
+If you closed the panel before the answer came, the list says **Your message was not sent. Press Continue your message to see why.** When the app cannot tell whether the message went out, it says **Your message may not have been sent. Press Continue your message to check.** These notices stay until you open the message again or close them.
 
 ## New messages
 

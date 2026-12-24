@@ -69,7 +69,7 @@ L'elenco dice **Il messaggio è stato nascosto.** Un messaggio nascosto sparisce
 
 ![Un nuovo messaggio con un contatto e un allegato](images/it/messages-3-compose.png)
 
-L'elenco dice **Il tuo messaggio è stato inviato.** e il messaggio compare in **Inviati**. Un messaggio inviato non si può modificare né ritirare.
+L'app dice **Il tuo messaggio è stato inviato.** e il messaggio compare in **Inviati**. Dopo una risposta, lo dice dentro il messaggio a cui si è risposto. Un messaggio inviato non si può modificare né ritirare.
 
 Un messaggio può avere fino a 200 destinatari. Una casella raggiunta più di una volta, per esempio con un contatto e con il suo indirizzo scritto a mano, riceve il messaggio una volta sola.
 
@@ -161,6 +161,8 @@ Se la connessione cade durante l'invio, fare di nuovo clic su **Invia**. Se il p
 
 - **Invia anche questo** invia di nuovo il messaggio, com'è adesso.
 - **Scarta il messaggio** lo butta via.
+
+Se il pannello è stato chiuso prima della risposta, l'elenco dice **Il tuo messaggio non è stato inviato. Premi Continua il messaggio per vedere perché.** Quando l'app non sa se il messaggio è partito, dice **Il tuo messaggio potrebbe non essere stato inviato. Premi Continua il messaggio per controllare.** Questi avvisi restano finché non si riapre il messaggio o non si chiudono.
 
 ## Nuovi messaggi
 
