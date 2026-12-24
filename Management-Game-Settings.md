@@ -69,6 +69,8 @@ A wait time that is not a whole number from 0 to 600 shows an error under its bo
 
 ![A wait time that is too long](images/en/gamesettings-2-invalid.png)
 
+Changes you have not saved stay on the screen while you visit other screens. They are lost when you sign out, connect again or close the app.
+
 ## Go back to the defaults
 
 1. Click **Restore defaults** in the section.

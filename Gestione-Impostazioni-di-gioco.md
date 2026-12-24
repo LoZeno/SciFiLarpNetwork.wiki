@@ -50,7 +50,7 @@ Un interruttore per ognuna delle funzioni qui sotto. Sono tutti disattivi all'in
 | --- | --- |
 | **Identificazione delle sostanze** | Consente l'identificazione chimica |
 | **Identificazione delle tossine** | Consente l'identificazione delle tossine |
-| **Analisi medica** | Consente l'analisi medica |
+| **Analisi medica** | Consente analisi medica |
 | **Laboratorio di chimica medica** | Accesso al laboratorio di chimica medica |
 | **Laboratorio biochimico** | Accesso al laboratorio biochimico |
 | **Banco tecnico** | Accesso al banco tecnico |
@@ -68,6 +68,8 @@ Un'abilità con l'indicatore **Migliora…** corrispondente alza comunque il liv
 Un tempo di attesa che non è un numero intero da 0 a 600 mostra un errore sotto la casella, e **Salva** resta disattivato finché non viene corretto.
 
 ![Un tempo di attesa troppo lungo](images/it/gamesettings-2-invalid.png)
+
+Le modifiche non salvate restano sulla schermata mentre si visitano le altre schermate. Si perdono quando si esce, ci si riconnette o si chiude l'app.
 
 ## Tornare ai valori predefiniti
 
