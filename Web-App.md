@@ -23,7 +23,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [News](Web-News) | Players | Read the news of the network |
 | [Contacts](Web-Contacts) | Players | Keep the inbox addresses of other people, with a name and notes |
 | [Storage](Web-Storage) | Players | Keep personal files in folders, on each network |
-| [Datapads](Web-Datapads) | Players | Open a datapad with its access code, read its files and save copies |
+| [Datapads](Web-Datapads) | Players | Open a datapad by scanning its card or typing its access code, read its files and save copies |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 
 A device with only one network skips network selection.

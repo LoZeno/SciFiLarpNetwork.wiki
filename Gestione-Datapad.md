@@ -107,7 +107,7 @@ Le copie stampate mostrano sempre i file attuali del datapad, quindi si possono 
 
 ## Togliere un datapad dal gioco
 
-Disattivare un cartellino blocca solo il codice QR di quel cartellino. Il datapad si apre ancora nell'app web con il suo [codice di accesso](Web-Datapad#aprire-un-datapad), stampato su ogni cartellino, e con il codice QR di ogni altro cartellino attivo. La conferma lo ricorda.
+Disattivare un cartellino blocca solo il codice QR di quel cartellino, e chiude il datapad ai giocatori che lo hanno aperto scansionandolo. Il datapad si apre ancora nell'app web con il suo [codice di accesso](Web-Datapad#digitare-il-codice-di-accesso), stampato su ogni cartellino, e con il codice QR di ogni altro cartellino attivo. La conferma lo ricorda.
 
 Per bloccare del tutto un datapad:
 

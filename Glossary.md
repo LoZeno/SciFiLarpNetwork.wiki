@@ -11,7 +11,7 @@ Two kinds of code have this name:
 - **Datapad access code:** the code players type to open a datapad without scanning its card: 6 to 16 letters and numbers. It is printed on the datapad card.
 - **Network access code:** the secret code on a [network access card](#network-access-card), for example `K7QM-3XRP-W9TD`. It belongs to one character at one event and works only on that event's days. Printing a new card for the character replaces it.
 
-See: [Datapads](Management-Datapads#create-a-datapad) · [Opening a datapad](Web-Datapads#open-a-datapad) · [Event printing](Management-Event-Printing) · [Events](Management-Events#print-network-access-cards) · [Network sign-in](Web-Network-Sign-In)
+See: [Datapads](Management-Datapads#create-a-datapad) · [Opening a datapad](Web-Datapads#type-the-access-code) · [Event printing](Management-Event-Printing) · [Events](Management-Events#print-network-access-cards) · [Network sign-in](Web-Network-Sign-In)
 
 ### Administrator
 

@@ -23,7 +23,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Notizie](Web-Notizie) | I giocatori | Leggere le notizie della rete |
 | [Contatti](Web-Contatti) | I giocatori | Tenere gli indirizzi delle caselle di altre persone, con un nome e delle note |
 | [Archivio](Web-Archivio) | I giocatori | Tenere file personali in cartelle, su ogni rete |
-| [Datapad](Web-Datapad) | I giocatori | Aprire un datapad con il suo codice di accesso, leggerne i file e salvarne copie |
+| [Datapad](Web-Datapad) | I giocatori | Aprire un datapad scansionando il suo cartellino o digitando il suo codice di accesso, leggerne i file e salvarne copie |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |
 
 Un dispositivo con una sola rete salta la selezione della rete.

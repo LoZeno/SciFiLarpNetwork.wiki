@@ -77,7 +77,7 @@ Due tipi di codice hanno questo nome:
 - **Codice di accesso del datapad:** il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
 - **Codice di accesso alla rete:** il codice segreto su una [tessera di accesso alla rete](#tessera-di-accesso-alla-rete), per esempio `K7QM-3XRP-W9TD`. Appartiene a un personaggio in un evento e funziona solo nei giorni di quell'evento. Stampare una nuova tessera per il personaggio lo sostituisce.
 
-Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Aprire un datapad](Web-Datapad#aprire-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Accesso alla rete](Web-Accesso-alla-rete)
+Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Aprire un datapad](Web-Datapad#digitare-il-codice-di-accesso) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Accesso alla rete](Web-Accesso-alla-rete)
 
 ### Codice di registrazione
 

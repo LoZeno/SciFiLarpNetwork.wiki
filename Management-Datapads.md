@@ -107,7 +107,7 @@ Printed copies always show the datapad's current files, so you can change the fi
 
 ## Take a datapad out of play
 
-Deactivating a card stops only that card's QR code. The datapad still opens in the web app with its [access code](Web-Datapads#open-a-datapad), which is printed on every card, and with the QR code of every other active card. The confirmation says so.
+Deactivating a card stops only that card's QR code, and closes the datapad for players who opened it by scanning that card. The datapad still opens in the web app with its [access code](Web-Datapads#type-the-access-code), which is printed on every card, and with the QR code of every other active card. The confirmation says so.
 
 To stop a datapad completely:
 

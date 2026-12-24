@@ -26,7 +26,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**News**](Web-News) | The news of this network. The button says how many stories are unread, for example **News: 3 unread**, or **News: no unread**. The number changes by itself when a story starts, ends, is read or is changed. | Every character |
 | [**Contacts**](Web-Contacts) | The character's address book | Characters with an open inbox on this network |
 | [**Storage**](Web-Storage) | The character's personal files | Every character |
-| [**Datapads**](Web-Datapads) | Opens a datapad with the access code on its card | Every character |
+| [**Datapads**](Web-Datapads) | Opens a datapad by scanning its card or typing its access code | Every character |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 
