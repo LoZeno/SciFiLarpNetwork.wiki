@@ -23,7 +23,7 @@ Su un telefono l'elenco occupa tutta la larghezza:
 
 ## Leggere una notizia
 
-1. Fare clic su un titolo. La notizia si apre davanti all'elenco, che diventa più scuro, con l'autore, l'ora di inizio, il testo e le eventuali immagini e video.
+1. Fare clic su un titolo. La notizia si apre davanti all'elenco, che diventa più scuro. La prima riga dice chi l'ha riportata (**Riportato da**) e quando (**Inviato il**); sotto ci sono il testo e le eventuali immagini e video.
 2. Fare clic su **Successiva** per la notizia che segue nell'elenco, più vecchia, o su **Precedente** per quella che la precede, più recente. I pulsanti sono in fondo alla notizia e sono disattivati alle estremità dell'elenco.
 3. Fare clic su **Chiudi**, oppure accanto al riquadro, o premere Esc per tornare ai titoli.
 

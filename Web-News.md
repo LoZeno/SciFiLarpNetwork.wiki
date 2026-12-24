@@ -23,7 +23,7 @@ On a phone, the list takes the whole width:
 
 ## Read a story
 
-1. Click a headline. The story opens in front of the list, which gets darker, with its author, its start time, the text, and any pictures and videos.
+1. Click a headline. The story opens in front of the list, which gets darker. The first line says who reported it (**Reported by**) and when (**Sent on**); below it are the text and any pictures and videos.
 2. Click **Next** for the story below it in the list, which is older, or **Previous** for the one above it, which is newer. The buttons are at the bottom of the story and are off at the ends of the list.
 3. Click **Close**, click beside the panel, or press Escape to go back to the headlines.
 
