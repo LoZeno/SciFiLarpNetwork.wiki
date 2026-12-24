@@ -69,6 +69,24 @@ The bar at the top shows:
 
 If you leave a form with text that is not saved, the app asks **Save your changes before you leave?** Click **Save**, **Don't save**, or **Stay** to go on writing.
 
+## The notice of new messages and news
+
+When a message or a news story comes in, a notice opens in the bar at the top, whatever page the player is on:
+
+![The notice in the bar at the top](images/en/web-notice-1-bar.png)
+
+On a phone or a narrow screen it opens under the bar:
+
+![The notice under the bar on a phone](images/en/web-notice-2-phone.png)
+
+- The numbers count only what came in since the player signed in, reloaded the page or last closed the notice, and is still unread. All unread messages and stories are counted on the [character home](Web-Character-Home).
+- The numbers go down as the player reads. When nothing new is left to read, the notice closes by itself.
+- A story that was changed counts as new, because it is unread again. A story with a later start time counts when it starts.
+- Click **×** to close the notice. The next message or story opens it again, counting from 1.
+- To read what came in, open **Messages** or **News** from [**Navigation**](#move-around). The notice itself opens nothing.
+
+A character without an open inbox is told only about news.
+
 ## Language
 
 The web app is in English and Italian. The **Language** list is at the top right of device registration, network selection, network sign-in and sign-in credentials. Once a character is signed in, the language cannot be changed.

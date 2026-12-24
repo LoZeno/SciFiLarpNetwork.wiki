@@ -2,7 +2,7 @@
 
 # Messages
 
-The mailbox of a signed-in character: the messages that arrive in its [inbox](Glossary#inbox) on this network, and the ones it sends from there. Open it with the **Messages** button on the [character home](Web-Character-Home), which also shows how many messages are unread, or from [**Navigation**](Web-App#move-around).
+The mailbox of a signed-in character: the messages that arrive in its [inbox](Glossary#inbox) on this network, and the ones it sends from there. Open it with the **Messages** button on the [character home](Web-Character-Home), which also shows how many messages are unread, or from [**Navigation**](Web-App#move-around). On every page, a [notice](Web-App#the-notice-of-new-messages-and-news) at the top tells when a message arrives.
 
 Set up first: an open [inbox](Management-Players-and-Characters#inboxes) for the character on this network. Without one, the **Messages** button is missing. To choose recipients from a list, add them to [Contacts](Web-Contacts). To send files, put them in the [Storage](Web-Storage).
 

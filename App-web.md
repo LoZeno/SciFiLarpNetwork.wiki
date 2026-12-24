@@ -69,6 +69,24 @@ La barra in alto mostra:
 
 Se si lascia un modulo con del testo non salvato, l'app chiede **Vuoi salvare le modifiche prima di uscire?** Fare clic su **Salva**, **Non salvare**, oppure **Resta** per continuare a scrivere.
 
+## L'avviso di nuovi messaggi e notizie
+
+Quando arriva un messaggio o una notizia, si apre un avviso nella barra in alto, in qualunque pagina si trovi il giocatore:
+
+![L'avviso nella barra in alto](images/it/web-notice-1-bar.png)
+
+Su un telefono o uno schermo stretto si apre sotto la barra:
+
+![L'avviso sotto la barra su un telefono](images/it/web-notice-2-phone.png)
+
+- I numeri contano solo ciò che è arrivato da quando il giocatore ha fatto l'accesso, ha ricaricato la pagina o ha chiuso l'avviso l'ultima volta, e che è ancora da leggere. Tutti i messaggi e le notizie da leggere sono contati nella [home del personaggio](Web-Home-del-personaggio).
+- I numeri scendono man mano che il giocatore legge. Quando non resta niente di nuovo da leggere, l'avviso si chiude da solo.
+- Una notizia modificata conta come nuova, perché torna da leggere. Una notizia con un'ora di inizio futura conta quando inizia.
+- Fare clic su **×** per chiudere l'avviso. Il messaggio o la notizia successiva lo riapre, contando da 1.
+- Per leggere ciò che è arrivato, aprire **Messaggi** o **Notizie** da [**Navigazione**](#spostarsi-nellapp). L'avviso non apre niente.
+
+Un personaggio senza una casella aperta riceve solo l'avviso delle notizie.
+
 ## Lingua
 
 L'app web è in inglese e in italiano. L'elenco **Lingua** è in alto a destra nella registrazione del dispositivo, nella selezione della rete, nell'accesso alla rete e nelle credenziali di accesso. Dopo l'accesso di un personaggio la lingua non si può più cambiare.

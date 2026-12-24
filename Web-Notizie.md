@@ -2,7 +2,7 @@
 
 # Notizie
 
-Le notizie della rete a cui il personaggio ha fatto l'accesso. Si aprono con il pulsante **Notizie** nella [home del personaggio](Web-Home-del-personaggio), che mostra anche quante sono da leggere, o da [**Navigazione**](App-web#spostarsi-nellapp).
+Le notizie della rete a cui il personaggio ha fatto l'accesso. Si aprono con il pulsante **Notizie** nella [home del personaggio](Web-Home-del-personaggio), che mostra anche quante sono da leggere, o da [**Navigazione**](App-web#spostarsi-nellapp). In ogni pagina, un [avviso](App-web#lavviso-di-nuovi-messaggi-e-notizie) in alto dice quando una notizia arriva o viene modificata.
 
 Da preparare prima: scrivere le [notizie](Gestione-Notizie#scrivere-una-nuova-notizia) nell'app di gestione. Una notizia compare qui tra la sua ora di inizio e quella di fine. Tutti i personaggi che hanno fatto l'accesso possono leggere le notizie; non servono abilità né una casella.
 
