@@ -2,7 +2,7 @@
 
 # Substances
 
-**Substances** are the chemical materials of the game: ingredients, and the medicines, toxins and drugs made from them. Like [items](Management-Items), each substance is printed as **cards**, and each card is a **copy** with its own QR code. Players identify substances and make new ones at the workbenches of the game.
+**Substances** are the chemical materials of the game: ingredients, and the medicines, toxins and drugs made from them. Like [items](Management-Items), each substance is printed as **cards**, and each card is a **copy** with its own QR code and its own code to type. Players identify substances and make new ones at the workbenches of the game.
 
 The screen works like the [Items](Management-Items) screen. This page explains what is different; see the Items page for printing, reprinting and deactivating copies.
 
@@ -100,17 +100,21 @@ Printing works as for [items](Management-Items#print-item-cards): select the sub
 
 ![Confirming the print](images/en/substances-9-print-confirm.png)
 
-There are two kinds of card, and **one print can contain only one kind**:
+The cards are printed on both sides, cut, folded and stapled [like those of items](Management-Items#print-item-cards). All substances have the same layout:
 
-- **Ingredient card**: the front shows "Ingredient", the name, the QR code and the use mode; the back shows the type, the description and the expiry date.
+| Part of the card | What is printed on it |
+| --- | --- |
+| Front | The QR code only. |
+| Back | The code to type, the use mode, the type and the description. |
+| Inside | The name on the left; the effect, the efficacy and the expiry date on the right. |
 
-  ![A sample ingredient card](images/en/substances-10-ingredient-card.png)
+The **role** is never printed. The type and the description are on the outside, where everyone can read them, so they must not give away too much: a type called "Poison" tells players what they are holding.
 
-- **Substance card** (medicines, toxins and drugs): the front shows "Substance", the QR code and the use mode, **but not the name**, so players must identify it in the game. The back shows the name, type, description, effect, efficacy and expiry date.
+![A sample substance card, outside and inside](images/en/substances-11-substance-card.png)
 
-  ![A sample substance card](images/en/substances-11-substance-card.png)
+There are two kinds of card, each with its own [template](Management-Card-Templates), and **one print can contain only one kind**: **ingredient cards**, and **substance cards** for medicines, toxins and drugs. So print ingredients and the other substances separately. To print everything for an event at once, use [Event printing](Management-Event-Printing).
 
-So print ingredients and the other substances separately. To print everything for an event at once, use [Event printing](Management-Event-Printing).
+![A sample ingredient card, outside and inside](images/en/substances-10-ingredient-card.png)
 
 ## Deactivate a copy
 

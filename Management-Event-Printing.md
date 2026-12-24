@@ -59,4 +59,6 @@ To take an entry off the list, select it, click **Remove** and confirm.
 
 Each group that is not empty makes its own PDF, for example `Items-1-20261219-091500.pdf` (group, event number, date and time). A group of more than 200 cards is split into several files. Every card is a new copy with its own QR code, which you can find later under **Prints** on the Items, Substances or Datapads screen.
 
+Print the files of items, ingredients and substances on both sides of the paper, flipping on the long edge: see [Print item cards](Management-Items#print-item-cards).
+
 If a group fails, the others are still printed. Click **Retry failed groups** to try again into the same folder. A group that has not changed since the print makes no new copies; if it changed, new copies are made and the result tells you which old files to throw away and whose copies to deactivate.

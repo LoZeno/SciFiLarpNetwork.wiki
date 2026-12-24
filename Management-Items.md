@@ -2,7 +2,7 @@
 
 # Items
 
-**Items** are the objects of the game: weapons, tools, components and so on. On this screen you describe each kind of item and print its **cards**. Each printed card is a **copy** of the item with its own QR code, so players can scan it in the game.
+**Items** are the objects of the game: weapons, tools, components and so on. On this screen you describe each kind of item and print its **cards**. Each printed card is a **copy** of the item with its own QR code and its own code to type, so players can identify it in the game.
 
 An item can be made of other items, its **components**: for example a pistol made of a power cell and two focusing coils.
 
@@ -42,9 +42,9 @@ The selected item: name, type, rarity, cost, charges, expiry, description, effec
 | **Components** | The items this item is made of, with their quantity. |
 | **Add component** / **Change quantity** / **Remove component** | Change the components (see [Components](#components)). |
 | **Prints** | Every time the item was printed: when, by whom, how many copies and how many are still active. |
-| **Reprint whole print** | Prints all the copies of the selected print again, with the same QR codes. |
+| **Reprint whole print** | Prints all the copies of the selected print again, with the same QR codes and codes to type. |
 | **Copies** | The copies of the selected print, each with its QR code and **(Active)** or **(Deactivated)**. |
-| **Reprint** | Prints the selected copy again, with the same QR code. |
+| **Reprint** | Prints the selected copy again, with the same QR code and code to type. |
 | **Deactivate** / **Turn back on** | Stops a copy from working in the game (for example when it is used up), or makes it work again. |
 
 ## Item types and rarities
@@ -74,7 +74,8 @@ Every item has a **type** (for example Weapon, Tool, Component) and a **rarity**
 4. Type the **Cost** (a whole number, 0 for items with no price). The other fields are optional:
    - **Charges**: how many times it can be used, from 1 to 999.
    - **Expires on**: the expiry date.
-   - **Description** and **Effect**: printed on the back of the card.
+   - **Description**: printed on the back of the card, where everyone can read it. Do not give away the name or the effect here.
+   - **Effect**: printed inside the card.
    - **Picture**: click **Choose image…** to add a PNG, JPEG or WebP picture up to 2 MB. **Remove image** takes it away. The picture is not printed on the card.
 
    ![The New item dialog](images/en/items-5-new-item.png)
@@ -130,15 +131,26 @@ Rules:
 1. Select one or more items in the list.
 2. Type how many **Copies of each item** you need.
 3. Click **Preview cards** to check them, then **Print cards**.
-4. Confirm. Each card is a new copy with its own QR code.
+4. Confirm. Each card is a new copy with its own QR code and code to type.
 
    ![Confirming the print](images/en/items-10-print-confirm.png)
 
-5. The cards open as a PDF: print it.
+5. The cards open as a PDF. Print it **on both sides of the paper**, and choose **flip on long edge** in the print window.
+6. Cut along the solid lines, fold each card along the dashed line like a book, with the QR code on the front, and staple it shut.
 
-A print can make up to 200 cards. Each A4 page has four cards: the front shows the type, the name and the QR code; the back shows the description, the effect, the charges and the expiry date.
+A print can make up to 200 cards. Each A4 sheet has four cards.
 
-![Sample item cards, front on the left and back on the right](images/en/items-12-card-sample.png)
+| Part of the card | What is printed on it |
+| --- | --- |
+| Front | The QR code only. |
+| Back | The code to type, the type and the description. |
+| Inside | The name on the left; the effect, the charges and the expiry date on the right. |
+
+![A sample item card, outside and inside](images/en/items-12-card-sample.png)
+
+A stapled card does not show what the item is called or does. Players find out by [identifying it](Web-Identify-Item), or by opening the staple when they use it. Thicker paper keeps the inside from showing through. Print one sheet first, to check that your printer lines up the two sides.
+
+The **code to type** is for when the QR code cannot be scanned. It never changes, and it stops and starts working together with the QR code. Cards printed before this layout get their code when you reprint them.
 
 If the PDF does not open, the copies are made anyway: select their print under **Prints** and click **Reprint whole print**.
 

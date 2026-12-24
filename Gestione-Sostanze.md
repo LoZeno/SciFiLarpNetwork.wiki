@@ -2,7 +2,7 @@
 
 # Sostanze
 
-Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco.
+Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR e il proprio codice da digitare. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco.
 
 La schermata funziona come quella degli [Oggetti](Gestione-Oggetti). Questa pagina spiega le differenze; per stampare, ristampare e disattivare le copie, vedi la pagina degli Oggetti.
 
@@ -100,17 +100,21 @@ La stampa funziona come per gli [oggetti](Gestione-Oggetti#stampare-i-cartellini
 
 ![Conferma della stampa](images/it/substances-9-print-confirm.png)
 
-Ci sono due tipi di cartellino, e **una stampa può contenerne un solo tipo**:
+I cartellini si stampano su entrambi i lati, si tagliano, si piegano e si chiudono [come quelli degli oggetti](Gestione-Oggetti#stampare-i-cartellini-degli-oggetti). Tutte le sostanze hanno lo stesso formato:
 
-- **Cartellino ingrediente**: il fronte mostra "Ingrediente", il nome, il codice QR e il modo d'uso; il retro mostra il tipo, la descrizione e la data di scadenza.
+| Parte del cartellino | Che cosa c'è stampato |
+| --- | --- |
+| Fronte | Solo il codice QR. |
+| Retro | Il codice da digitare, il modo d'uso, il tipo e la descrizione. |
+| Interno | Il nome a sinistra; l'effetto, l'efficacia e la data di scadenza a destra. |
 
-  ![Un esempio di cartellino ingrediente](images/it/substances-10-ingredient-card.png)
+Il **ruolo** non viene mai stampato. Il tipo e la descrizione sono all'esterno, dove tutti possono leggerli, quindi non devono rivelare troppo: un tipo chiamato "Veleno" dice ai giocatori che cosa hanno in mano.
 
-- **Cartellino sostanza** (medicinali, tossine e droghe): il fronte mostra "Sostanza", il codice QR e il modo d'uso, **ma non il nome**, così i giocatori devono identificarla nel gioco. Il retro mostra nome, tipo, descrizione, effetto, efficacia e data di scadenza.
+![Un esempio di cartellino sostanza, esterno e interno](images/it/substances-11-substance-card.png)
 
-  ![Un esempio di cartellino sostanza](images/it/substances-11-substance-card.png)
+Ci sono due tipi di cartellino, ognuno con il proprio [modello](Gestione-Modelli-dei-cartellini), e **una stampa può contenerne un solo tipo**: i **cartellini ingrediente**, e i **cartellini sostanza** per medicinali, tossine e droghe. Quindi stampare separatamente gli ingredienti e le altre sostanze. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).
 
-Quindi stampare separatamente gli ingredienti e le altre sostanze. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).
+![Un esempio di cartellino ingrediente, esterno e interno](images/it/substances-10-ingredient-card.png)
 
 ## Disattivare una copia
 

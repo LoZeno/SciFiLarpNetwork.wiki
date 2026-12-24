@@ -41,6 +41,8 @@ Next to the name, each row says **Default**, or **Uploaded by** an administrator
 
 From now on, every card of that kind is printed with the new template. Cards already printed do not change.
 
+An uploaded template also stays in use after an update of the app. The cards of items and substances are now folded and have a code to type: if you uploaded your own template for them, download the default one and start again from it, or click **Reset to default**.
+
 Rules:
 
 - The file can be up to 256 KB.

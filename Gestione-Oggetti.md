@@ -2,7 +2,7 @@
 
 # Oggetti
 
-Gli **oggetti** sono gli oggetti del gioco: armi, strumenti, componenti e così via. In questa schermata si descrive ogni tipo di oggetto e se ne stampano i **cartellini**. Ogni cartellino stampato è una **copia** dell'oggetto con il proprio codice QR, così i giocatori possono scansionarlo nel gioco.
+Gli **oggetti** sono gli oggetti del gioco: armi, strumenti, componenti e così via. In questa schermata si descrive ogni tipo di oggetto e se ne stampano i **cartellini**. Ogni cartellino stampato è una **copia** dell'oggetto con il proprio codice QR e il proprio codice da digitare, così i giocatori possono identificarlo nel gioco.
 
 Un oggetto può essere fatto di altri oggetti, i suoi **componenti**: per esempio una pistola fatta di una cella di energia e due bobine di focalizzazione.
 
@@ -42,9 +42,9 @@ L'oggetto selezionato: nome, tipo, rarità, costo, cariche, scadenza, descrizion
 | **Componenti** | Gli oggetti di cui è fatto questo oggetto, con la loro quantità. |
 | **Aggiungi componente** / **Cambia quantità** / **Rimuovi componente** | Modificano i componenti (vedi [Componenti](#componenti)). |
 | **Stampe** | Ogni volta che l'oggetto è stato stampato: quando, da chi, quante copie e quante sono ancora attive. |
-| **Ristampa tutta la stampa** | Stampa di nuovo tutte le copie della stampa selezionata, con gli stessi codici QR. |
+| **Ristampa tutta la stampa** | Stampa di nuovo tutte le copie della stampa selezionata, con gli stessi codici QR e codici da digitare. |
 | **Copie** | Le copie della stampa selezionata, ognuna con il suo codice QR e **(Attiva)** o **(Disattivata)**. |
-| **Ristampa** | Stampa di nuovo la copia selezionata, con lo stesso codice QR. |
+| **Ristampa** | Stampa di nuovo la copia selezionata, con lo stesso codice QR e lo stesso codice da digitare. |
 | **Disattiva** / **Riattiva** | Impedisce a una copia di funzionare nel gioco (per esempio quando è esaurita), o la fa funzionare di nuovo. |
 
 ## Tipi di oggetto e rarità
@@ -74,7 +74,8 @@ Le **rarità** funzionano allo stesso modo, con **Nuova rarità**. Hanno anche u
 4. Scrivere il **Costo** (un numero intero, 0 per gli oggetti senza prezzo). Gli altri campi sono facoltativi:
    - **Cariche**: quante volte si può usare, da 1 a 999.
    - **Scade il**: la data di scadenza.
-   - **Descrizione** ed **Effetto**: stampati sul retro del cartellino.
+   - **Descrizione**: stampata sul retro del cartellino, dove tutti possono leggerla. Non rivelare qui il nome o l'effetto.
+   - **Effetto**: stampato all'interno del cartellino.
    - **Immagine**: fare clic su **Scegli immagine…** per aggiungere un'immagine PNG, JPEG o WebP fino a 2 MB. **Rimuovi immagine** la toglie. L'immagine non viene stampata sul cartellino.
 
    ![La finestra Nuovo oggetto](images/it/items-5-new-item.png)
@@ -130,15 +131,26 @@ Regole:
 1. Selezionare uno o più oggetti nell'elenco.
 2. Scrivere quante **Copie di ogni oggetto** servono.
 3. Fare clic su **Anteprima cartellini** per controllarli, poi su **Stampa cartellini**.
-4. Confermare. Ogni cartellino è una nuova copia con il proprio codice QR.
+4. Confermare. Ogni cartellino è una nuova copia con il proprio codice QR e il proprio codice da digitare.
 
    ![Conferma della stampa](images/it/items-10-print-confirm.png)
 
-5. I cartellini si aprono come PDF: stamparlo.
+5. I cartellini si aprono come PDF. Stamparlo **su entrambi i lati del foglio**, scegliendo **capovolgi sul lato lungo** nella finestra di stampa.
+6. Tagliare lungo le linee continue, piegare ogni cartellino a libro lungo la linea tratteggiata, con il codice QR sul davanti, e chiuderlo con un punto di cucitrice.
 
-Una stampa può creare fino a 200 cartellini. Ogni pagina A4 ha quattro cartellini: il fronte mostra tipo, nome e codice QR; il retro mostra descrizione, effetto, cariche e data di scadenza.
+Una stampa può creare fino a 200 cartellini. Ogni foglio A4 ha quattro cartellini.
 
-![Esempi di cartellini degli oggetti, fronte a sinistra e retro a destra](images/it/items-12-card-sample.png)
+| Parte del cartellino | Che cosa c'è stampato |
+| --- | --- |
+| Fronte | Solo il codice QR. |
+| Retro | Il codice da digitare, il tipo e la descrizione. |
+| Interno | Il nome a sinistra; l'effetto, le cariche e la data di scadenza a destra. |
+
+![Un esempio di cartellino di un oggetto, esterno e interno](images/it/items-12-card-sample.png)
+
+Un cartellino chiuso non mostra come si chiama l'oggetto né che cosa fa. I giocatori lo scoprono [identificandolo](Web-Identifica-oggetto), oppure aprendo il punto quando lo usano. Con una carta più spessa l'interno non si vede in trasparenza. Stampare prima un solo foglio, per controllare che la stampante allinei i due lati.
+
+Il **codice da digitare** serve quando il codice QR non si può scansionare. Non cambia mai, e smette e riprende di funzionare insieme al codice QR. I cartellini stampati prima di questo formato ricevono il loro codice quando si ristampano.
 
 Se il PDF non si apre, le copie vengono create comunque: selezionare la loro stampa sotto **Stampe** e fare clic su **Ristampa tutta la stampa**.
 

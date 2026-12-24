@@ -111,7 +111,7 @@ Vedi: [Contatti](Web-Contatti) · [Aggiungere il mittente ai contatti](Web-Messa
 
 ### Copia
 
-Un cartellino stampato di un oggetto, una sostanza o un datapad, con il proprio codice QR. Una copia si può disattivare, per esempio quando è esaurita, e riattivare.
+Un cartellino stampato di un oggetto, una sostanza o un datapad, con il proprio codice QR. I cartellini di oggetti e sostanze hanno anche un codice da digitare, per esempio `7MJR-UKTX-YC5E`, per quando il codice QR non si può scansionare. Una copia si può disattivare, per esempio quando è esaurita, e riattivare.
 
 Vedi: [Oggetti](Gestione-Oggetti#disattivare-una-copia) · [Sostanze](Gestione-Sostanze) · [Datapad](Gestione-Datapad) · [Stampe eventi](Gestione-Stampe-eventi)
 

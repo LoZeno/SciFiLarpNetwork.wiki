@@ -2,7 +2,7 @@
 
 # Identifica oggetto
 
-Scopri che cos'è un [oggetto](Glossario#oggetto) di gioco scansionando il suo cartellino. Apri la pagina con il pulsante **Identifica oggetto** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
+Scopri che cos'è un [oggetto](Glossario#oggetto) di gioco scansionando il suo cartellino o digitando il codice che c'è sopra. Apri la pagina con il pulsante **Identifica oggetto** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 La possono usare tutti i personaggi.
 
@@ -15,14 +15,21 @@ La possono usare tutti i personaggi.
 
 ![Lo scanner del cartellino dell'oggetto](images/it/web-identify-item-2-scanner.png)
 
-Se la fotocamera non si avvia, chiudi le altre app che la usano e controlla che il browser abbia il permesso di usarla. Ci sono altri due modi:
+Se la fotocamera non si avvia, chiudi le altre app che la usano e controlla che il browser abbia il permesso di usarla. Puoi anche scegliere una foto del cartellino con **Decodifica un codice QR da un'immagine presente sul dispositivo**. Nella foto il codice QR deve essere grande e nitido.
 
-- Scegli una foto del cartellino con **Decodifica un codice QR da un'immagine presente sul dispositivo**. Nella foto il codice QR deve essere grande e nitido.
-- Usa un lettore portatile che funziona come una tastiera: fai clic sul campo **Codice dal lettore**, scansiona il cartellino, poi fai clic su **Usa il codice**.
+## Digitare il codice
 
-I cartellini degli oggetti hanno stampato solo il codice QR, quindi non c'è un codice da digitare a mano.
+Quando il codice QR non si può scansionare, per esempio con poca luce o senza fotocamera, digita il codice.
+
+1. Fai clic su **Digita codice**.
+2. Digita il **Codice** stampato sul retro del cartellino, per esempio `7MJR-UKTX-YC5E`. Maiuscole, spazi e trattini non contano.
+3. Fai clic su **Identifica**.
+
+Qui puoi usare anche un lettore portatile che funziona come una tastiera: fai clic su **Digita codice**, poi scansiona il codice QR del cartellino.
 
 ## Che cosa mostra la pagina
+
+L'oggetto si apre in un pannello sopra la pagina. Fai clic su **Chiudi** per tornare indietro e identificare un altro cartellino.
 
 ![Un oggetto identificato](images/it/web-identify-item-3-item.png)
 
@@ -35,7 +42,7 @@ I cartellini degli oggetti hanno stampato solo il codice QR, quindi non c'è un 
 | **Effetto** | Che cosa fa l'oggetto nel gioco. |
 | **Cariche** | Quante volte si può usare. |
 | **Scade il** | Il giorno dopo il quale non funziona più. |
-| **Scansiona un altro cartellino** | Riapre lo scanner per il cartellino successivo. |
+| **Chiudi** | Chiude il pannello, per poter identificare un altro cartellino. |
 
 Una parte che l'oggetto non ha non viene mostrata. Il costo, la rarità, i componenti e le copie stampate non vengono mai mostrati ai giocatori.
 
@@ -58,7 +65,7 @@ Quando gli organizzatori hanno [disattivato il cartellino](Gestione-Oggetti#disa
 | **Questo non è un oggetto.** | Il cartellino è di qualcos'altro, come un datapad, una sostanza o un personaggio. |
 | **Questo codice non è riconosciuto.** | Nessun cartellino del gioco ha questo codice. Anche una [tessera di accesso alla rete](Glossario#tessera-di-accesso-alla-rete) dà questo messaggio. |
 
-Fai clic su **Scansiona cartellino dell'oggetto** per riprovare.
+Fai clic su **Scansiona cartellino dell'oggetto** o su **Digita codice** per riprovare.
 
 ## Da sapere
 

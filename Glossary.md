@@ -93,7 +93,7 @@ See: [Contacts](Web-Contacts) · [Add the sender to your contacts](Web-Messages#
 
 ### Copy
 
-One printed card of an item, substance or datapad, with its own QR code. A copy can be deactivated, for example when it is used up, and turned back on.
+One printed card of an item, substance or datapad, with its own QR code. The cards of items and substances also have a code to type, for example `7MJR-UKTX-YC5E`, for when the QR code cannot be scanned. A copy can be deactivated, for example when it is used up, and turned back on.
 
 See: [Items](Management-Items#deactivate-a-copy) · [Substances](Management-Substances) · [Datapads](Management-Datapads) · [Event printing](Management-Event-Printing)
 

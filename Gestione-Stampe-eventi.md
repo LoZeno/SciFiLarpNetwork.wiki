@@ -59,4 +59,6 @@ Per togliere una voce dalla lista, selezionarla, fare clic su **Rimuovi** e conf
 
 Ogni gruppo non vuoto produce il proprio PDF, per esempio `Items-1-20261219-091500.pdf` (gruppo, numero dell'evento, data e ora). Un gruppo di più di 200 cartellini viene diviso in più file. Ogni cartellino è una nuova copia con il proprio codice QR, che si ritrova poi sotto **Stampe** nella schermata Oggetti, Sostanze o Datapad.
 
+Stampare i file di oggetti, ingredienti e sostanze su entrambi i lati del foglio, capovolgendo sul lato lungo: vedi [Stampare i cartellini degli oggetti](Gestione-Oggetti#stampare-i-cartellini-degli-oggetti).
+
 Se un gruppo non riesce, gli altri vengono stampati comunque. Fare clic su **Riprova i gruppi non riusciti** per riprovare nella stessa cartella. Un gruppo non cambiato dalla stampa non crea nuove copie; se è cambiato, vengono create nuove copie e il risultato indica quali vecchi file buttare e di quali disattivare le copie.

@@ -41,6 +41,8 @@ Accanto al nome, ogni riga indica **Predefinito**, oppure **Caricato da** un amm
 
 D'ora in poi, ogni cartellino di quel tipo viene stampato con il nuovo modello. I cartellini già stampati non cambiano.
 
+Un modello caricato resta in uso anche dopo un aggiornamento dell'app. I cartellini di oggetti e sostanze ora si piegano e hanno un codice da digitare: chi ha caricato un proprio modello per questi cartellini scarichi quello predefinito e riparta da lì, oppure faccia clic su **Ripristina il predefinito**.
+
 Regole:
 
 - Il file può essere grande fino a 256 KB.

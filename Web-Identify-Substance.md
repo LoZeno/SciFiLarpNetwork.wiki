@@ -2,7 +2,7 @@
 
 # Identify substance
 
-Find out what an [ingredient](Glossary#ingredient) or a medicine is by scanning its card. Open the page with the **Identify substance** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
+Find out what an [ingredient](Glossary#ingredient) or a medicine is by scanning its card or typing the code on it. Open the page with the **Identify substance** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 ## Who can use it
 
@@ -17,14 +17,21 @@ The button is there only for characters with a skill that has the [game flag](Ma
 
 ![The substance card scanner](images/en/web-identify-substance-2-scanner.png)
 
-If the camera does not start, close other apps that use it and check that the browser may use the camera. There are two other ways:
+If the camera does not start, close other apps that use it and check that the browser may use the camera. You can also pick a photo of the card with **Decode a QR code from an image on this device**. The QR code must be large and sharp in the photo.
 
-- Pick a photo of the card with **Decode a QR code from an image on this device**. The QR code must be large and sharp in the photo.
-- Use a handheld scanner that works as a keyboard: click the **Scanner input** field, scan the card, then click **Use code**.
+## Type the code
 
-Substance cards print only the QR code, so there is no code to type by hand.
+When the QR code cannot be scanned, for example in bad light or without a camera, type the code instead.
+
+1. Click **Type code**.
+2. Type the **Code** printed on the back of the card, for example `7MJR-UKTX-YC5E`. Capital letters, spaces and hyphens do not matter.
+3. Click **Identify**.
+
+A handheld scanner that works as a keyboard can be used here too: click **Type code**, then scan the QR code of the card.
 
 ## What the page shows
+
+The substance opens in a panel on top of the page. Click **Close** to go back and identify another card.
 
 ![An identified substance](images/en/web-identify-substance-3-substance.png)
 
@@ -39,7 +46,7 @@ Substance cards print only the QR code, so there is no code to type by hand.
 | **Use mode** | How the substance is taken, for example **Injection**. |
 | **Efficacy** | How strong the substance is. |
 | **Expires on** | The day after which it no longer works. |
-| **Scan another substance card** | Opens the scanner again for the next card. |
+| **Close** | Closes the panel, so that you can identify another card. |
 
 A part that the substance does not have is left out. The recipe, the cost, the rarity and the printed copies are never shown to players.
 
@@ -63,7 +70,7 @@ When the organisers have [deactivated the card](Management-Substances#deactivate
 | **This is not a substance.** | The card belongs to something else, such as an item, a datapad or a character. |
 | **This code is not recognized.** | No card of the game has this code. A [network access card](Glossary#network-access-card) gives this message too. |
 
-Click **Scan substance card** to try again.
+Click **Scan substance card** or **Type code** to try again.
 
 ## Good to know
 

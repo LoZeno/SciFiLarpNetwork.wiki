@@ -2,7 +2,7 @@
 
 # Identifica sostanza
 
-Scopri che cos'è un [ingrediente](Glossario#ingrediente) o un medicinale scansionando il suo cartellino. Apri la pagina con il pulsante **Identifica sostanza** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
+Scopri che cos'è un [ingrediente](Glossario#ingrediente) o un medicinale scansionando il suo cartellino o digitando il codice che c'è sopra. Apri la pagina con il pulsante **Identifica sostanza** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 ## Chi la può usare
 
@@ -17,14 +17,21 @@ Il pulsante c'è solo per i personaggi con un'abilità che ha l'[indicatore di g
 
 ![Lo scanner del cartellino della sostanza](images/it/web-identify-substance-2-scanner.png)
 
-Se la fotocamera non si avvia, chiudi le altre app che la usano e controlla che il browser abbia il permesso di usarla. Ci sono altri due modi:
+Se la fotocamera non si avvia, chiudi le altre app che la usano e controlla che il browser abbia il permesso di usarla. Puoi anche scegliere una foto del cartellino con **Decodifica un codice QR da un'immagine presente sul dispositivo**. Nella foto il codice QR deve essere grande e nitido.
 
-- Scegli una foto del cartellino con **Decodifica un codice QR da un'immagine presente sul dispositivo**. Nella foto il codice QR deve essere grande e nitido.
-- Usa un lettore portatile che funziona come una tastiera: fai clic sul campo **Codice dal lettore**, scansiona il cartellino, poi fai clic su **Usa il codice**.
+## Digitare il codice
 
-I cartellini delle sostanze hanno stampato solo il codice QR, quindi non c'è un codice da digitare a mano.
+Quando il codice QR non si può scansionare, per esempio con poca luce o senza fotocamera, digita il codice.
+
+1. Fai clic su **Digita codice**.
+2. Digita il **Codice** stampato sul retro del cartellino, per esempio `7MJR-UKTX-YC5E`. Maiuscole, spazi e trattini non contano.
+3. Fai clic su **Identifica**.
+
+Qui puoi usare anche un lettore portatile che funziona come una tastiera: fai clic su **Digita codice**, poi scansiona il codice QR del cartellino.
 
 ## Che cosa mostra la pagina
+
+La sostanza si apre in un pannello sopra la pagina. Fai clic su **Chiudi** per tornare indietro e identificare un altro cartellino.
 
 ![Una sostanza identificata](images/it/web-identify-substance-3-substance.png)
 
@@ -39,7 +46,7 @@ I cartellini delle sostanze hanno stampato solo il codice QR, quindi non c'è un
 | **Modo d'uso** | Come si assume la sostanza, per esempio **Iniezione**. |
 | **Efficacia** | Quanto è forte la sostanza. |
 | **Scade il** | Il giorno dopo il quale non funziona più. |
-| **Scansiona un altro cartellino** | Riapre lo scanner per il cartellino successivo. |
+| **Chiudi** | Chiude il pannello, per poter identificare un altro cartellino. |
 
 Una parte che la sostanza non ha non viene mostrata. La ricetta, il costo, la rarità e le copie stampate non vengono mai mostrati ai giocatori.
 
@@ -63,7 +70,7 @@ Quando gli organizzatori hanno [disattivato il cartellino](Gestione-Sostanze#dis
 | **Questa non è una sostanza.** | Il cartellino è di qualcos'altro, come un oggetto, un datapad o un personaggio. |
 | **Questo codice non è riconosciuto.** | Nessun cartellino del gioco ha questo codice. Anche una [tessera di accesso alla rete](Glossario#tessera-di-accesso-alla-rete) dà questo messaggio. |
 
-Fai clic su **Scansiona cartellino della sostanza** per riprovare.
+Fai clic su **Scansiona cartellino della sostanza** o su **Digita codice** per riprovare.
 
 ## Da sapere
 

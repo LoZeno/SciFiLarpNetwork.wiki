@@ -2,7 +2,7 @@
 
 # Identify item
 
-Find out what an in-game [item](Glossary#item) is by scanning its card. Open the page with the **Identify item** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
+Find out what an in-game [item](Glossary#item) is by scanning its card or typing the code on it. Open the page with the **Identify item** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Every character can use it.
 
@@ -15,14 +15,21 @@ Every character can use it.
 
 ![The item card scanner](images/en/web-identify-item-2-scanner.png)
 
-If the camera does not start, close other apps that use it and check that the browser may use the camera. There are two other ways:
+If the camera does not start, close other apps that use it and check that the browser may use the camera. You can also pick a photo of the card with **Decode a QR code from an image on this device**. The QR code must be large and sharp in the photo.
 
-- Pick a photo of the card with **Decode a QR code from an image on this device**. The QR code must be large and sharp in the photo.
-- Use a handheld scanner that works as a keyboard: click the **Scanner input** field, scan the card, then click **Use code**.
+## Type the code
 
-Item cards print only the QR code, so there is no code to type by hand.
+When the QR code cannot be scanned, for example in bad light or without a camera, type the code instead.
+
+1. Click **Type code**.
+2. Type the **Code** printed on the back of the card, for example `7MJR-UKTX-YC5E`. Capital letters, spaces and hyphens do not matter.
+3. Click **Identify**.
+
+A handheld scanner that works as a keyboard can be used here too: click **Type code**, then scan the QR code of the card.
 
 ## What the page shows
+
+The item opens in a panel on top of the page. Click **Close** to go back and identify another card.
 
 ![An identified item](images/en/web-identify-item-3-item.png)
 
@@ -35,7 +42,7 @@ Item cards print only the QR code, so there is no code to type by hand.
 | **Effect** | What the item does in the game. |
 | **Charges** | How many times it can be used. |
 | **Expires on** | The day after which it no longer works. |
-| **Scan another item card** | Opens the scanner again for the next card. |
+| **Close** | Closes the panel, so that you can identify another card. |
 
 A part that the item does not have is left out. The cost, the rarity, the components and the printed copies are never shown to players.
 
@@ -58,7 +65,7 @@ When the organisers have [deactivated the card](Management-Items#deactivate-a-co
 | **This is not an item.** | The card belongs to something else, such as a datapad, a substance or a character. |
 | **This code is not recognized.** | No card of the game has this code. A [network access card](Glossary#network-access-card) gives this message too. |
 
-Click **Scan item card** to try again.
+Click **Scan item card** or **Type code** to try again.
 
 ## Good to know
 
