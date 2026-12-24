@@ -111,3 +111,9 @@ There are two kinds of card, and **one print can contain only one kind**:
   ![A sample substance card](images/en/substances-11-substance-card.png)
 
 So print ingredients and the other substances separately. To print everything for an event at once, use [Event printing](Management-Event-Printing).
+
+## Deactivate a copy
+
+It works as for [items](Management-Items#deactivate-a-copy): select the substance, the print and the copy, click **Deactivate** and confirm. **Turn back on** makes the copy work again.
+
+A player who scans the card of a deactivated ingredient or medicine in [Identify substance](Web-Identify-Substance) still sees the substance, with the notice **Used up**.

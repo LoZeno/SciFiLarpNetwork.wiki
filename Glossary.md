@@ -371,7 +371,7 @@ See: [Storage](Web-Storage) · [Personal files](Management-Personal-Files) · [N
 
 A chemical material of the game: an ingredient, a medicine, a toxin or a drug. Each printed card of a substance is a [copy](#copy) with its own QR code.
 
-See: [Substances](Management-Substances) · [Event printing](Management-Event-Printing)
+See: [Identify substance](Web-Identify-Substance) in the web app · [Substances](Management-Substances) in the Management app · [Event printing](Management-Event-Printing)
 
 ### Substance role
 

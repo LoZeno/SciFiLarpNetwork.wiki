@@ -111,3 +111,9 @@ Ci sono due tipi di cartellino, e **una stampa può contenerne un solo tipo**:
   ![Un esempio di cartellino sostanza](images/it/substances-11-substance-card.png)
 
 Quindi stampare separatamente gli ingredienti e le altre sostanze. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).
+
+## Disattivare una copia
+
+Funziona come per gli [oggetti](Gestione-Oggetti#disattivare-una-copia): selezionare la sostanza, la stampa e la copia, fare clic su **Disattiva** e confermare. **Riattiva** la fa funzionare di nuovo.
+
+Un giocatore che scansiona il cartellino di un ingrediente o di un medicinale disattivato in [Identifica sostanza](Web-Identifica-sostanza) vede ancora la sostanza, con l'avviso **Esaurita**.

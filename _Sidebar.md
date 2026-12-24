@@ -38,6 +38,7 @@
 - [Storage](Web-Storage)
 - [Datapads](Web-Datapads)
 - [Identify item](Web-Identify-Item)
+- [Identify substance](Web-Identify-Substance)
 - [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
@@ -80,6 +81,7 @@
 - [Archivio](Web-Archivio)
 - [Datapad](Web-Datapad)
 - [Identifica oggetto](Web-Identifica-oggetto)
+- [Identifica sostanza](Web-Identifica-sostanza)
 - [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**

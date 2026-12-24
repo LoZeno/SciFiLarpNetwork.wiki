@@ -25,6 +25,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Storage](Web-Storage) | Players | Keep personal files in folders, on each network |
 | [Datapads](Web-Datapads) | Players | Open a datapad by scanning its card or typing its access code, read its files and save copies |
 | [Identify item](Web-Identify-Item) | Players | Scan the card of an item to see what it is |
+| [Identify substance](Web-Identify-Substance) | Players | Scan the card of an ingredient or a medicine to see what it is, with the right skill |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 
 A device with only one network skips network selection.

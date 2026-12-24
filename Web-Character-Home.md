@@ -28,10 +28,11 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**Storage**](Web-Storage) | The character's personal files | Every character |
 | [**Datapads**](Web-Datapads) | Opens a datapad by scanning its card or typing its access code | Every character |
 | [**Identify item**](Web-Identify-Item) | Shows what an item is by scanning its card | Every character |
+| [**Identify substance**](Web-Identify-Substance) | Shows what an ingredient or a medicine is by scanning its card | Characters with a skill that has **Gives Chemical Identification** |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 
-Some features will need a skill with a [game flag](Management-Talents-and-Skills#game-flags). A character without such a skill does not see the feature, unless a game master has [opened it to everyone](Management-Game-Settings#open-to-everyone). The skills it bought and the baseline skills of its species both count, and so do archived skills it still has.
+Some features need a skill with a [game flag](Management-Talents-and-Skills#game-flags). A character without such a skill does not see the feature, unless a game master has [opened it to everyone](Management-Game-Settings#open-to-everyone). The skills it bought and the baseline skills of its species both count, and so do archived skills it still has.
 
 After a change to the character's skills, go to another page or open this one again to see its new features. The character does not have to sign in again.
 

@@ -28,10 +28,11 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | [**Archivio**](Web-Archivio) | I file personali del personaggio | Tutti i personaggi |
 | [**Datapad**](Web-Datapad) | Apre un datapad scansionando il suo cartellino o digitando il suo codice di accesso | Tutti i personaggi |
 | [**Identifica oggetto**](Web-Identifica-oggetto) | Mostra che cos'è un oggetto scansionando il suo cartellino | Tutti i personaggi |
+| [**Identifica sostanza**](Web-Identifica-sostanza) | Mostra che cos'è un ingrediente o un medicinale scansionando il suo cartellino | I personaggi con un'abilità che ha **Consente l'identificazione chimica** |
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 
-Alcune funzioni richiederanno un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione, a meno che un game master non l'abbia [aperta a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti). Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
+Alcune funzioni richiedono un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione, a meno che un game master non l'abbia [aperta a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti). Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
 
 Dopo una modifica alle abilità del personaggio, passare a un'altra pagina o riaprire questa per vedere le nuove funzioni. Il personaggio non deve accedere di nuovo.
 

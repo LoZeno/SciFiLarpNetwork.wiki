@@ -359,7 +359,7 @@ Vedi: [Selezione della rete](Web-Selezione-della-rete)
 
 Un materiale chimico del gioco: un ingrediente, un medicinale, una tossina o una droga. Ogni cartellino stampato di una sostanza è una [copia](#copia) con il proprio codice QR.
 
-Vedi: [Sostanze](Gestione-Sostanze) · [Stampe eventi](Gestione-Stampe-eventi)
+Vedi: [Identifica sostanza](Web-Identifica-sostanza) nell'app web · [Sostanze](Gestione-Sostanze) nell'app di gestione · [Stampe eventi](Gestione-Stampe-eventi)
 
 ### Specie
 
