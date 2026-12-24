@@ -2,7 +2,7 @@
 
 # Notizie
 
-Ogni [rete](Gestione-Reti) ha il suo **notiziario**. I giocatori leggono le notizie nel gioco mentre sono attive, tra l'ora di inizio e quella di fine. In questa schermata gli organizzatori scrivono e programmano le notizie.
+Ogni [rete](Gestione-Reti) ha il suo **notiziario**. I giocatori leggono le notizie nell'[app web](Web-Notizie) mentre sono attive, tra l'ora di inizio e quella di fine. In questa schermata gli organizzatori scrivono e programmano le notizie.
 
 Una notizia ha bisogno di una rete e di un personaggio come autore, quindi creare prima le [reti](Gestione-Reti) e i [giocatori e personaggi](Gestione-Giocatori-e-personaggi). La schermata si apre con **Notizie** nell'elenco di navigazione.
 
@@ -56,6 +56,8 @@ Se qualcosa non va, la finestra mostra l'errore e resta aperta. Salvare di nuovo
    ![La finestra Modifica notizia](images/it/news-4-edit.png)
 
 3. Cambiare ciò che serve e fare clic su **Salva**.
+
+Una notizia modificata torna [da leggere](Web-Notizie#notizie-lette-e-da-leggere) per tutti i giocatori, anche dopo una piccola correzione.
 
 Una notizia mantiene la sua rete e il suo autore anche se in seguito sono stati disattivati o archiviati. Se qualcun altro ha salvato la stessa notizia mentre la si modificava, la finestra lo segnala e mantiene ciò che si è scritto: facendo di nuovo clic su **Salva** si sostituisce la sua modifica.
 

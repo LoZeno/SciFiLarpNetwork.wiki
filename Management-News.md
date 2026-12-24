@@ -2,7 +2,7 @@
 
 # News
 
-Each [network](Management-Networks) has its own **news feed**. Players read the stories in the game while they are active, between their start and end time. On this screen the organisers write and schedule the stories.
+Each [network](Management-Networks) has its own **news feed**. Players read the stories in the [web app](Web-News) while they are active, between their start and end time. On this screen the organisers write and schedule the stories.
 
 A story needs a network and a character as author, so first create the [networks](Management-Networks) and the [players and characters](Management-Players-and-Characters). Open the screen with **News** in the navigation list.
 
@@ -56,6 +56,8 @@ If something is wrong, the dialog shows the error and stays open. Saving again n
    ![The Edit story dialog](images/en/news-4-edit.png)
 
 3. Change what you need and click **Save**.
+
+A changed story becomes [unread](Web-News#read-and-unread-stories) again for every player, also after a small correction.
 
 A story keeps its network and author even if they were disabled or archived later. If someone else saved the same story while you were editing it, the dialog tells you and keeps what you typed: clicking **Save** again replaces their change.
 

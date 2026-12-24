@@ -255,9 +255,9 @@ Vedi: [Messaggi](Gestione-Messaggi#chi-riceve-un-messaggio)
 
 ### Notizia
 
-Un testo pubblicato sul notiziario di una rete. I giocatori possono leggerlo tra la sua ora di inizio e quella di fine.
+Un testo pubblicato sul notiziario di una rete. I giocatori possono leggerlo nell'app web tra la sua ora di inizio e quella di fine.
 
-Vedi: [Notizie](Gestione-Notizie)
+Vedi: [Notizie](Gestione-Notizie) · [Notizie (web)](Web-Notizie)
 
 ### Oggetto
 

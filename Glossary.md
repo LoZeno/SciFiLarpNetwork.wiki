@@ -255,9 +255,9 @@ See: [Network sign-in](Web-Network-Sign-In)
 
 ### News story
 
-A text published on the news feed of one network. Players can read it between its start and end time.
+A text published on the news feed of one network. Players can read it in the web app between its start and end time.
 
-See: [News](Management-News)
+See: [News](Management-News) · [News (web)](Web-News)
 
 ### Not delivered
 
