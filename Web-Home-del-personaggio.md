@@ -31,7 +31,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 
-Alcune funzioni richiederanno un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione. Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
+Alcune funzioni richiederanno un'abilità con un [indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). Un personaggio senza un'abilità di questo tipo non vede la funzione, a meno che un game master non l'abbia [aperta a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti). Contano sia le abilità acquistate sia le abilità di base della sua specie, e anche le abilità archiviate che il personaggio ha ancora.
 
 Dopo una modifica alle abilità del personaggio, passare a un'altra pagina o riaprire questa per vedere le nuove funzioni. Il personaggio non deve accedere di nuovo.
 

@@ -22,6 +22,7 @@
 - [Datapads](Management-Datapads)
 - [Conditions](Management-Conditions)
 - [Card templates](Management-Card-Templates)
+- [Game settings](Management-Game-Settings)
 
 **🇬🇧 Web app**
 
@@ -63,6 +64,7 @@
 - [Datapad](Gestione-Datapad)
 - [Condizioni](Gestione-Condizioni)
 - [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
+- [Impostazioni di gioco](Gestione-Impostazioni-di-gioco)
 
 **🇮🇹 App web**
 

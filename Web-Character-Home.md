@@ -31,7 +31,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 
-Some features will need a skill with a [game flag](Management-Talents-and-Skills#game-flags). A character without such a skill does not see the feature. The skills it bought and the baseline skills of its species both count, and so do archived skills it still has.
+Some features will need a skill with a [game flag](Management-Talents-and-Skills#game-flags). A character without such a skill does not see the feature, unless a game master has [opened it to everyone](Management-Game-Settings#open-to-everyone). The skills it bought and the baseline skills of its species both count, and so do archived skills it still has.
 
 After a change to the character's skills, go to another page or open this one again to see its new features. The character does not have to sign in again.
 

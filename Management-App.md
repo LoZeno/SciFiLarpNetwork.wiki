@@ -37,6 +37,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [Datapads](Management-Datapads) | In-game datapads with folders, files and printed cards |
 | [Conditions](Management-Conditions) | Diseases, implants and other conditions a character can have |
 | [Card templates](Management-Card-Templates) | The look of every printed card |
+| [Game settings](Management-Game-Settings) | Wait times, failed attempts and the features that need no skill |
 
 The [Media library](Management-Media-Library) is not in the navigation list: you open it from the News, Messages and Datapads screens.
 
@@ -55,7 +56,8 @@ Some data needs other data first. For example, a character can only buy a skill 
 9. Create the [Events](Management-Events), add their days and register the characters.
 10. Prepare the game content: [Messages](Management-Messages), [News](Management-News), [Items](Management-Items), [Substances](Management-Substances) and [Datapads](Management-Datapads). Pictures go in the [Media library](Management-Media-Library).
 11. If you want your own card design, change it in [Card templates](Management-Card-Templates).
-12. Before the event, print everything from [Event printing](Management-Event-Printing).
+12. Check the wait times and the open features in [Game settings](Management-Game-Settings).
+13. Before the event, print everything from [Event printing](Management-Event-Printing).
 
 ## Administrators and readers
 

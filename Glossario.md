@@ -34,6 +34,12 @@ Un account che può vedere e modificare tutto nell'app di gestione, compresi gli
 
 Vedi: [App di gestione](App-di-gestione#amministratori-e-lettori) · [Account amministratore](Gestione-Account-amministratore) · [Accesso](Gestione-Accesso)
 
+### Aperto a tutti
+
+Un interruttore delle [impostazioni di gioco](#impostazioni-di-gioco) che permette a ogni personaggio che ha effettuato l'accesso di usare una funzione senza un'abilità con il suo [indicatore di gioco](#indicatore-di-gioco).
+
+Vedi: [Impostazioni di gioco](Gestione-Impostazioni-di-gioco#aperto-a-tutti)
+
 ### Archiviare
 
 Nasconde dagli elenchi e dalle nuove scelte qualcosa che non si usa più, senza eliminarlo. **Ripristina** lo rimette.
@@ -174,6 +180,12 @@ Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#nuovo-identificat
 La prima pagina nell'app web di un [personaggio](#personaggio) che ha fatto l'accesso. Mostra il titolo e il nome del personaggio, l'[indirizzo della sua casella](#indirizzo-della-casella) e le funzioni che può aprire.
 
 Vedi: [Home del personaggio](Web-Home-del-personaggio)
+
+### Impostazioni di gioco
+
+Le regole che i game master possono cambiare durante un evento: i tempi di attesa, se un tentativo fallito consuma i cartellini scansionati e quali funzioni sono [aperte a tutti](#aperto-a-tutti).
+
+Vedi: [Impostazioni di gioco](Gestione-Impostazioni-di-gioco)
 
 ### Indicatore della scheda
 

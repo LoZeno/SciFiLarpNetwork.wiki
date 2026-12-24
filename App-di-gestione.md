@@ -37,6 +37,7 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | [Datapad](Gestione-Datapad) | Datapad di gioco con cartelle, file e cartellini stampati |
 | [Condizioni](Gestione-Condizioni) | Malattie, impianti e altre condizioni che un personaggio può avere |
 | [Modelli dei cartellini](Gestione-Modelli-dei-cartellini) | L'aspetto di ogni cartellino stampato |
+| [Impostazioni di gioco](Gestione-Impostazioni-di-gioco) | Tempi di attesa, tentativi falliti e funzioni che non richiedono un'abilità |
 
 La [Libreria multimediale](Gestione-Libreria-multimediale) non è nell'elenco di navigazione: si apre dalle schermate Notizie, Messaggi e Datapad.
 
@@ -55,7 +56,8 @@ Alcuni dati hanno bisogno di altri dati prima. Per esempio, un personaggio può 
 9. Creare gli [Eventi](Gestione-Eventi), aggiungere i giorni e iscrivere i personaggi.
 10. Preparare i contenuti di gioco: [Messaggi](Gestione-Messaggi), [Notizie](Gestione-Notizie), [Oggetti](Gestione-Oggetti), [Sostanze](Gestione-Sostanze) e [Datapad](Gestione-Datapad). Le immagini vanno nella [Libreria multimediale](Gestione-Libreria-multimediale).
 11. Se si vuole una grafica propria per i cartellini, cambiarla in [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).
-12. Prima dell'evento, stampare tutto da [Stampe eventi](Gestione-Stampe-eventi).
+12. Controllare i tempi di attesa e le funzioni aperte in [Impostazioni di gioco](Gestione-Impostazioni-di-gioco).
+13. Prima dell'evento, stampare tutto da [Stampe eventi](Gestione-Stampe-eventi).
 
 ## Amministratori e lettori
 

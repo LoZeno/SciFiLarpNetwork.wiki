@@ -83,8 +83,8 @@ To change a skill, select it and click **Edit**. The dialog is the same, filled 
 
 Game flags tell the game what a skill unlocks. They come in pairs:
 
-- An **Access** flag (or a **Gives** flag) lets the character use that feature at all, for example **Access Hacking**.
-- An **Improves** flag raises the character's level in that feature, for example **Improves Hacking**. Each skill with the flag adds 1, and each extra purchase adds 1 more. It only counts if the character also has a skill with the matching **Access** flag.
+- An **Access** flag (or a **Gives** flag) lets the character use that feature at all, for example **Access Hacking** or **Gives Medical Analysis**. Some features can be opened to every character, without a skill: see [Open to everyone](Management-Game-Settings#open-to-everyone).
+- An **Improves** flag raises the character's level in that feature, for example **Improves Hacking**. Each skill with the flag adds 1, and each extra purchase adds 1 more. It only counts if the character also has a skill with the matching **Access** flag, or if the feature is open to everyone.
 - **Gives Extra Talent** raises the character's talent limit by one, and each extra purchase by one more. It needs no access flag (see [How the talent limit works](Management-Species-and-Character-Types#how-the-talent-limit-works)).
 
 ### Card flags

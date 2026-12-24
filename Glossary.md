@@ -163,6 +163,12 @@ A fixed flag on a skill that unlocks a feature of the game for the character, fo
 
 See: [Talents and skills](Management-Talents-and-Skills#game-flags)
 
+### Game settings
+
+The rules that game masters can change while an event is running: wait times, whether a failed attempt uses up the scanned cards, and which features are [open to everyone](#open-to-everyone).
+
+See: [Game settings](Management-Game-Settings)
+
 ### Gate
 
 A folder or file in a datapad whose [encryption level](#encryption-level) is higher than the level of what contains it, so it needs its own hack to open. The tree marks it with **[own hack]**; what is inside opens with it, except higher gates.
@@ -270,6 +276,12 @@ See: [Messages](Management-Messages#who-receives-a-message)
 A non-player character: a [character](#character) the organizers use for the story. Unlike a [PC](#pc), an NPC can be without the [default network](#default-network), or without any network.
 
 See: [Players and Characters](Management-Players-and-Characters#pc-or-npc)
+
+### Open to everyone
+
+A switch in the [game settings](#game-settings) that lets every signed-in character use a feature without a skill that has its [game flag](#game-flag).
+
+See: [Game settings](Management-Game-Settings#open-to-everyone)
 
 ### PC
 

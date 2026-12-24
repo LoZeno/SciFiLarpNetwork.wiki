@@ -83,8 +83,8 @@ Per modificare un'abilità, selezionarla e fare clic su **Modifica**. La finestr
 
 Gli indicatori di gioco dicono al gioco cosa sblocca un'abilità. Vanno a coppie:
 
-- Un indicatore di **accesso** (o un indicatore **Consente…**) permette al personaggio di usare quella funzione, per esempio **Accesso all'hacking**.
-- Un indicatore **Migliora…** alza il livello del personaggio in quella funzione, per esempio **Migliora l'hacking**. Ogni abilità con l'indicatore aggiunge 1, e ogni acquisto in più aggiunge 1. Conta solo se il personaggio ha anche un'abilità con l'indicatore di **accesso** corrispondente.
+- Un indicatore di **accesso** (o un indicatore **Consente…**) permette al personaggio di usare quella funzione, per esempio **Accesso all'hacking** o **Consente l'analisi medica**. Alcune funzioni si possono aprire a tutti i personaggi, senza un'abilità: vedi [Aperto a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti).
+- Un indicatore **Migliora…** alza il livello del personaggio in quella funzione, per esempio **Migliora l'hacking**. Ogni abilità con l'indicatore aggiunge 1, e ogni acquisto in più aggiunge 1. Conta solo se il personaggio ha anche un'abilità con l'indicatore di **accesso** corrispondente, oppure se la funzione è aperta a tutti.
 - **Concede attitudine extra** alza di uno il limite di attitudini del personaggio, e ogni acquisto in più di un altro. Non richiede un indicatore di accesso (vedi [Come funziona il limite di attitudini](Gestione-Specie-e-tipi-di-personaggio#come-funziona-il-limite-di-attitudini)).
 
 ### Indicatori della scheda
