@@ -59,9 +59,9 @@ Su un telefono, l'albero occupa tutta la larghezza:
 
 ![L'Archivio su un telefono](images/it/storage-8-tree-phone.png)
 
-## Copie dai messaggi
+## Copie dai messaggi e dai datapad
 
-**Salva in Archivio** su un messaggio nei [Messaggi](Web-Messaggi#salvare-un-messaggio-o-un-file-nellarchivio) lo copia qui: il messaggio intero, o uno dei suoi allegati.
+**Salva in Archivio** su un messaggio nei [Messaggi](Web-Messaggi#salvare-un-messaggio-o-un-file-nellarchivio) lo copia qui: il messaggio intero, o uno dei suoi allegati. **Salva in Archivio** su un file nei [Datapad](Web-Datapad#leggere-un-file-e-salvarne-una-copia) copia quel file.
 
 - La copia va in cima all'albero, fuori da ogni cartella. Puoi spostarla come qualsiasi file.
 - Conserva le immagini e i video dell'originale. Puoi toglierli quando modifichi la copia, ma non aggiungerne di nuovi.
@@ -77,6 +77,5 @@ I file dell'Archivio si possono anche [allegare a un messaggio](Web-Messaggi#all
 - Se la connessione cade mentre salvi, fai di nuovo clic su **Salva**. Niente viene aggiunto due volte.
 - Un personaggio che perde una rete conserva lì il suo Archivio: si riapre, uguale, quando il personaggio riottiene la rete.
 - Quando i master cambiano la [rete predefinita](Glossario#rete-predefinita), un personaggio il cui Archivio lì contiene qualcosa mantiene quella rete come rete di gruppo.
-- La copia dei file dei datapad nell'Archivio arriverà con un aggiornamento successivo.
 
 ![Una modifica fatta su un altro dispositivo](images/it/storage-7-changed.png)

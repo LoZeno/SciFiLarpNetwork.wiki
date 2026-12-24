@@ -104,3 +104,14 @@ Printing works as for [items](Management-Items#print-item-cards). The front of t
 ![A sample datapad card](images/en/datapads-9-card-sample.png)
 
 Printed copies always show the datapad's current files, so you can change the files after printing. To print everything for an event at once, use [Event printing](Management-Event-Printing).
+
+## Take a datapad out of play
+
+Deactivating a card stops only that card's QR code. The datapad still opens in the web app with its [access code](Web-Datapads#open-a-datapad), which is printed on every card, and with the QR code of every other active card. The confirmation says so.
+
+To stop a datapad completely:
+
+1. Click **Edit** and change the **Access code**. Players who opened the datapad with the old code cannot open its files any more.
+2. [Deactivate](Management-Items#deactivate-a-copy) all its copies.
+
+Archiving a datapad does not stop it: it only stops printing new cards. Copies that players saved in their Storage stay theirs.

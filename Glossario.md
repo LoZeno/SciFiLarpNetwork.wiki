@@ -77,7 +77,7 @@ Due tipi di codice hanno questo nome:
 - **Codice di accesso del datapad:** il codice che i giocatori digitano per aprire un datapad senza scansionare il suo cartellino: da 6 a 16 lettere e numeri. È stampato sul cartellino del datapad.
 - **Codice di accesso alla rete:** il codice segreto su una [tessera di accesso alla rete](#tessera-di-accesso-alla-rete), per esempio `K7QM-3XRP-W9TD`. Appartiene a un personaggio in un evento e funziona solo nei giorni di quell'evento. Stampare una nuova tessera per il personaggio lo sostituisce.
 
-Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Accesso alla rete](Web-Accesso-alla-rete)
+Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Aprire un datapad](Web-Datapad#aprire-un-datapad) · [Stampe eventi](Gestione-Stampe-eventi) · [Eventi](Gestione-Eventi#stampare-le-tessere-di-accesso) · [Accesso alla rete](Web-Accesso-alla-rete)
 
 ### Codice di registrazione
 
@@ -119,7 +119,7 @@ Vedi: [Credenziali di accesso](Web-Credenziali-di-accesso)
 
 Un tablet o un terminale di gioco che contiene dei file, organizzati in [cartelle](#cartella). I giocatori lo aprono scansionando il suo cartellino o digitando il suo [codice di accesso](#codice-di-accesso).
 
-Vedi: [Datapad](Gestione-Datapad) · [Libreria multimediale](Gestione-Libreria-multimediale) · [Stampe eventi](Gestione-Stampe-eventi)
+Vedi: [Datapad](Web-Datapad) nell'app web · [Datapad](Gestione-Datapad) nell'app di gestione · [Libreria multimediale](Gestione-Libreria-multimediale) · [Stampe eventi](Gestione-Stampe-eventi)
 
 ### Difficoltà di hacking
 

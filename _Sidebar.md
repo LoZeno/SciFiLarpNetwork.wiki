@@ -35,6 +35,7 @@
 - [News](Web-News)
 - [Contacts](Web-Contacts)
 - [Storage](Web-Storage)
+- [Datapads](Web-Datapads)
 - [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
@@ -74,6 +75,7 @@
 - [Notizie](Web-Notizie)
 - [Contatti](Web-Contatti)
 - [Archivio](Web-Archivio)
+- [Datapad](Web-Datapad)
 - [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**

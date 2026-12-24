@@ -4,7 +4,7 @@
 
 The web app is what players use during the event. It runs in a browser, on the computers, tablets and phones that the organisers set up at the venue. A player chooses an in-game network and signs a character in with its access card, or with a username and password.
 
-The web app is still being built. Device registration, network selection, network sign-in, sign-in credentials, the character home, the messages, the news, the contacts, the Storage and the About page are ready. More features a character opens from its home are still being built.
+The web app is still being built. Device registration, network selection, network sign-in, sign-in credentials, the character home, the messages, the news, the contacts, the Storage, the datapads and the About page are ready. More features a character opens from its home are still being built.
 
 Like the [Management app](Management-App), the web app talks to the **backend** (the server), so the backend must be running.
 
@@ -23,6 +23,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [News](Web-News) | Players | Read the news of the network |
 | [Contacts](Web-Contacts) | Players | Keep the inbox addresses of other people, with a name and notes |
 | [Storage](Web-Storage) | Players | Keep personal files in folders, on each network |
+| [Datapads](Web-Datapads) | Players | Open a datapad with its access code, read its files and save copies |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 
 A device with only one network skips network selection.
@@ -50,7 +51,7 @@ Every page of a signed-in character has the same bar at the top and a **Navigati
 ![The open Navigation panel](images/en/web-navigation-1-open.png)
 
 1. Point at **Navigation** with the mouse. On a touch screen, tap it. The list of areas rolls up.
-2. Click an area: **Home**, or one of the character's [features](Web-Character-Home#features), such as **Messages**, **News**, **Contacts** and **Storage**. The list shows only the features this character can open, in the same order as on the home. The area you are in is highlighted.
+2. Click an area: **Home**, or one of the character's [features](Web-Character-Home#features), such as **Messages**, **News**, **Contacts**, **Storage** and **Datapads**. The list shows only the features this character can open, in the same order as on the home. The area you are in is highlighted.
 
 To close the list without choosing, move the mouse away, tap outside it, or press Escape.
 

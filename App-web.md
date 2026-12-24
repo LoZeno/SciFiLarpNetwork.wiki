@@ -4,7 +4,7 @@
 
 L'app web è quella che i giocatori usano durante l'evento. Funziona in un browser, sui computer, tablet e telefoni che gli organizzatori preparano sul luogo dell'evento. Un giocatore sceglie una rete di gioco e fa accedere un personaggio con la sua tessera di accesso, oppure con un nome utente e una password.
 
-L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete, le credenziali di accesso, la home del personaggio, i messaggi, le notizie, i contatti, l'Archivio e la pagina Informazioni sono pronti. Altre funzioni che un personaggio apre dalla sua home sono ancora in costruzione.
+L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete, le credenziali di accesso, la home del personaggio, i messaggi, le notizie, i contatti, l'Archivio, i datapad e la pagina Informazioni sono pronti. Altre funzioni che un personaggio apre dalla sua home sono ancora in costruzione.
 
 Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend** (il server), quindi il backend deve essere in funzione.
 
@@ -23,6 +23,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Notizie](Web-Notizie) | I giocatori | Leggere le notizie della rete |
 | [Contatti](Web-Contatti) | I giocatori | Tenere gli indirizzi delle caselle di altre persone, con un nome e delle note |
 | [Archivio](Web-Archivio) | I giocatori | Tenere file personali in cartelle, su ogni rete |
+| [Datapad](Web-Datapad) | I giocatori | Aprire un datapad con il suo codice di accesso, leggerne i file e salvarne copie |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |
 
 Un dispositivo con una sola rete salta la selezione della rete.
@@ -50,7 +51,7 @@ Ogni pagina di un personaggio che ha fatto l'accesso ha la stessa barra in alto 
 ![Il riquadro Navigazione aperto](images/it/web-navigation-1-open.png)
 
 1. Portare il mouse su **Navigazione**. Su uno schermo touch, toccarlo. Si apre l'elenco delle aree.
-2. Fare clic su un'area: **Home**, o una delle [funzioni](Web-Home-del-personaggio#funzioni) del personaggio, come **Messaggi**, **Notizie**, **Contatti** e **Archivio**. L'elenco mostra solo le funzioni che questo personaggio può aprire, nello stesso ordine della home. L'area in cui ci si trova è evidenziata.
+2. Fare clic su un'area: **Home**, o una delle [funzioni](Web-Home-del-personaggio#funzioni) del personaggio, come **Messaggi**, **Notizie**, **Contatti**, **Archivio** e **Datapad**. L'elenco mostra solo le funzioni che questo personaggio può aprire, nello stesso ordine della home. L'area in cui ci si trova è evidenziata.
 
 Per chiudere l'elenco senza scegliere, allontanare il mouse, toccare fuori dall'elenco o premere Esc.
 

@@ -59,9 +59,9 @@ On a phone, the tree takes the whole width:
 
 ![The Storage on a phone](images/en/storage-8-tree-phone.png)
 
-## Copies from messages
+## Copies from messages and datapads
 
-**Save to Storage** on a message in [Messages](Web-Messages#save-a-message-or-a-file-to-the-storage) copies it here: the whole message, or one of its attachments.
+**Save to Storage** on a message in [Messages](Web-Messages#save-a-message-or-a-file-to-the-storage) copies it here: the whole message, or one of its attachments. **Save to Storage** on a file in [Datapads](Web-Datapads#read-a-file-and-save-a-copy) copies that file.
 
 - The copy goes to the top of the tree, outside every folder. You can move it like any file.
 - It keeps the pictures and videos of the original. You can remove them when you edit the copy, but not add new ones.
@@ -77,6 +77,5 @@ Files from your Storage can also be [attached to a message](Web-Messages#attach-
 - If the connection drops while you save, click **Save** again. Nothing is added twice.
 - A character that loses a network keeps its Storage there: it opens again, unchanged, when the character gets the network back.
 - When game masters change the [default network](Glossary#default-network), a character whose Storage there holds something keeps that network as a group network.
-- Copying datapad files to the Storage comes with a later update.
 
 ![A change made on another device](images/en/storage-7-changed.png)

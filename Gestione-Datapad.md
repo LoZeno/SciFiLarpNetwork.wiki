@@ -104,3 +104,14 @@ La stampa funziona come per gli [oggetti](Gestione-Oggetti#stampare-i-cartellini
 ![Un esempio di cartellino datapad](images/it/datapads-9-card-sample.png)
 
 Le copie stampate mostrano sempre i file attuali del datapad, quindi si possono cambiare i file dopo la stampa. Per stampare tutto per un evento in una volta, usare [Stampe eventi](Gestione-Stampe-eventi).
+
+## Togliere un datapad dal gioco
+
+Disattivare un cartellino blocca solo il codice QR di quel cartellino. Il datapad si apre ancora nell'app web con il suo [codice di accesso](Web-Datapad#aprire-un-datapad), stampato su ogni cartellino, e con il codice QR di ogni altro cartellino attivo. La conferma lo ricorda.
+
+Per bloccare del tutto un datapad:
+
+1. Fare clic su **Modifica** e cambiare il **Codice di accesso**. I giocatori che hanno aperto il datapad con il vecchio codice non possono più aprirne i file.
+2. [Disattivare](Gestione-Oggetti#disattivare-una-copia) tutte le sue copie.
+
+Archiviare un datapad non lo blocca: impedisce solo di stampare nuovi cartellini. Le copie che i giocatori hanno salvato nel loro Archivio restano loro.

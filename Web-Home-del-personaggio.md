@@ -26,6 +26,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | [**Notizie**](Web-Notizie) | Le notizie di questa rete. Il pulsante dice quante sono da leggere, per esempio **Notizie: 3 da leggere**, oppure **Notizie: niente da leggere**. Il numero cambia da solo quando una notizia inizia, finisce, viene letta o viene modificata. | Tutti i personaggi |
 | [**Contatti**](Web-Contatti) | La rubrica del personaggio | I personaggi con una casella aperta su questa rete |
 | [**Archivio**](Web-Archivio) | I file personali del personaggio | Tutti i personaggi |
+| [**Datapad**](Web-Datapad) | Apre un datapad con il codice di accesso sul suo cartellino | Tutti i personaggi |
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 
