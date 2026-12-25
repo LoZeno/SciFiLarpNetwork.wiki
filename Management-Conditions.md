@@ -53,7 +53,7 @@ A **sample code** is a short code that you write on a prop, such as `XK42` on a 
 3. To take a code away, click **Remove** next to it.
 4. Click **Save**. Nothing changes until you save.
 
-A condition can have several codes, or none. Two conditions cannot have the same code: the window then says which condition already has it, archived ones included. The codes of an archived condition still work.
+A condition can have several codes, or none. Two conditions cannot have the same code: the window then names the code and the condition that already has it, archived ones included. The codes of an archived condition still work.
 
 The catalog shows the **Sample codes** of the selected condition.
 

@@ -53,7 +53,7 @@ Un **codice campione** è un codice breve da scrivere su un oggetto di scena, co
 3. Per togliere un codice, fare clic su **Rimuovi** accanto a esso.
 4. Fare clic su **Salva**. Niente cambia finché non si salva.
 
-Una condizione può avere più codici, o nessuno. Due condizioni non possono avere lo stesso codice: la finestra dice allora quale condizione lo ha già, comprese quelle archiviate. I codici di una condizione archiviata funzionano ancora.
+Una condizione può avere più codici, o nessuno. Due condizioni non possono avere lo stesso codice: la finestra indica allora il codice e la condizione che lo ha già, comprese quelle archiviate. I codici di una condizione archiviata funzionano ancora.
 
 Il catalogo mostra i **Codici campione** della condizione selezionata.
 
