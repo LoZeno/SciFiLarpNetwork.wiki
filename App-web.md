@@ -27,6 +27,8 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Identifica oggetto](Web-Identifica-oggetto) | I giocatori | Scansionare il cartellino di un oggetto per vedere che cos'è |
 | [Identifica sostanza](Web-Identifica-sostanza) | I giocatori | Scansionare il cartellino di un ingrediente, di un medicinale, di una tossina o di una droga per vedere che cos'è, con l'abilità giusta |
 | [Analisi medica](Web-Analisi-medica) | I giocatori | Scansionare il cartellino di un personaggio o un campione, o digitare il codice di un campione, per vedere le condizioni, con l'abilità giusta |
+| [Laboratorio biochimico](Web-Laboratorio-biochimico) | I giocatori | Creare tossine e droghe dai cartellini degli ingredienti, con l'abilità giusta |
+| [I miei prodotti](Web-I-miei-prodotti) | I giocatori | Vedere che cosa ha creato il personaggio, con i codici per ritirarlo |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |
 
 Un dispositivo con una sola rete salta la selezione della rete.

@@ -30,6 +30,8 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**Identify item**](Web-Identify-Item) | Shows what an item is by scanning its card | Every character |
 | [**Identify substance**](Web-Identify-Substance) | Shows what an ingredient, a medicine, a toxin or a drug is by scanning its card | Characters with a skill that has **Gives Chemical Identification** or **Gives Toxin Identification** |
 | [**Medical analysis**](Web-Medical-Analysis) | Shows the conditions of a character, by their card, or of a sample, by its code | Characters with a skill that has **Gives Medical Analysis** |
+| [**Biochemistry lab**](Web-Biochemistry-Lab) | Makes toxins and drugs from ingredient cards | Characters with a skill that has **Access Biochemistry Lab** |
+| [**My products**](Web-My-Products) | Shows what the character made at the workbenches, with the codes to collect it | Characters with a product to collect |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 

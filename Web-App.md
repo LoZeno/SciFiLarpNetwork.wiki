@@ -27,6 +27,8 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Identify item](Web-Identify-Item) | Players | Scan the card of an item to see what it is |
 | [Identify substance](Web-Identify-Substance) | Players | Scan the card of an ingredient, a medicine, a toxin or a drug to see what it is, with the right skill |
 | [Medical analysis](Web-Medical-Analysis) | Players | Scan a character card or a sample, or type the code of a sample, to see its conditions, with the right skill |
+| [Biochemistry lab](Web-Biochemistry-Lab) | Players | Make toxins and drugs from ingredient cards, with the right skill |
+| [My products](Web-My-Products) | Players | See what the character made, with the codes to collect it |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 
 A device with only one network skips network selection.
