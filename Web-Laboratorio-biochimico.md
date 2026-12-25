@@ -77,6 +77,7 @@ I game master possono scegliere che anche un tentativo fallito consumi i cartell
 | **Questo cartellino non può essere usato qui.** | Non è il cartellino di un ingrediente. Oggetti, medicinali, tossine e droghe non vanno su questo banco. |
 | **Questo codice non è riconosciuto.** | Nessun cartellino ha questo codice. Controllalo e digitalo di nuovo. |
 | **Un cartellino sul banco è stato esaurito altrove. Sostituiscilo e riprova.** | Il cartellino è segnato come **Esaurito** sul banco. Toglilo. Gli altri cartellini restano. |
+| **Il rischio è cambiato. Non è stato consumato nulla. Leggi l'avviso, poi premi di nuovo Crea.** | Mentre il tuo banco era aperto, un game master ha fatto sì che i tentativi falliti consumino i cartellini. Ora il banco mostra l'avviso, e i tuoi cartellini restano. |
 | **Questo tentativo è stato interrotto. Non è stato consumato nulla. Riprova.** | Il personaggio ha avviato un altro tentativo, per esempio su un secondo dispositivo. Un personaggio ha un solo tentativo alla volta. |
 | **Troppi tentativi. Attendi un minuto e riprova.** | Un personaggio può avviare al massimo 10 tentativi al minuto. |
 | Un messaggio con **Riprova** | Il risultato non è arrivato. **Riprova** chiede di nuovo il risultato; non avvia un nuovo tentativo. |

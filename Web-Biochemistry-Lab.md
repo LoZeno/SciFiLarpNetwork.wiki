@@ -77,6 +77,7 @@ Game masters can choose that a failed attempt uses up the cards too. The bench t
 | **This card can't be used here.** | It is not an ingredient card. Items, medicines, toxins and drugs do not go on this bench. |
 | **This code is not recognized.** | No card has this code. Check it and type it again. |
 | **A card on the bench was used up elsewhere. Replace it and try again.** | The card is marked **Used up** on the bench. Remove it. The other cards stay. |
+| **The risk changed. Nothing was used up. Read the warning, then press Make again.** | While your bench was open, a game master made failed attempts use up cards. The bench now shows the warning, and your cards stay. |
 | **This attempt was stopped. Nothing was used up. Try again.** | The character started another attempt, for example on a second device. A character has one attempt at a time. |
 | **Too many attempts. Wait a minute and try again.** | A character can start at most 10 attempts a minute. |
 | A message with **Retry** | The result did not arrive. **Retry** asks for the result again; it does not start a new attempt. |
