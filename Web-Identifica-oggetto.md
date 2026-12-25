@@ -25,6 +25,8 @@ Quando il codice QR non si può scansionare, per esempio con poca luce o senza f
 2. Digita il **Codice** stampato sul retro del cartellino, per esempio `7MJR-UKTX-YC5E`. Maiuscole, spazi e trattini non contano.
 3. Fai clic su **Identifica**.
 
+![Digitare il codice del cartellino di un oggetto](images/it/web-identify-item-7-type-code.png)
+
 Qui puoi usare anche un lettore portatile che funziona come una tastiera: fai clic su **Digita codice**, poi scansiona il codice QR del cartellino.
 
 ## Che cosa mostra la pagina

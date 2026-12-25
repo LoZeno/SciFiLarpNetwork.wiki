@@ -25,6 +25,8 @@ When the QR code cannot be scanned, for example in bad light or without a camera
 2. Type the **Code** printed on the back of the card, for example `7MJR-UKTX-YC5E`. Capital letters, spaces and hyphens do not matter.
 3. Click **Identify**.
 
+![Typing the code of an item card](images/en/web-identify-item-7-type-code.png)
+
 A handheld scanner that works as a keyboard can be used here too: click **Type code**, then scan the QR code of the card.
 
 ## What the page shows
