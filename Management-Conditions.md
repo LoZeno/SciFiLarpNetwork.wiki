@@ -46,7 +46,7 @@ Click **Close** when you are done.
 
 ## Give a condition sample codes
 
-A **sample code** is a short code that you write on a prop, such as `XK42` on a vial. A player who types it on the [Medical analysis](Web-Medical-Analysis) page of the web app learns the name and the description of the condition.
+A **sample code** is a short code that you write on a prop, such as `XK42` on a vial. A player who types or scans it on the [Medical analysis](Web-Medical-Analysis) page of the web app learns the name and the description of the condition.
 
 1. In the **Condition catalog** window, click **New condition**, or select a condition and click **Edit**.
 2. Under **Sample codes**, type a code of 3 to 16 letters and digits and click **Add code**. Capital letters do not matter: codes are always shown in capitals.

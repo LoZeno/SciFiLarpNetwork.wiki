@@ -309,7 +309,7 @@ See: [Event printing](Management-Event-Printing#build-the-print-list)
 
 ### QR identifier
 
-The code printed as a QR code on a character card, used to find the character. Giving a character a new QR identifier makes the old card stop working.
+The code printed as a QR code on a character card, used to find the character. On the [Medical analysis](Web-Medical-Analysis) page it stands for a blood sample of the character. Giving a character a new QR identifier makes the old card stop working.
 
 See: [Players and Characters](Management-Players-and-Characters#new-qr-identifier)
 

@@ -26,7 +26,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Datapads](Web-Datapads) | Players | Open a datapad by scanning its card or typing its access code, read its files and save copies |
 | [Identify item](Web-Identify-Item) | Players | Scan the card of an item to see what it is |
 | [Identify substance](Web-Identify-Substance) | Players | Scan the card of an ingredient, a medicine, a toxin or a drug to see what it is, with the right skill |
-| [Medical analysis](Web-Medical-Analysis) | Players | Type the code of a sample to see which condition it shows, with the right skill |
+| [Medical analysis](Web-Medical-Analysis) | Players | Scan a character card or a sample, or type the code of a sample, to see its conditions, with the right skill |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 
 A device with only one network skips network selection.

@@ -2,21 +2,39 @@
 
 # Analisi medica
 
-Scopri quale [condizione](Glossario#condizione) mostra un campione digitando il [codice campione](Glossario#codice-campione) che c'è sopra. Apri la pagina con il pulsante **Analisi medica** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
+Scopri quali [condizioni](Glossario#condizione) ha un personaggio scansionando il suo cartellino, che vale come campione di sangue. Oppure scansiona o digita il [codice campione](Glossario#codice-campione) su un oggetto di scena, per vedere quale condizione mostra. Apri la pagina con il pulsante **Analisi medica** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 ## Chi la può usare
 
 Il pulsante c'è solo per i personaggi con un'abilità che ha l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) **Consente analisi medica**. Quando un game master ha aperto **Analisi medica** [a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti), ogni personaggio la può usare.
 
-## Analizzare un campione
-
 ![La pagina Analisi medica](images/it/web-medical-analysis-1-start.png)
+
+## Scansionare il cartellino di un personaggio o un campione
+
+1. Fai clic su **Scansiona campione** e consenti l'uso della fotocamera.
+2. Tieni il codice QR del cartellino del personaggio davanti alla fotocamera. Funziona anche un codice campione stampato come codice QR.
+
+Il personaggio può essere chiunque, anche uno ritirato o morto. Chiedi al giocatore il cartellino del personaggio, non la tessera di accesso alla rete.
+
+![Lo scanner](images/it/web-medical-analysis-8-scanner.png)
+
+Senza fotocamera ci sono altri due modi:
+
+- Scegli un'immagine del codice QR in **Decodifica un codice QR da un'immagine presente sul dispositivo**.
+- Con un lettore che funziona come una tastiera, fai clic sul campo **Codice dal lettore**, scansiona il cartellino e fai clic su **Usa il codice**.
+
+Il cartellino di un personaggio non ha un codice da digitare.
+
+## Digitare un codice campione
 
 1. Fai clic su **Digita codice campione**.
 2. Digita il **Codice campione** scritto sull'oggetto di scena, per esempio `XK42` su una fiala. Un codice ha da 3 a 16 lettere e cifre. Maiuscole e minuscole non contano.
 3. Fai clic su **Analizza**.
 
 ![Digitare un codice campione](images/it/web-medical-analysis-2-type-code.png)
+
+## Aspettare il risultato
 
 L'analisi richiede del tempo: 30 secondi, se i game master non hanno scelto un altro [tempo di attesa](Gestione-Impostazioni-di-gioco). Resta sulla pagina: se la lasci, l'analisi si interrompe. Fai clic su **Interrompi analisi** per rinunciare.
 
@@ -28,7 +46,19 @@ Finita l'attesa, la pagina mostra il **Nome** e la **Descrizione** della condizi
 
 ![La condizione mostrata da un campione](images/it/web-medical-analysis-4-condition.png)
 
-Quando nessuna condizione ha quel codice, il risultato è **Campione non riconosciuto.**
+Per il cartellino di un personaggio, mostra tutte le condizioni che il personaggio aveva all'inizio dell'analisi. Non mostra mai di chi è il cartellino.
+
+![Le condizioni di un personaggio](images/it/web-medical-analysis-9-character.png)
+
+Un personaggio senza condizioni dà **Il soggetto è sano.**
+
+![Un personaggio sano](images/it/web-medical-analysis-10-healthy.png)
+
+Qualsiasi altro codice QR dà **Questo non è un campione di sangue.**, per esempio quello del cartellino di un oggetto, o quello di un cartellino di personaggio sostituito.
+
+![Un codice che non è un campione di sangue](images/it/web-medical-analysis-11-not-blood-sample.png)
+
+Quando nessuna condizione ha quel codice campione, il risultato è **Campione non riconosciuto.**
 
 ![Un campione non riconosciuto](images/it/web-medical-analysis-5-not-recognized.png)
 

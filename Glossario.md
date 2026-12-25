@@ -177,7 +177,7 @@ Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
 
 ### Identificativo QR
 
-Il codice stampato come codice QR sul cartellino di un personaggio, usato per trovare il personaggio. Dare a un personaggio un nuovo identificativo QR fa smettere di funzionare il vecchio cartellino.
+Il codice stampato come codice QR sul cartellino di un personaggio, usato per trovare il personaggio. Nella pagina [Analisi medica](Web-Analisi-medica) vale come campione di sangue del personaggio. Dare a un personaggio un nuovo identificativo QR fa smettere di funzionare il vecchio cartellino.
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#nuovo-identificativo-qr)
 

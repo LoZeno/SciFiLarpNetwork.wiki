@@ -46,7 +46,7 @@ Fare clic su **Chiudi** alla fine.
 
 ## Dare dei codici campione a una condizione
 
-Un **codice campione** è un codice breve da scrivere su un oggetto di scena, come `XK42` su una fiala. Un giocatore che lo digita nella pagina [Analisi medica](Web-Analisi-medica) dell'app web scopre il nome e la descrizione della condizione.
+Un **codice campione** è un codice breve da scrivere su un oggetto di scena, come `XK42` su una fiala. Un giocatore che lo digita o lo scansiona nella pagina [Analisi medica](Web-Analisi-medica) dell'app web scopre il nome e la descrizione della condizione.
 
 1. Nella finestra **Catalogo delle condizioni**, fare clic su **Nuova condizione**, oppure selezionare una condizione e fare clic su **Modifica**.
 2. Sotto **Codici campione**, scrivere un codice da 3 a 16 lettere e cifre e fare clic su **Aggiungi codice**. Maiuscole e minuscole non contano: i codici sono sempre mostrati in maiuscolo.
