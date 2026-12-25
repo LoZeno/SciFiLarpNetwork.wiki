@@ -4,7 +4,7 @@
 
 Le regole del gioco che si possono cambiare durante un evento: quanto aspettano i giocatori per un risultato, se un tentativo fallito consuma i cartellini scansionati e quali funzioni non richiedono un'abilità.
 
-Le funzioni regolate da queste impostazioni sono ancora in costruzione. I valori si possono già impostare: ognuno inizia a contare quando la sua funzione è pronta.
+Il laboratorio di chimica medica e il banco tecnico sono ancora in costruzione. I loro valori si possono già impostare: iniziano a contare quando la funzione è pronta.
 
 La schermata si apre con **Impostazioni di gioco** nell'elenco di navigazione. I [lettori](Glossario#lettore) vedono tutti i valori ma non possono cambiare nulla.
 
@@ -38,7 +38,7 @@ Una modifica vale solo per i tentativi iniziati dopo. Chi sta già aspettando ma
 Un interruttore per ogni banco di lavoro: **Laboratorio di chimica medica**, **Laboratorio biochimico** e **Banco tecnico**. Sono tutti disattivi all'inizio.
 
 - **Disattivo:** dopo un tentativo fallito i giocatori conservano i cartellini scansionati.
-- **Attivo:** un tentativo fallito consuma tutti i cartellini scansionati, come un successo.
+- **Attivo:** un tentativo fallito consuma tutti i cartellini scansionati, come un successo. Un tentativo che fallisce solo perché il livello del personaggio è troppo basso non consuma nulla.
 
 Una modifica vale solo per i tentativi iniziati dopo.
 
@@ -52,7 +52,7 @@ Un interruttore per ognuna delle funzioni qui sotto. Sono tutti disattivi all'in
 | **Identificazione delle tossine** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione delle tossine |
 | **Analisi medica** (vedi [Analisi medica](Web-Analisi-medica)) | Consente analisi medica |
 | **Laboratorio di chimica medica** | Accesso al laboratorio di chimica medica |
-| **Laboratorio biochimico** | Accesso al laboratorio biochimico |
+| **Laboratorio biochimico** (vedi [Laboratorio biochimico](Web-Laboratorio-biochimico)) | Accesso al laboratorio biochimico |
 | **Banco tecnico** | Accesso al banco tecnico |
 
 Un'abilità con l'indicatore **Migliora…** corrispondente alza comunque il livello del personaggio. Una modifica vale subito.

@@ -2,7 +2,7 @@
 
 # Sostanze
 
-Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR e il proprio codice da digitare. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco.
+Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR e il proprio codice da digitare. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco, come il [Laboratorio biochimico](Web-Laboratorio-biochimico).
 
 La schermata funziona come quella degli [Oggetti](Gestione-Oggetti). Questa pagina spiega le differenze; per stampare, ristampare e disattivare le copie, vedi la pagina degli Oggetti.
 
@@ -35,7 +35,7 @@ Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia t
 | **Nuova sostanza** / **Modifica** / **Clona** / **Archivia** | Come per gli [oggetti](Gestione-Oggetti#i-controlli). |
 | **Copie di ogni sostanza**, **Anteprima cartellini**, **Stampa cartellini** | Stampano i cartellini delle sostanze selezionate (vedi [Stampare i cartellini delle sostanze](#stampare-i-cartellini-delle-sostanze)). |
 | **Dettagli** (a destra) | La sostanza selezionata: tipo, ruolo, rarità, modo d'uso, efficacia, costo, scadenza, descrizione, effetto e immagine. |
-| **Ricetta** | Gli ingredienti necessari, con la loro quantità, e i pulsanti **Aggiungi ingrediente**, **Cambia quantità** e **Rimuovi ingrediente**. Solo per medicinali, tossine e droghe. |
+| **Ricetta** | Il [livello ricetta](#livello-ricetta), gli ingredienti necessari con la loro quantità, e i pulsanti **Aggiungi ingrediente**, **Cambia quantità** e **Rimuovi ingrediente**. Solo per medicinali, tossine e droghe. |
 | **Stampe** e **Copie** | Le copie stampate, come per gli [oggetti](Gestione-Oggetti#disattivare-una-copia). |
 
 ![Ricetta, stampe e copie di una sostanza](images/it/substances-2-details-bottom.png)
@@ -73,6 +73,7 @@ Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia t
       ![La finestra Aggiungi ingrediente](images/it/substances-7-add-ingredient.png)
 
    3. Fare clic su **Salva**. Ripetere per ogni ingrediente.
+   4. Scrivere il **Livello ricetta**, sopra la descrizione, se il gioco usa i livelli (vedi [Livello ricetta](#livello-ricetta)).
 
    ![La ricetta di una nuova sostanza](images/it/substances-6-new-bottom.png)
 
@@ -83,6 +84,12 @@ Regole per le ricette:
 - In una ricetta possono esserci solo ingredienti, fino a 20 diversi.
 - Se un ingrediente è già nella ricetta, cambiarne la quantità invece di aggiungerlo di nuovo.
 - Due sostanze non possono avere esattamente la stessa ricetta. Le ricette vuote sono ammesse.
+
+## Livello ricetta
+
+Un medicinale, una tossina o una droga con una ricetta ha un **Livello ricetta**, un numero intero da 0 a 99. È il livello che serve a un personaggio per crearlo al banco di lavoro. Il livello del personaggio è il numero delle sue abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) giusto, per esempio **Migliora la biochimica** per tossine e droghe. Lasciare il livello a 0 se il gioco non usa i livelli: così ogni personaggio che può usare il banco di lavoro può crearlo.
+
+Fare clic su **Modifica** per cambiare il livello. La casella c'è solo quando c'è una ricetta, e una ricetta senza ingredienti torna al livello 0. **Clona** copia il livello.
 
 ## Modificare una sostanza
 

@@ -289,6 +289,12 @@ A player character: a [character](#character) played by a participant. A PC alwa
 
 See: [Players and Characters](Management-Players-and-Characters#pc-or-npc)
 
+### Pickup code
+
+A code of 6 letters and digits that a character gets for each product it makes at a [workbench](#workbench). The player shows it to a game master to collect the card. It stops working when the product is handed over or cancelled.
+
+See: [My products](Web-My-Products) in the web app · [Workbench products](Management-Workbench-Products) in the Management app
+
 ### Player
 
 A real person who takes part in your game. One player can have many characters.
@@ -330,6 +336,12 @@ See: [Management app](Management-App#administrators-and-readers) · [Administrat
 The ingredients, with their quantities, that make a medicine, a toxin or a drug.
 
 See: [Substances](Management-Substances#create-a-substance)
+
+### Recipe level
+
+The level a character needs to make something at a [workbench](#workbench), from 0 to 99. The character's level is the number of its skills with the matching **Improves** [game flag](#game-flag).
+
+See: [Substances](Management-Substances#recipe-level) · [Items](Management-Items#recipe-level)
 
 ### Registration code
 
@@ -408,3 +420,9 @@ See: [Species and character types](Management-Species-and-Character-Types#how-th
 The look of a network: one of seven, Blue, Red, Green, Yellow, Amber, Grey or Purple. Each theme has its own colours and a background picture with an emblem. Players see the theme's picture when the network has no background image of its own.
 
 See: [Networks](Management-Networks#the-themes)
+
+### Workbench
+
+A page of the web app where characters make things from scanned cards. The [Biochemistry lab](Web-Biochemistry-Lab) makes toxins and drugs from ingredients. Each finished product waits for its card, with a [pickup code](#pickup-code).
+
+See: [Biochemistry lab](Web-Biochemistry-Lab) · [Workbench products](Management-Workbench-Products) · [Game settings](Management-Game-Settings)

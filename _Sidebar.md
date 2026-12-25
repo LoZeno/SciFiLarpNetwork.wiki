@@ -19,6 +19,7 @@
 - [Media library](Management-Media-Library)
 - [Items](Management-Items)
 - [Substances](Management-Substances)
+- [Workbench products](Management-Workbench-Products)
 - [Datapads](Management-Datapads)
 - [Conditions](Management-Conditions)
 - [Card templates](Management-Card-Templates)
@@ -40,6 +41,8 @@
 - [Identify item](Web-Identify-Item)
 - [Identify substance](Web-Identify-Substance)
 - [Medical analysis](Web-Medical-Analysis)
+- [Biochemistry lab](Web-Biochemistry-Lab)
+- [My products](Web-My-Products)
 - [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
@@ -63,6 +66,7 @@
 - [Libreria multimediale](Gestione-Libreria-multimediale)
 - [Oggetti](Gestione-Oggetti)
 - [Sostanze](Gestione-Sostanze)
+- [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro)
 - [Datapad](Gestione-Datapad)
 - [Condizioni](Gestione-Condizioni)
 - [Modelli dei cartellini](Gestione-Modelli-dei-cartellini)
@@ -84,6 +88,8 @@
 - [Identifica oggetto](Web-Identifica-oggetto)
 - [Identifica sostanza](Web-Identifica-sostanza)
 - [Analisi medica](Web-Analisi-medica)
+- [Laboratorio biochimico](Web-Laboratorio-biochimico)
+- [I miei prodotti](Web-I-miei-prodotti)
 - [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**

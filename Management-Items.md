@@ -39,7 +39,7 @@ The selected item: name, type, rarity, cost, charges, expiry, description, effec
 
 | Control | What it does |
 | --- | --- |
-| **Components** | The items this item is made of, with their quantity. |
+| **Components** | The items this item is made of, with their quantity, and the [recipe level](#recipe-level). |
 | **Add component** / **Change quantity** / **Remove component** | Change the components (see [Components](#components)). |
 | **Prints** | Every time the item was printed: when, by whom, how many copies and how many are still active. |
 | **Reprint whole print** | Prints all the copies of the selected print again, with the same QR codes and codes to type. |
@@ -125,6 +125,12 @@ Rules:
 - An item cannot contain itself, not even through its components.
 - If a component is already in the list, change its quantity instead of adding it again.
 - Two items cannot have exactly the same components and quantities.
+
+## Recipe level
+
+An item with components has a **Recipe level**, a whole number from 0 to 99. It is the level a character needs at the workbench to make it. The character's level is the number of its skills with the [game flag](Management-Talents-and-Skills#game-flags) **Improves Item Creation**. Leave the level at 0 if your game does not use levels: then every character who can use the workbench can make it.
+
+Click **Edit** to change the level. The box is there only when the item has components, and an item without components goes back to level 0. **Clone** copies the level.
 
 ## Print item cards
 

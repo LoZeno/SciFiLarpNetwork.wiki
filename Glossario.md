@@ -64,6 +64,12 @@ Un'[attitudine](#attitudine) che un personaggio riceve gratis dal suo [tipo di p
 
 Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-si-mantengono-le-voci-di-base) · [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#attitudini-e-abilità-di-un-personaggio)
 
+### Banco di lavoro
+
+Una pagina dell'app web dove i personaggi creano cose dai cartellini scansionati. Il [Laboratorio biochimico](Web-Laboratorio-biochimico) crea tossine e droghe dagli ingredienti. Ogni prodotto finito aspetta il suo cartellino, con un [codice di ritiro](#codice-di-ritiro).
+
+Vedi: [Laboratorio biochimico](Web-Laboratorio-biochimico) · [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro) · [Impostazioni di gioco](Gestione-Impostazioni-di-gioco)
+
 ### Cartella
 
 Un gruppo con un nome di file e altre cartelle in un datapad o in un [Archivio](#archivio), mostrato ad albero.
@@ -96,6 +102,12 @@ Vedi: [Datapad](Gestione-Datapad#creare-un-datapad) · [Aprire un datapad](Web-D
 Un codice di 8 caratteri, come `ABCD-EFGH`, che un [amministratore](#amministratore) genera nell'app di gestione per registrare un [dispositivo](#dispositivo) con le [reti](#rete) scelte. Funziona una sola volta, dura 10 minuti, e viene mostrato solo quando è generato.
 
 Vedi: [Dispositivi registrati](Gestione-Dispositivi-registrati#registrare-un-nuovo-dispositivo) · [Registrazione del dispositivo](Web-Registrazione-del-dispositivo)
+
+### Codice di ritiro
+
+Un codice di 6 lettere e cifre che un personaggio riceve per ogni prodotto creato a un [banco di lavoro](#banco-di-lavoro). Il giocatore lo mostra a un game master per ritirare il cartellino. Smette di funzionare quando il prodotto è consegnato o annullato.
+
+Vedi: [I miei prodotti](Web-I-miei-prodotti) nell'app web · [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro) nell'app di gestione
 
 ### Componente
 
@@ -246,6 +258,12 @@ Vedi: [Stampe eventi](Gestione-Stampe-eventi#preparare-la-lista-di-stampa)
 Il livello di protezione di una cartella o di un file di un datapad. Un livello più alto di quello di ciò che lo contiene richiede un [hack a parte](#hack-a-parte).
 
 Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
+
+### Livello ricetta
+
+Il livello che serve a un personaggio per creare qualcosa a un [banco di lavoro](#banco-di-lavoro), da 0 a 99. Il livello del personaggio è il numero delle sue abilità con l'[indicatore di gioco](#indicatore-di-gioco) **Migliora…** corrispondente.
+
+Vedi: [Sostanze](Gestione-Sostanze#livello-ricetta) · [Oggetti](Gestione-Oggetti#livello-ricetta)
 
 ### Messaggio
 

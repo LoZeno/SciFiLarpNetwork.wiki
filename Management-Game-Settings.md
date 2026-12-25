@@ -4,7 +4,7 @@
 
 The rules of the game that you can change while an event is running: how long players wait for a result, whether a failed attempt uses up the scanned cards, and which features need no skill.
 
-The features these settings control are still being built. You can already set the values: each one starts to count when its feature is ready.
+The medical chemistry lab and the technical workbench are still being built. You can already set their values: they start to count when the feature is ready.
 
 Open the screen with **Game settings** in the navigation list. [Readers](Glossary#reader) see every value but cannot change anything.
 
@@ -38,7 +38,7 @@ A change applies only to attempts started afterwards. Players already waiting ke
 One switch for each workbench: **Medical chemistry lab**, **Biochemistry lab** and **Technical workbench**. All are off by default.
 
 - **Off:** players keep the scanned cards after a failed attempt.
-- **On:** a failed attempt uses up every scanned card, as a success does.
+- **On:** a failed attempt uses up every scanned card, as a success does. An attempt that fails only because the character's level is too low uses up nothing.
 
 A change applies only to attempts started afterwards.
 
@@ -52,7 +52,7 @@ One switch for each feature below. All are off by default. When a switch is on, 
 | **Toxin identification** (see [Identify substance](Web-Identify-Substance)) | Gives Toxin Identification |
 | **Medical analysis** (see [Medical analysis](Web-Medical-Analysis)) | Gives Medical Analysis |
 | **Medical chemistry lab** | Access Medical Chemistry Lab |
-| **Biochemistry lab** | Access Biochemistry Lab |
+| **Biochemistry lab** (see [Biochemistry lab](Web-Biochemistry-Lab)) | Access Biochemistry Lab |
 | **Technical workbench** | Access Technical Workbench |
 
 A skill with the matching **Improves** flag still raises the character's level. A change applies at once.
