@@ -47,7 +47,7 @@ Effects and durations are written as text in the **Effect** field: the app does 
    ![The Substance types window](images/en/substances-3-types.png)
 
 2. Click **New substance type**.
-3. Type the **Name** and choose the **Role**. **The role cannot be changed later**: to move substances to another role, create a new type. The name is printed on the back of the card, where everyone can read it. Choose one that does not give away the role.
+3. Type the **Name** and choose the **Role**. **The role cannot be changed later**: to move substances to another role, create a new type. The name is printed inside the card.
 
    ![The New substance type dialog](images/en/substances-4-new-type.png)
 
@@ -62,7 +62,7 @@ Effects and durations are written as text in the **Effect** field: the app does 
 3. Choose the **Type** (its role is shown in brackets) and the **Rarity**.
 4. Choose the **Use mode**: Inert, Contact, Ingestion, Inhalation or Injection.
 5. Type the **Efficacy** (a whole number from 0 to 999) and the **Cost** (0 for no price).
-6. The other fields are optional: **Expires on**, **Description**, **Effect** and **Picture** (not printed on the card). The description is printed on the back of the card, where everyone can read it. Do not give away the name or the effect there.
+6. The other fields are optional: **Expires on**, **Description**, **Effect** and **Picture** (not printed on the card). The description tells what the substance **looks like**, not what it does. It is public: it is printed on the back of the card, and every player sees it when they pick up the card. What the substance does goes in the effect, which is printed inside.
 
    ![The New substance dialog](images/en/substances-5-new.png)
 
@@ -104,11 +104,11 @@ The cards are printed on both sides, cut, folded and stapled [like those of item
 
 | Part of the card | What is printed on it |
 | --- | --- |
-| Front | The QR code only. |
-| Back | The code to type, the use mode, the type and the description. |
-| Inside | The name on the left; the effect, the efficacy and the expiry date on the right. |
+| Front | "Ingredient" or "Substance", the QR code and the use mode. |
+| Back | The code to type and the description. |
+| Inside | The name and the role on the left; the type, the effect, the efficacy and the expiry date on the right. |
 
-The **role** is never printed. The type and the description are on the outside, where everyone can read them, so they must not give away too much: a type called "Poison" tells players what they are holding.
+Medicines, toxins and drugs all say "Substance" on the front, so the outside does not tell players which one they are holding. The **role** and the type are inside.
 
 ![A sample substance card, outside and inside](images/en/substances-11-substance-card.png)
 

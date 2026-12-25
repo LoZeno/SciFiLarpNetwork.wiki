@@ -47,7 +47,7 @@ Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia t
    ![La finestra Tipi di sostanza](images/it/substances-3-types.png)
 
 2. Fare clic su **Nuovo tipo di sostanza**.
-3. Scrivere il **Nome** e scegliere il **Ruolo**. **Il ruolo non si potrà cambiare in seguito**: per spostare delle sostanze in un altro ruolo, creare un nuovo tipo. Il nome è stampato sul retro del cartellino, dove tutti possono leggerlo. Sceglierne uno che non riveli il ruolo.
+3. Scrivere il **Nome** e scegliere il **Ruolo**. **Il ruolo non si potrà cambiare in seguito**: per spostare delle sostanze in un altro ruolo, creare un nuovo tipo. Il nome è stampato all'interno del cartellino.
 
    ![La finestra Nuovo tipo di sostanza](images/it/substances-4-new-type.png)
 
@@ -62,7 +62,7 @@ Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia t
 3. Scegliere il **Tipo** (il suo ruolo è indicato tra parentesi) e la **Rarità**.
 4. Scegliere il **Modo d'uso**: Inerte, Contatto, Ingestione, Inalazione o Iniezione.
 5. Scrivere l'**Efficacia** (un numero intero da 0 a 999) e il **Costo** (0 per nessun prezzo).
-6. Gli altri campi sono facoltativi: **Scade il**, **Descrizione**, **Effetto** e **Immagine** (non stampata sul cartellino). La descrizione è stampata sul retro del cartellino, dove tutti possono leggerla. Non rivelare lì il nome o l'effetto.
+6. Gli altri campi sono facoltativi: **Scade il**, **Descrizione**, **Effetto** e **Immagine** (non stampata sul cartellino). La descrizione dice **che aspetto ha** la sostanza, non che cosa fa. È pubblica: è stampata sul retro del cartellino, e ogni giocatore la vede quando prende in mano il cartellino. Che cosa fa la sostanza va scritto nell'effetto, che è stampato all'interno.
 
    ![La finestra Nuova sostanza](images/it/substances-5-new.png)
 
@@ -104,11 +104,11 @@ I cartellini si stampano su entrambi i lati, si tagliano, si piegano e si chiudo
 
 | Parte del cartellino | Che cosa c'è stampato |
 | --- | --- |
-| Fronte | Solo il codice QR. |
-| Retro | Il codice da digitare, il modo d'uso, il tipo e la descrizione. |
-| Interno | Il nome a sinistra; l'effetto, l'efficacia e la data di scadenza a destra. |
+| Fronte | "Ingrediente" o "Sostanza", il codice QR e il modo d'uso. |
+| Retro | Il codice da digitare e la descrizione. |
+| Interno | Il nome e il ruolo a sinistra; il tipo, l'effetto, l'efficacia e la data di scadenza a destra. |
 
-Il **ruolo** non viene mai stampato. Il tipo e la descrizione sono all'esterno, dove tutti possono leggerli, quindi non devono rivelare troppo: un tipo chiamato "Veleno" dice ai giocatori che cosa hanno in mano.
+Medicinali, tossine e droghe hanno tutti la scritta "Sostanza" sul fronte, quindi l'esterno non dice ai giocatori quale hanno in mano. Il **ruolo** e il tipo sono all'interno.
 
 ![Un esempio di cartellino sostanza, esterno e interno](images/it/substances-11-substance-card.png)
 

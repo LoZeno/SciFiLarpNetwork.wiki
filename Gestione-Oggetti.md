@@ -74,8 +74,8 @@ Le **rarità** funzionano allo stesso modo, con **Nuova rarità**. Hanno anche u
 4. Scrivere il **Costo** (un numero intero, 0 per gli oggetti senza prezzo). Gli altri campi sono facoltativi:
    - **Cariche**: quante volte si può usare, da 1 a 999.
    - **Scade il**: la data di scadenza.
-   - **Descrizione**: stampata sul retro del cartellino, dove tutti possono leggerla. Non rivelare qui il nome o l'effetto.
-   - **Effetto**: stampato all'interno del cartellino.
+   - **Descrizione**: **che aspetto ha** l'oggetto, non che cosa fa. È pubblica: è stampata sul retro del cartellino, e ogni giocatore la vede quando prende in mano il cartellino.
+   - **Effetto**: che cosa fa l'oggetto. È stampato all'interno del cartellino.
    - **Immagine**: fare clic su **Scegli immagine…** per aggiungere un'immagine PNG, JPEG o WebP fino a 2 MB. **Rimuovi immagine** la toglie. L'immagine non viene stampata sul cartellino.
 
    ![La finestra Nuovo oggetto](images/it/items-5-new-item.png)
@@ -142,9 +142,9 @@ Una stampa può creare fino a 200 cartellini. Ogni foglio A4 ha quattro cartelli
 
 | Parte del cartellino | Che cosa c'è stampato |
 | --- | --- |
-| Fronte | Solo il codice QR. |
-| Retro | Il codice da digitare, il tipo e la descrizione. |
-| Interno | Il nome a sinistra; l'effetto, le cariche e la data di scadenza a destra. |
+| Fronte | Il tipo e il codice QR. |
+| Retro | Il codice da digitare, la descrizione e le cariche. |
+| Interno | Il nome a sinistra; l'effetto e la data di scadenza a destra. |
 
 ![Un esempio di cartellino di un oggetto, esterno e interno](images/it/items-12-card-sample.png)
 

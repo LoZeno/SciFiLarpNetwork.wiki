@@ -74,8 +74,8 @@ Every item has a **type** (for example Weapon, Tool, Component) and a **rarity**
 4. Type the **Cost** (a whole number, 0 for items with no price). The other fields are optional:
    - **Charges**: how many times it can be used, from 1 to 999.
    - **Expires on**: the expiry date.
-   - **Description**: printed on the back of the card, where everyone can read it. Do not give away the name or the effect here.
-   - **Effect**: printed inside the card.
+   - **Description**: what the item **looks like**, not what it does. It is public: it is printed on the back of the card, and every player sees it when they pick up the card.
+   - **Effect**: what the item does. It is printed inside the card.
    - **Picture**: click **Choose image…** to add a PNG, JPEG or WebP picture up to 2 MB. **Remove image** takes it away. The picture is not printed on the card.
 
    ![The New item dialog](images/en/items-5-new-item.png)
@@ -142,9 +142,9 @@ A print can make up to 200 cards. Each A4 sheet has four cards.
 
 | Part of the card | What is printed on it |
 | --- | --- |
-| Front | The QR code only. |
-| Back | The code to type, the type and the description. |
-| Inside | The name on the left; the effect, the charges and the expiry date on the right. |
+| Front | The type and the QR code. |
+| Back | The code to type, the description and the charges. |
+| Inside | The name on the left; the effect and the expiry date on the right. |
 
 ![A sample item card, outside and inside](images/en/items-12-card-sample.png)
 
