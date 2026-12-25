@@ -47,7 +47,7 @@ Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia t
    ![La finestra Tipi di sostanza](images/it/substances-3-types.png)
 
 2. Fare clic su **Nuovo tipo di sostanza**.
-3. Scrivere il **Nome** e scegliere il **Ruolo**. **Il ruolo non si potrà cambiare in seguito**: per spostare delle sostanze in un altro ruolo, creare un nuovo tipo.
+3. Scrivere il **Nome** e scegliere il **Ruolo**. **Il ruolo non si potrà cambiare in seguito**: per spostare delle sostanze in un altro ruolo, creare un nuovo tipo. Il nome è stampato sul retro del cartellino, dove tutti possono leggerlo. Sceglierne uno che non riveli il ruolo.
 
    ![La finestra Nuovo tipo di sostanza](images/it/substances-4-new-type.png)
 
@@ -62,7 +62,7 @@ Effetti e durate si scrivono come testo nel campo **Effetto**: l'app non avvia t
 3. Scegliere il **Tipo** (il suo ruolo è indicato tra parentesi) e la **Rarità**.
 4. Scegliere il **Modo d'uso**: Inerte, Contatto, Ingestione, Inalazione o Iniezione.
 5. Scrivere l'**Efficacia** (un numero intero da 0 a 999) e il **Costo** (0 per nessun prezzo).
-6. Gli altri campi sono facoltativi: **Scade il**, **Descrizione**, **Effetto** e **Immagine** (non stampata sul cartellino).
+6. Gli altri campi sono facoltativi: **Scade il**, **Descrizione**, **Effetto** e **Immagine** (non stampata sul cartellino). La descrizione è stampata sul retro del cartellino, dove tutti possono leggerla. Non rivelare lì il nome o l'effetto.
 
    ![La finestra Nuova sostanza](images/it/substances-5-new.png)
 
