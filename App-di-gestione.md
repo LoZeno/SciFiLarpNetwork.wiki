@@ -34,6 +34,7 @@ Molte schermate aprono **finestre di dialogo** (piccole finestre) per creare o m
 | [Notizie](Gestione-Notizie) | Le notizie mostrate su ogni rete |
 | [Oggetti](Gestione-Oggetti) | Oggetti di gioco, i loro componenti e i cartellini stampati |
 | [Sostanze](Gestione-Sostanze) | Ingredienti, medicinali, tossine e droghe, con ricette e cartellini |
+| [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro) | Che cosa hanno creato i personaggi ai banchi di lavoro: stampare i cartellini e consegnarli |
 | [Datapad](Gestione-Datapad) | Datapad di gioco con cartelle, file e cartellini stampati |
 | [Condizioni](Gestione-Condizioni) | Malattie, impianti e altre condizioni che un personaggio può avere |
 | [Modelli dei cartellini](Gestione-Modelli-dei-cartellini) | L'aspetto di ogni cartellino stampato |
@@ -58,6 +59,7 @@ Alcuni dati hanno bisogno di altri dati prima. Per esempio, un personaggio può 
 11. Se si vuole una grafica propria per i cartellini, cambiarla in [Modelli dei cartellini](Gestione-Modelli-dei-cartellini).
 12. Controllare i tempi di attesa e le funzioni aperte in [Impostazioni di gioco](Gestione-Impostazioni-di-gioco).
 13. Prima dell'evento, stampare tutto da [Stampe eventi](Gestione-Stampe-eventi).
+14. Durante l'evento, stampare e consegnare ciò che i personaggi creano, in [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro).
 
 ## Amministratori e lettori
 

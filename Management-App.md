@@ -34,6 +34,7 @@ Many screens open **dialogs** (small windows) to create or edit something. A dia
 | [News](Management-News) | News stories shown on each network |
 | [Items](Management-Items) | Game objects, their components and their printed cards |
 | [Substances](Management-Substances) | Ingredients, medicines, toxins and drugs, with recipes and cards |
+| [Workbench products](Management-Workbench-Products) | What the characters made at the workbenches: print the cards and hand them over |
 | [Datapads](Management-Datapads) | In-game datapads with folders, files and printed cards |
 | [Conditions](Management-Conditions) | Diseases, implants and other conditions a character can have |
 | [Card templates](Management-Card-Templates) | The look of every printed card |
@@ -58,6 +59,7 @@ Some data needs other data first. For example, a character can only buy a skill 
 11. If you want your own card design, change it in [Card templates](Management-Card-Templates).
 12. Check the wait times and the open features in [Game settings](Management-Game-Settings).
 13. Before the event, print everything from [Event printing](Management-Event-Printing).
+14. During the event, print and hand over what the characters make, in [Workbench products](Management-Workbench-Products).
 
 ## Administrators and readers
 
