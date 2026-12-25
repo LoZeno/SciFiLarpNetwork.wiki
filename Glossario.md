@@ -345,7 +345,7 @@ Vedi: [Sostanze](Gestione-Sostanze#creare-una-sostanza)
 
 ### Ruolo della sostanza
 
-Uno dei quattro tipi fissi di sostanza: ingrediente, medicinale, tossina o droga. Il ruolo viene dal [tipo di sostanza](#tipo-di-sostanza) e decide se la sostanza ha una ricetta e su quale cartellino si stampa.
+Uno dei quattro tipi fissi di sostanza: ingrediente, medicinale, tossina o droga. Il ruolo viene dal [tipo di sostanza](#tipo-di-sostanza) e decide se la sostanza ha una ricetta, su quale cartellino si stampa e quali personaggi la possono [identificare](Web-Identifica-sostanza#chi-la-può-usare).
 
 Vedi: [Sostanze](Gestione-Sostanze#ruoli)
 

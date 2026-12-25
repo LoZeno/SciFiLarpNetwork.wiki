@@ -28,7 +28,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**Storage**](Web-Storage) | The character's personal files | Every character |
 | [**Datapads**](Web-Datapads) | Opens a datapad by scanning its card or typing its access code | Every character |
 | [**Identify item**](Web-Identify-Item) | Shows what an item is by scanning its card | Every character |
-| [**Identify substance**](Web-Identify-Substance) | Shows what an ingredient or a medicine is by scanning its card | Characters with a skill that has **Gives Chemical Identification** |
+| [**Identify substance**](Web-Identify-Substance) | Shows what an ingredient, a medicine, a toxin or a drug is by scanning its card | Characters with a skill that has **Gives Chemical Identification** or **Gives Toxin Identification** |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 

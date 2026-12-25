@@ -49,7 +49,7 @@ One switch for each feature below. All are off by default. When a switch is on, 
 | Feature | Game flag no longer needed |
 | --- | --- |
 | **Substance identification** (see [Identify substance](Web-Identify-Substance)) | Gives Chemical Identification |
-| **Toxin identification** | Gives Toxin Identification |
+| **Toxin identification** (see [Identify substance](Web-Identify-Substance)) | Gives Toxin Identification |
 | **Medical analysis** | Gives Medical Analysis |
 | **Medical chemistry lab** | Access Medical Chemistry Lab |
 | **Biochemistry lab** | Access Biochemistry Lab |

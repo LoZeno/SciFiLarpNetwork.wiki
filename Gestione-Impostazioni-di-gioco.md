@@ -49,7 +49,7 @@ Un interruttore per ognuna delle funzioni qui sotto. Sono tutti disattivi all'in
 | Funzione | Indicatore di gioco non più richiesto |
 | --- | --- |
 | **Identificazione delle sostanze** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione chimica |
-| **Identificazione delle tossine** | Consente l'identificazione delle tossine |
+| **Identificazione delle tossine** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione delle tossine |
 | **Analisi medica** | Consente analisi medica |
 | **Laboratorio di chimica medica** | Accesso al laboratorio di chimica medica |
 | **Laboratorio biochimico** | Accesso al laboratorio biochimico |

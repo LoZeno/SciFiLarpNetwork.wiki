@@ -2,11 +2,20 @@
 
 # Identifica sostanza
 
-Scopri che cos'è un [ingrediente](Glossario#ingrediente) o un medicinale scansionando il suo cartellino o digitando il codice che c'è sopra. Apri la pagina con il pulsante **Identifica sostanza** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
+Scopri che cos'è un [ingrediente](Glossario#ingrediente), un medicinale, una tossina o una droga scansionando il suo cartellino o digitando il codice che c'è sopra. Apri la pagina con il pulsante **Identifica sostanza** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 ## Chi la può usare
 
-Il pulsante c'è solo per i personaggi con un'abilità che ha l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) **Consente l'identificazione chimica**. Quando un game master ha aperto **Identificazione delle sostanze** [a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti), la hanno tutti i personaggi.
+Il pulsante c'è solo per i personaggi con un'abilità che ha uno di due [indicatori di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco). L'indicatore decide anche quali sostanze il personaggio può identificare:
+
+| Indicatore di gioco | Che cosa può identificare il personaggio |
+| --- | --- |
+| **Consente l'identificazione chimica** | Ingredienti e medicinali |
+| **Consente l'identificazione delle tossine** | Ingredienti, tossine e droghe |
+
+Un personaggio con entrambi gli indicatori può identificare ogni sostanza.
+
+Quando un game master ha aperto **Identificazione delle sostanze** o **Identificazione delle tossine** [a tutti](Gestione-Impostazioni-di-gioco#aperto-a-tutti), è come se ogni personaggio avesse quell'indicatore.
 
 ## Scansionare il cartellino di una sostanza
 
@@ -42,7 +51,7 @@ La sostanza si apre in un pannello sopra la pagina. Fai clic su **Chiudi** per t
 | Titolo | Il nome della sostanza. |
 | Immagine | L'immagine della sostanza, se ne ha una. |
 | **Tipo** | Che genere di sostanza è. |
-| **Ruolo** | **Ingrediente** o **Medicinale**. |
+| **Ruolo** | **Ingrediente**, **Medicinale**, **Tossina** o **Droga**. |
 | **Descrizione** | Com'è fatta o che cos'è la sostanza. |
 | **Effetto** | Che cosa fa la sostanza nel gioco. |
 | **Modo d'uso** | Come si assume la sostanza, per esempio **Iniezione**. |
@@ -51,6 +60,10 @@ La sostanza si apre in un pannello sopra la pagina. Fai clic su **Chiudi** per t
 | **Chiudi** | Chiude il pannello, per poter identificare un altro cartellino. |
 
 Una parte che la sostanza non ha non viene mostrata. La ricetta, il costo, la rarità e le copie stampate non vengono mai mostrati ai giocatori.
+
+Una tossina o una droga mostra le stesse parti:
+
+![Una tossina identificata](images/it/web-identify-substance-8-toxin.png)
 
 Su un telefono la pagina si presenta così:
 
@@ -68,7 +81,7 @@ Quando gli organizzatori hanno [disattivato il cartellino](Gestione-Sostanze#dis
 
 | Messaggio | Che cosa significa |
 | --- | --- |
-| **Non puoi identificare questa sostanza.** | Il cartellino è di una tossina o di una droga. Questa pagina legge solo ingredienti e medicinali. |
+| **Non puoi identificare questa sostanza.** | Il personaggio non ha l'abilità per questo genere di sostanza, per esempio una tossina senza **Consente l'identificazione delle tossine**. Vedi [Chi la può usare](#chi-la-può-usare). |
 | **Questa non è una sostanza.** | Il cartellino è di qualcos'altro, come un oggetto, un datapad o un personaggio. |
 | **Questo codice non è riconosciuto.** | Nessun cartellino del gioco ha questo codice. Anche una [tessera di accesso alla rete](Glossario#tessera-di-accesso-alla-rete) dà questo messaggio. |
 
@@ -78,5 +91,6 @@ Fai clic su **Scansiona cartellino della sostanza** o su **Digita codice** per r
 
 - Identificare una sostanza non consuma niente: il cartellino si può ancora usare.
 - I cartellini di una sostanza archiviata si possono ancora identificare.
+- Le sostanze sono inventate per il gioco. Niente in questa pagina è un vero consiglio medico.
 - Se l'immagine non si può caricare, la pagina mostra il resto della sostanza senza di essa.
 - Gli organizzatori scrivono le sostanze nell'app di gestione: vedi [Sostanze](Gestione-Sostanze).

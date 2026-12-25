@@ -28,7 +28,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | [**Archivio**](Web-Archivio) | I file personali del personaggio | Tutti i personaggi |
 | [**Datapad**](Web-Datapad) | Apre un datapad scansionando il suo cartellino o digitando il suo codice di accesso | Tutti i personaggi |
 | [**Identifica oggetto**](Web-Identifica-oggetto) | Mostra che cos'è un oggetto scansionando il suo cartellino | Tutti i personaggi |
-| [**Identifica sostanza**](Web-Identifica-sostanza) | Mostra che cos'è un ingrediente o un medicinale scansionando il suo cartellino | I personaggi con un'abilità che ha **Consente l'identificazione chimica** |
+| [**Identifica sostanza**](Web-Identifica-sostanza) | Mostra che cos'è un ingrediente, un medicinale, una tossina o una droga scansionando il suo cartellino | I personaggi con un'abilità che ha **Consente l'identificazione chimica** o **Consente l'identificazione delle tossine** |
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**
 

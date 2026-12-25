@@ -375,7 +375,7 @@ See: [Identify substance](Web-Identify-Substance) in the web app · [Substances]
 
 ### Substance role
 
-One of the four fixed kinds of substance: ingredient, medicine, toxin or drug. The role comes from the [substance type](#substance-type), and decides whether the substance has a recipe and which card it is printed on.
+One of the four fixed kinds of substance: ingredient, medicine, toxin or drug. The role comes from the [substance type](#substance-type), and decides whether the substance has a recipe, which card it is printed on and which characters can [identify](Web-Identify-Substance#who-can-use-it) it.
 
 See: [Substances](Management-Substances#roles)
 

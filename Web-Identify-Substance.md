@@ -2,11 +2,20 @@
 
 # Identify substance
 
-Find out what an [ingredient](Glossary#ingredient) or a medicine is by scanning its card or typing the code on it. Open the page with the **Identify substance** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
+Find out what an [ingredient](Glossary#ingredient), a medicine, a toxin or a drug is by scanning its card or typing the code on it. Open the page with the **Identify substance** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 ## Who can use it
 
-The button is there only for characters with a skill that has the [game flag](Management-Talents-and-Skills#game-flags) **Gives Chemical Identification**. When a game master has opened **Substance identification** [to everyone](Management-Game-Settings#open-to-everyone), every character has it.
+The button is there only for characters with a skill that has one of two [game flags](Management-Talents-and-Skills#game-flags). The flag also decides which substances the character can identify:
+
+| Game flag | What the character can identify |
+| --- | --- |
+| **Gives Chemical Identification** | Ingredients and medicines |
+| **Gives Toxin Identification** | Ingredients, toxins and drugs |
+
+A character with both flags can identify every substance.
+
+When a game master has opened **Substance identification** or **Toxin identification** [to everyone](Management-Game-Settings#open-to-everyone), every character counts as having that flag.
 
 ## Scan a substance card
 
@@ -42,7 +51,7 @@ The substance opens in a panel on top of the page. Click **Close** to go back an
 | Title | The name of the substance. |
 | Picture | The picture of the substance, if it has one. |
 | **Type** | What kind of substance it is. |
-| **Role** | **Ingredient** or **Medicine**. |
+| **Role** | **Ingredient**, **Medicine**, **Toxin** or **Drug**. |
 | **Description** | What the substance looks like or is. |
 | **Effect** | What the substance does in the game. |
 | **Use mode** | How the substance is taken, for example **Injection**. |
@@ -51,6 +60,10 @@ The substance opens in a panel on top of the page. Click **Close** to go back an
 | **Close** | Closes the panel, so that you can identify another card. |
 
 A part that the substance does not have is left out. The recipe, the cost, the rarity and the printed copies are never shown to players.
+
+A toxin or a drug shows the same parts:
+
+![An identified toxin](images/en/web-identify-substance-8-toxin.png)
 
 On a phone the page looks like this:
 
@@ -68,7 +81,7 @@ When the organisers have [deactivated the card](Management-Substances#deactivate
 
 | Message | What it means |
 | --- | --- |
-| **You can't identify this substance.** | The card belongs to a toxin or a drug. This page reads only ingredients and medicines. |
+| **You can't identify this substance.** | The character does not have the skill for this kind of substance, for example a toxin without **Gives Toxin Identification**. See [Who can use it](#who-can-use-it). |
 | **This is not a substance.** | The card belongs to something else, such as an item, a datapad or a character. |
 | **This code is not recognized.** | No card of the game has this code. A [network access card](Glossary#network-access-card) gives this message too. |
 
@@ -78,5 +91,6 @@ Click **Scan substance card** or **Type code** to try again.
 
 - Identifying a substance uses nothing up: the card can still be used.
 - Cards of an archived substance can still be identified.
+- The substances are made up for the game. Nothing on this page is real medical advice.
 - If the picture cannot be loaded, the page shows the rest of the substance without it.
 - The organisers write the substances in the Management app: see [Substances](Management-Substances).
