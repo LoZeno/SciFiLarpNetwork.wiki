@@ -39,6 +39,7 @@
 - [Datapads](Web-Datapads)
 - [Identify item](Web-Identify-Item)
 - [Identify substance](Web-Identify-Substance)
+- [Medical analysis](Web-Medical-Analysis)
 - [About](Web-About)
 
 **🇬🇧 [Glossary](Glossary)**
@@ -82,6 +83,7 @@
 - [Datapad](Web-Datapad)
 - [Identifica oggetto](Web-Identifica-oggetto)
 - [Identifica sostanza](Web-Identifica-sostanza)
+- [Analisi medica](Web-Analisi-medica)
 - [Informazioni](Web-Informazioni)
 
 **🇮🇹 [Glossario](Glossario)**

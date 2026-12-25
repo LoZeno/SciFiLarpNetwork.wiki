@@ -26,6 +26,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Datapad](Web-Datapad) | I giocatori | Aprire un datapad scansionando il suo cartellino o digitando il suo codice di accesso, leggerne i file e salvarne copie |
 | [Identifica oggetto](Web-Identifica-oggetto) | I giocatori | Scansionare il cartellino di un oggetto per vedere che cos'è |
 | [Identifica sostanza](Web-Identifica-sostanza) | I giocatori | Scansionare il cartellino di un ingrediente, di un medicinale, di una tossina o di una droga per vedere che cos'è, con l'abilità giusta |
+| [Analisi medica](Web-Analisi-medica) | I giocatori | Digitare il codice di un campione per vedere quale condizione mostra, con l'abilità giusta |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |
 
 Un dispositivo con una sola rete salta la selezione della rete.

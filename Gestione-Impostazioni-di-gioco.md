@@ -50,7 +50,7 @@ Un interruttore per ognuna delle funzioni qui sotto. Sono tutti disattivi all'in
 | --- | --- |
 | **Identificazione delle sostanze** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione chimica |
 | **Identificazione delle tossine** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione delle tossine |
-| **Analisi medica** | Consente analisi medica |
+| **Analisi medica** (vedi [Analisi medica](Web-Analisi-medica)) | Consente analisi medica |
 | **Laboratorio di chimica medica** | Accesso al laboratorio di chimica medica |
 | **Laboratorio biochimico** | Accesso al laboratorio biochimico |
 | **Banco tecnico** | Accesso al banco tecnico |

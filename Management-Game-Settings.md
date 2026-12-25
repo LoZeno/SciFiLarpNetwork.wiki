@@ -50,7 +50,7 @@ One switch for each feature below. All are off by default. When a switch is on, 
 | --- | --- |
 | **Substance identification** (see [Identify substance](Web-Identify-Substance)) | Gives Chemical Identification |
 | **Toxin identification** (see [Identify substance](Web-Identify-Substance)) | Gives Toxin Identification |
-| **Medical analysis** | Gives Medical Analysis |
+| **Medical analysis** (see [Medical analysis](Web-Medical-Analysis)) | Gives Medical Analysis |
 | **Medical chemistry lab** | Access Medical Chemistry Lab |
 | **Biochemistry lab** | Access Biochemistry Lab |
 | **Technical workbench** | Access Technical Workbench |

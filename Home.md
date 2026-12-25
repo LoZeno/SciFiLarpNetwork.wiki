@@ -15,7 +15,7 @@ Installation guides will come when the web app and the installer are ready.
 ## English
 
 - [Management app user guide](Management-App)
-- [Web app user guide](Web-App), including [Messages](Web-Messages), [News](Web-News), [Contacts](Web-Contacts), [Storage](Web-Storage), [Datapads](Web-Datapads), [Identify item](Web-Identify-Item) and [Identify substance](Web-Identify-Substance)
+- [Web app user guide](Web-App), including [Messages](Web-Messages), [News](Web-News), [Contacts](Web-Contacts), [Storage](Web-Storage), [Datapads](Web-Datapads), [Identify item](Web-Identify-Item), [Identify substance](Web-Identify-Substance) and [Medical analysis](Web-Medical-Analysis)
 - [Glossary](Glossary)
 
 ## Italiano
@@ -23,5 +23,5 @@ Installation guides will come when the web app and the installer are ready.
 Sci-Fi LARP Network è una "rete intergalattica" per i giochi di ruolo dal vivo (LARP) di fantascienza. Gli organizzatori la usano per gestire le reti di gioco, i personaggi, i loro messaggi e le notizie, e gli oggetti, le sostanze e i datapad da stampare per ogni evento.
 
 - [Guida all'app di gestione](App-di-gestione)
-- [Guida all'app web](App-web), con [Messaggi](Web-Messaggi), [Notizie](Web-Notizie), [Contatti](Web-Contatti), [Archivio](Web-Archivio), [Datapad](Web-Datapad), [Identifica oggetto](Web-Identifica-oggetto) e [Identifica sostanza](Web-Identifica-sostanza)
+- [Guida all'app web](App-web), con [Messaggi](Web-Messaggi), [Notizie](Web-Notizie), [Contatti](Web-Contatti), [Archivio](Web-Archivio), [Datapad](Web-Datapad), [Identifica oggetto](Web-Identifica-oggetto), [Identifica sostanza](Web-Identifica-sostanza) e [Analisi medica](Web-Analisi-medica)
 - [Glossario](Glossario)

@@ -30,7 +30,7 @@ You need [characters](Management-Players-and-Characters) to assign conditions to
    ![The Condition catalog window](images/en/conditions-5-catalog.png)
 
 2. Click **New condition**.
-3. Type the **Name** (up to 64 characters, unique) and the **Description** (up to 2,000 characters), for example the symptoms and what cures it.
+3. Type the **Name** (up to 64 characters, unique) and the **Description** (up to 2,000 characters), for example the symptoms and what cures it. You can also give it [sample codes](#give-a-condition-sample-codes).
 
    ![The New condition dialog](images/en/conditions-6-new.png)
 
@@ -43,6 +43,19 @@ To change a condition, select it and click **Edit**.
 To hide a condition that is no longer used, select it and click **Archive**, then confirm. Characters that have it keep it, but it can no longer be assigned. Tick **Show archived** and click **Unarchive** to bring it back. Conditions are never deleted.
 
 Click **Close** when you are done.
+
+## Give a condition sample codes
+
+A **sample code** is a short code that you write on a prop, such as `XK42` on a vial. A player who types it on the [Medical analysis](Web-Medical-Analysis) page of the web app learns the name and the description of the condition.
+
+1. In the **Condition catalog** window, click **New condition**, or select a condition and click **Edit**.
+2. Under **Sample codes**, type a code of 3 to 16 letters and digits and click **Add code**. Capital letters do not matter: codes are always shown in capitals.
+3. To take a code away, click **Remove** next to it.
+4. Click **Save**. Nothing changes until you save.
+
+A condition can have several codes, or none. Two conditions cannot have the same code: the window then says which condition already has it, archived ones included. The codes of an archived condition still work.
+
+The catalog shows the **Sample codes** of the selected condition.
 
 ## Assign a condition to a character
 

@@ -29,6 +29,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**Datapads**](Web-Datapads) | Opens a datapad by scanning its card or typing its access code | Every character |
 | [**Identify item**](Web-Identify-Item) | Shows what an item is by scanning its card | Every character |
 | [**Identify substance**](Web-Identify-Substance) | Shows what an ingredient, a medicine, a toxin or a drug is by scanning its card | Characters with a skill that has **Gives Chemical Identification** or **Gives Toxin Identification** |
+| [**Medical analysis**](Web-Medical-Analysis) | Shows which condition a sample has, by its code | Characters with a skill that has **Gives Medical Analysis** |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**
 

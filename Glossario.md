@@ -76,6 +76,12 @@ L'indirizzo di un personaggio su una rete, dove riceve i messaggi su quella rete
 
 Vedi: [Giocatori e personaggi](Gestione-Giocatori-e-personaggi#caselle)
 
+### Codice campione
+
+Un codice breve su un oggetto di scena, come `XK42` su una fiala, da 3 a 16 lettere e cifre. Appartiene a una sola [condizione](#condizione), mostrata dall'analisi medica del codice.
+
+Vedi: [Analisi medica](Web-Analisi-medica) nell'app web · [Condizioni](Gestione-Condizioni#dare-dei-codici-campione-a-una-condizione) nell'app di gestione
+
 ### Codice di accesso
 
 Due tipi di codice hanno questo nome:

@@ -337,6 +337,12 @@ An 8-character code, such as `ABCD-EFGH`, that an [administrator](#administrator
 
 See: [Registered devices](Management-Registered-Devices#register-a-new-device) · [Device registration](Web-Device-Registration)
 
+### Sample code
+
+A short code on a prop, such as `XK42` on a vial, with 3 to 16 letters and digits. It belongs to one [condition](#condition), which a medical analysis of the code shows.
+
+See: [Medical analysis](Web-Medical-Analysis) in the web app · [Conditions](Management-Conditions#give-a-condition-sample-codes) in the Management app
+
 ### Sign-in credentials
 
 A username and password that a [character](#character) creates with its [access code](#access-code), to [sign in](#network-sign-in) without scanning its card. A character has at most one username and password; creating them again replaces the old ones. They work at every event the character is registered for.
