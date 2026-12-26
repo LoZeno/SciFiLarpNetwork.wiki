@@ -2,9 +2,9 @@
 
 # Workbench products
 
-What the characters made at the workbenches of the web app, such as the [Medical chemistry lab](Web-Medical-Chemistry-Lab) and the [Biochemistry lab](Web-Biochemistry-Lab). Here you print the card of each product and hand it over to the player, who shows you a [pickup code](Glossary#pickup-code).
+What the characters made at the workbenches of the web app, such as the [Medical chemistry lab](Web-Medical-Chemistry-Lab), the [Biochemistry lab](Web-Biochemistry-Lab) and the [Technical workbench](Web-Technical-Workbench). Here you print the card of each product and hand it over to the player, who shows you a [pickup code](Glossary#pickup-code).
 
-Set up first: [Substances](Management-Substances) with a recipe, and a skill with the right [game flag](Management-Talents-and-Skills#game-flags).
+Set up first: [Substances](Management-Substances) or [Items](Management-Items) with a recipe, and a skill with the right [game flag](Management-Talents-and-Skills#game-flags).
 
 Open the screen with **Workbench products** in the navigation list. [Readers](Glossary#reader) see the list but cannot change anything.
 
@@ -46,6 +46,8 @@ A new product appears by itself while the screen is open.
 
 3. The cards open as a PDF. Print, cut and fold them [like the other cards](Management-Items#print-item-cards).
 
+Items and substances have different cards, so they do not print together: **Print cards** and **Reprint** work only while all the selected products are of one kind.
+
 Each product gets one new card, a [copy](Glossary#copy) like any other. If a card is lost or spoiled before the player collects it, tick **Show all products**, select the product and click **Reprint**.
 
 ## Hand over a product
@@ -70,7 +72,7 @@ Use this for a product that must not reach the player.
 
    ![Confirming the cancellation](images/en/workbench-products-6-cancel.png)
 
-The pickup code stops working, and so does the card if it was printed. The ingredients the character used do not come back.
+The pickup code stops working, and so does the card if it was printed. The cards the character used do not come back.
 
 ## When something goes wrong
 
@@ -88,4 +90,4 @@ The pickup code stops working, and so does the card if it was printed. The ingre
 ## Good to know
 
 - The game masters choose how long the work takes, and whether a failed attempt uses up the cards, in [Game settings](Management-Game-Settings).
-- A product keeps its place in the list even when its substance is archived later, and its card can still be printed.
+- A product keeps its place in the list even when its substance or item is archived later, and its card can still be printed.

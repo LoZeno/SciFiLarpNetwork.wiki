@@ -128,7 +128,7 @@ Regole:
 
 ## Livello ricetta
 
-Un oggetto con dei componenti ha un **Livello ricetta**, un numero intero da 0 a 99. È il livello che serve a un personaggio per crearlo al banco di lavoro. Il livello del personaggio è il numero delle sue abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) **Migliora la creazione di oggetti**. Lasciare il livello a 0 se il gioco non usa i livelli: così ogni personaggio che può usare il banco di lavoro può crearlo.
+Un oggetto con dei componenti ha un **Livello ricetta**, un numero intero da 0 a 99. È il livello che serve a un personaggio per crearlo al [Banco tecnico](Web-Banco-tecnico). Il livello del personaggio è il numero delle sue abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) **Migliora la creazione di oggetti**. Lasciare il livello a 0 se il gioco non usa i livelli: così ogni personaggio che può usare il banco di lavoro può crearlo.
 
 Fare clic su **Modifica** per cambiare il livello. La casella c'è solo quando l'oggetto ha dei componenti, e un oggetto senza componenti torna al livello 0. **Clona** copia il livello.
 

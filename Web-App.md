@@ -29,6 +29,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Medical analysis](Web-Medical-Analysis) | Players | Scan a character card or a sample, or type the code of a sample, to see its conditions, with the right skill |
 | [Medical chemistry lab](Web-Medical-Chemistry-Lab) | Players | Make medicines from ingredient cards, with the right skill |
 | [Biochemistry lab](Web-Biochemistry-Lab) | Players | Make toxins and drugs from ingredient cards, with the right skill |
+| [Technical workbench](Web-Technical-Workbench) | Players | Build items from item cards, with the right skill |
 | [My products](Web-My-Products) | Players | See what the character made, with the codes to collect it |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |
 

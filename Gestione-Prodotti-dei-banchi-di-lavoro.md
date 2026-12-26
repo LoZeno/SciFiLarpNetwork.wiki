@@ -2,9 +2,9 @@
 
 # Prodotti dei banchi di lavoro
 
-Che cosa hanno creato i personaggi ai banchi di lavoro dell'app web, come il [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) e il [Laboratorio biochimico](Web-Laboratorio-biochimico). Qui si stampa il cartellino di ogni prodotto e lo si consegna al giocatore, che mostra un [codice di ritiro](Glossario#codice-di-ritiro).
+Che cosa hanno creato i personaggi ai banchi di lavoro dell'app web, come il [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica), il [Laboratorio biochimico](Web-Laboratorio-biochimico) e il [Banco tecnico](Web-Banco-tecnico). Qui si stampa il cartellino di ogni prodotto e lo si consegna al giocatore, che mostra un [codice di ritiro](Glossario#codice-di-ritiro).
 
-Da preparare prima: le [Sostanze](Gestione-Sostanze) con una ricetta, e un'abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) giusto.
+Da preparare prima: le [Sostanze](Gestione-Sostanze) o gli [Oggetti](Gestione-Oggetti) con una ricetta, e un'abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) giusto.
 
 La schermata si apre con **Prodotti dei banchi di lavoro** nell'elenco di navigazione. I [lettori](Glossario#lettore) vedono l'elenco ma non possono cambiare nulla.
 
@@ -46,6 +46,8 @@ Un nuovo prodotto compare da solo mentre la schermata è aperta.
 
 3. I cartellini si aprono come PDF. Stamparli, tagliarli e piegarli [come gli altri cartellini](Gestione-Oggetti#stampare-i-cartellini-degli-oggetti).
 
+Oggetti e sostanze hanno cartellini diversi, quindi non si stampano insieme: **Stampa cartellini** e **Ristampa** funzionano solo quando tutti i prodotti selezionati sono dello stesso genere.
+
 Ogni prodotto riceve un cartellino nuovo, una [copia](Glossario#copia) come le altre. Se un cartellino si perde o si rovina prima del ritiro, spuntare **Mostra tutti i prodotti**, selezionare il prodotto e fare clic su **Ristampa**.
 
 ## Consegnare un prodotto
@@ -70,7 +72,7 @@ Serve per un prodotto che non deve arrivare al giocatore.
 
    ![Conferma dell'annullamento](images/it/workbench-products-6-cancel.png)
 
-Il codice di ritiro smette di funzionare, e così il cartellino se era stampato. Gli ingredienti usati dal personaggio non tornano indietro.
+Il codice di ritiro smette di funzionare, e così il cartellino se era stampato. I cartellini usati dal personaggio non tornano indietro.
 
 ## Quando qualcosa va storto
 
@@ -88,4 +90,4 @@ Il codice di ritiro smette di funzionare, e così il cartellino se era stampato.
 ## Da sapere
 
 - I game master scelgono quanto dura la lavorazione, e se un tentativo fallito consuma i cartellini, in [Impostazioni di gioco](Gestione-Impostazioni-di-gioco).
-- Un prodotto resta nell'elenco anche se la sua sostanza viene archiviata in seguito, e il suo cartellino si può ancora stampare.
+- Un prodotto resta nell'elenco anche se la sua sostanza o il suo oggetto viene archiviato in seguito, e il suo cartellino si può ancora stampare.

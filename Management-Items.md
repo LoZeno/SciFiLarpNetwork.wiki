@@ -128,7 +128,7 @@ Rules:
 
 ## Recipe level
 
-An item with components has a **Recipe level**, a whole number from 0 to 99. It is the level a character needs at the workbench to make it. The character's level is the number of its skills with the [game flag](Management-Talents-and-Skills#game-flags) **Improves Item Creation**. Leave the level at 0 if your game does not use levels: then every character who can use the workbench can make it.
+An item with components has a **Recipe level**, a whole number from 0 to 99. It is the level a character needs at the [Technical workbench](Web-Technical-Workbench) to make it. The character's level is the number of its skills with the [game flag](Management-Talents-and-Skills#game-flags) **Improves Item Creation**. Leave the level at 0 if your game does not use levels: then every character who can use the workbench can make it.
 
 Click **Edit** to change the level. The box is there only when the item has components, and an item without components goes back to level 0. **Clone** copies the level.
 

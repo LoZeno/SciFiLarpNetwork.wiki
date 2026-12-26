@@ -32,6 +32,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**Medical analysis**](Web-Medical-Analysis) | Shows the conditions of a character, by their card, or of a sample, by its code | Characters with a skill that has **Gives Medical Analysis** |
 | [**Medical chemistry lab**](Web-Medical-Chemistry-Lab) | Makes medicines from ingredient cards | Characters with a skill that has **Access Medical Chemistry Lab** |
 | [**Biochemistry lab**](Web-Biochemistry-Lab) | Makes toxins and drugs from ingredient cards | Characters with a skill that has **Access Biochemistry Lab** |
+| [**Technical workbench**](Web-Technical-Workbench) | Builds items from item cards | Characters with a skill that has **Access Technical Workbench** |
 | [**My products**](Web-My-Products) | Shows what the character made at the workbenches, with the codes to collect it | Characters with a product to collect |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**

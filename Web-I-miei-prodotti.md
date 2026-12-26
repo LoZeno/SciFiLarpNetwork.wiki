@@ -2,7 +2,7 @@
 
 # I miei prodotti
 
-Che cosa ha creato il tuo personaggio ai banchi di lavoro, con i [codici di ritiro](Glossario#codice-di-ritiro) per ritirarlo. Prima crea qualcosa, per esempio nel [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) o nel [Laboratorio biochimico](Web-Laboratorio-biochimico).
+Che cosa ha creato il tuo personaggio ai banchi di lavoro, con i [codici di ritiro](Glossario#codice-di-ritiro) per ritirarlo. Prima crea qualcosa, per esempio nel [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica), nel [Laboratorio biochimico](Web-Laboratorio-biochimico) o al [Banco tecnico](Web-Banco-tecnico).
 
 Apri la pagina con il pulsante **I miei prodotti** nella [home del personaggio](Web-Home-del-personaggio). Il pulsante c'è solo finché hai qualcosa da ritirare. Il pulsante **I miei prodotti** di un banco di lavoro c'è sempre.
 

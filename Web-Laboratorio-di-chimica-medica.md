@@ -45,7 +45,7 @@ Gli altri messaggi sono gli stessi del [Laboratorio biochimico](Web-Laboratorio-
 ## Da sapere
 
 - Qui non si creano tossine e droghe: i loro ingredienti danno **Queste parti non creano nulla.**
-- Ogni laboratorio ha il proprio banco. I cartellini su un banco non sono sull'altro.
-- Un personaggio ha un solo tentativo alla volta. Avviarne uno in un laboratorio interrompe quello nell'altro, senza consumare nulla. Il limite di 10 tentativi al minuto conta i due laboratori insieme.
+- Ogni banco di lavoro ha il proprio banco. I cartellini su un banco non sono sugli altri.
+- Un personaggio ha un solo tentativo alla volta. Avviarne uno a un banco di lavoro interrompe quello a un altro, senza consumare nulla. Il limite di 10 tentativi al minuto conta tutti i banchi di lavoro insieme.
 - Le ricette sono inventate per il gioco. Niente in questa pagina è vera chimica o un vero consiglio medico.
 - Gli organizzatori scrivono le ricette e i loro livelli nell'app di gestione: vedi [Sostanze](Gestione-Sostanze#creare-una-sostanza).

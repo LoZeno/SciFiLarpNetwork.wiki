@@ -45,7 +45,7 @@ The other messages are the same as in the [Biochemistry lab](Web-Biochemistry-La
 ## Good to know
 
 - Toxins and drugs are not made here: their ingredients give **These parts don't make anything.**
-- Each lab has a bench of its own. Cards on one bench are not on the other.
-- A character has one attempt at a time. Starting one in a lab stops the one in the other lab, and uses up nothing. The limit of 10 attempts a minute counts both labs together.
+- Each workbench has a bench of its own. Cards on one bench are not on the others.
+- A character has one attempt at a time. Starting one at a workbench stops the one at another, and uses up nothing. The limit of 10 attempts a minute counts every workbench together.
 - The recipes are made up for the game. Nothing on this page is real chemistry or medical advice.
 - The organisers write the recipes and their levels in the Management app: see [Substances](Management-Substances#create-a-substance).

@@ -66,9 +66,9 @@ Vedi: [Specie e tipi di personaggio](Gestione-Specie-e-tipi-di-personaggio#come-
 
 ### Banco di lavoro
 
-Una pagina dell'app web dove i personaggi creano cose dai cartellini scansionati. Il [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) crea medicinali dagli ingredienti, e il [Laboratorio biochimico](Web-Laboratorio-biochimico) crea tossine e droghe dagli ingredienti. Ogni prodotto finito aspetta il suo cartellino, con un [codice di ritiro](#codice-di-ritiro).
+Una pagina dell'app web dove i personaggi creano cose dai cartellini scansionati. Il [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) crea medicinali dagli ingredienti, il [Laboratorio biochimico](Web-Laboratorio-biochimico) crea tossine e droghe dagli ingredienti, e il [Banco tecnico](Web-Banco-tecnico) costruisce oggetti da altri oggetti. Ogni prodotto finito aspetta il suo cartellino, con un [codice di ritiro](#codice-di-ritiro).
 
-Vedi: [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) · [Laboratorio biochimico](Web-Laboratorio-biochimico) · [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro) · [Impostazioni di gioco](Gestione-Impostazioni-di-gioco)
+Vedi: [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) · [Laboratorio biochimico](Web-Laboratorio-biochimico) · [Banco tecnico](Web-Banco-tecnico) · [Prodotti dei banchi di lavoro](Gestione-Prodotti-dei-banchi-di-lavoro) · [Impostazioni di gioco](Gestione-Impostazioni-di-gioco)
 
 ### Cartella
 

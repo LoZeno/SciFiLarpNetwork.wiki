@@ -32,6 +32,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | [**Analisi medica**](Web-Analisi-medica) | Mostra le condizioni di un personaggio, dal suo cartellino, o di un campione, dal suo codice | I personaggi con un'abilità che ha **Consente analisi medica** |
 | [**Laboratorio di chimica medica**](Web-Laboratorio-di-chimica-medica) | Crea medicinali dai cartellini degli ingredienti | I personaggi con un'abilità che ha **Accesso al laboratorio di chimica medica** |
 | [**Laboratorio biochimico**](Web-Laboratorio-biochimico) | Crea tossine e droghe dai cartellini degli ingredienti | I personaggi con un'abilità che ha **Accesso al laboratorio biochimico** |
+| [**Banco tecnico**](Web-Banco-tecnico) | Costruisce oggetti dai cartellini di altri oggetti | I personaggi con un'abilità che ha **Accesso al banco tecnico** |
 | [**I miei prodotti**](Web-I-miei-prodotti) | Mostra che cosa ha creato il personaggio ai banchi di lavoro, con i codici per ritirarlo | I personaggi con un prodotto da ritirare |
 
 Altre funzioni sono ancora in costruzione e compariranno qui man mano che saranno pronte. Un personaggio che non può aprirne nessuna vede **Nessuna funzione è ancora disponibile.**

@@ -4,8 +4,6 @@
 
 The rules of the game that you can change while an event is running: how long players wait for a result, whether a failed attempt uses up the scanned cards, and which features need no skill.
 
-The technical workbench is still being built. You can already set its values: they start to count when it is ready.
-
 Open the screen with **Game settings** in the navigation list. [Readers](Glossary#reader) see every value but cannot change anything.
 
 ![The Game settings screen](images/en/gamesettings-1-screen.png)
@@ -53,7 +51,7 @@ One switch for each feature below. All are off by default. When a switch is on, 
 | **Medical analysis** (see [Medical analysis](Web-Medical-Analysis)) | Gives Medical Analysis |
 | **Medical chemistry lab** (see [Medical chemistry lab](Web-Medical-Chemistry-Lab)) | Access Medical Chemistry Lab |
 | **Biochemistry lab** (see [Biochemistry lab](Web-Biochemistry-Lab)) | Access Biochemistry Lab |
-| **Technical workbench** | Access Technical Workbench |
+| **Technical workbench** (see [Technical workbench](Web-Technical-Workbench)) | Access Technical Workbench |
 
 A skill with the matching **Improves** flag still raises the character's level. A change applies at once.
 
