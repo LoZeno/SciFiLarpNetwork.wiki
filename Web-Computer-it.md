@@ -2,6 +2,8 @@
 
 # Computer
 
+![La cifratura di un file per un altro personaggio](images/it/web-computer-happy-path.webp)
+
 Cifra file, cartelle e messaggi per altri personaggi. Loro ti danno un **codice di richiesta**; tu lo apri qui e trovi i tasti nascosti. Apri la pagina con il pulsante **Computer** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 La cifratura fa parte del gioco. Rende qualcosa più difficile da hackerare in gioco, e non protegge mai dati reali.

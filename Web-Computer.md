@@ -2,6 +2,8 @@
 
 # Computer
 
+![Encrypting a file for another character](images/en/web-computer-happy-path.webp)
+
 Encrypt files, folders and messages for other characters. They give you a **request code**; you open it here and find the hidden keys. Open the page with the **Computer** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Encryption is part of the game. It makes something harder to hack in play, and never protects real data.
