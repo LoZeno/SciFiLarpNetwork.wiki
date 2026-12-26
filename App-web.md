@@ -4,7 +4,7 @@
 
 L'app web è quella che i giocatori usano durante l'evento. Funziona in un browser, sui computer, tablet e telefoni che gli organizzatori preparano sul luogo dell'evento. Un giocatore sceglie una rete di gioco e fa accedere un personaggio con la sua tessera di accesso, oppure con un nome utente e una password.
 
-L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete, le credenziali di accesso, la home del personaggio, i messaggi, le notizie, i contatti, l'Archivio, i datapad, l'identificazione degli oggetti e la pagina Informazioni sono pronti. Altre funzioni che un personaggio apre dalla sua home sono ancora in costruzione.
+L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete, le credenziali di accesso, la home del personaggio, i messaggi, le notizie, i contatti, l'Archivio, i datapad, l'identificazione degli oggetti, il laboratorio di chimica medica, il laboratorio biochimico e la pagina Informazioni sono pronti. Altre funzioni che un personaggio apre dalla sua home sono ancora in costruzione.
 
 Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend** (il server), quindi il backend deve essere in funzione.
 
@@ -27,6 +27,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Identifica oggetto](Web-Identifica-oggetto) | I giocatori | Scansionare il cartellino di un oggetto per vedere che cos'è |
 | [Identifica sostanza](Web-Identifica-sostanza) | I giocatori | Scansionare il cartellino di un ingrediente, di un medicinale, di una tossina o di una droga per vedere che cos'è, con l'abilità giusta |
 | [Analisi medica](Web-Analisi-medica) | I giocatori | Scansionare il cartellino di un personaggio o un campione, o digitare il codice di un campione, per vedere le condizioni, con l'abilità giusta |
+| [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) | I giocatori | Creare medicinali dai cartellini degli ingredienti, con l'abilità giusta |
 | [Laboratorio biochimico](Web-Laboratorio-biochimico) | I giocatori | Creare tossine e droghe dai cartellini degli ingredienti, con l'abilità giusta |
 | [I miei prodotti](Web-I-miei-prodotti) | I giocatori | Vedere che cosa ha creato il personaggio, con i codici per ritirarlo |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |

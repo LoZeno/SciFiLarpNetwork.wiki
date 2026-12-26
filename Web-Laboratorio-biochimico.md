@@ -86,6 +86,6 @@ I game master possono scegliere che anche un tentativo fallito consumi i cartell
 
 - Il banco conserva i cartellini mentre guardi un'altra pagina, finché non esci o ricarichi la pagina.
 - Un cartellino scaduto funziona ancora.
-- Qui non si creano medicinali: gli ingredienti di un medicinale danno **Queste parti non creano nulla.**
+- I medicinali si creano nel [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica), non qui: gli ingredienti di un medicinale danno **Queste parti non creano nulla.**
 - Le ricette sono inventate per il gioco. Niente in questa pagina è vera chimica o un vero consiglio medico.
 - Gli organizzatori scrivono le ricette e i loro livelli nell'app di gestione: vedi [Sostanze](Gestione-Sostanze#creare-una-sostanza).

@@ -30,6 +30,7 @@ Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).
 | [**Identifica oggetto**](Web-Identifica-oggetto) | Mostra che cos'è un oggetto scansionando il suo cartellino | Tutti i personaggi |
 | [**Identifica sostanza**](Web-Identifica-sostanza) | Mostra che cos'è un ingrediente, un medicinale, una tossina o una droga scansionando il suo cartellino | I personaggi con un'abilità che ha **Consente l'identificazione chimica** o **Consente l'identificazione delle tossine** |
 | [**Analisi medica**](Web-Analisi-medica) | Mostra le condizioni di un personaggio, dal suo cartellino, o di un campione, dal suo codice | I personaggi con un'abilità che ha **Consente analisi medica** |
+| [**Laboratorio di chimica medica**](Web-Laboratorio-di-chimica-medica) | Crea medicinali dai cartellini degli ingredienti | I personaggi con un'abilità che ha **Accesso al laboratorio di chimica medica** |
 | [**Laboratorio biochimico**](Web-Laboratorio-biochimico) | Crea tossine e droghe dai cartellini degli ingredienti | I personaggi con un'abilità che ha **Accesso al laboratorio biochimico** |
 | [**I miei prodotti**](Web-I-miei-prodotti) | Mostra che cosa ha creato il personaggio ai banchi di lavoro, con i codici per ritirarlo | I personaggi con un prodotto da ritirare |
 

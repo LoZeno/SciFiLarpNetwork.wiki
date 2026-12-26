@@ -423,6 +423,6 @@ See: [Networks](Management-Networks#the-themes)
 
 ### Workbench
 
-A page of the web app where characters make things from scanned cards. The [Biochemistry lab](Web-Biochemistry-Lab) makes toxins and drugs from ingredients. Each finished product waits for its card, with a [pickup code](#pickup-code).
+A page of the web app where characters make things from scanned cards. The [Medical chemistry lab](Web-Medical-Chemistry-Lab) makes medicines from ingredients, and the [Biochemistry lab](Web-Biochemistry-Lab) makes toxins and drugs from ingredients. Each finished product waits for its card, with a [pickup code](#pickup-code).
 
-See: [Biochemistry lab](Web-Biochemistry-Lab) · [Workbench products](Management-Workbench-Products) · [Game settings](Management-Game-Settings)
+See: [Medical chemistry lab](Web-Medical-Chemistry-Lab) · [Biochemistry lab](Web-Biochemistry-Lab) · [Workbench products](Management-Workbench-Products) · [Game settings](Management-Game-Settings)

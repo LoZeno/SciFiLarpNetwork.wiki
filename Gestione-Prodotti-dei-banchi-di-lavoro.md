@@ -2,7 +2,7 @@
 
 # Prodotti dei banchi di lavoro
 
-Che cosa hanno creato i personaggi ai banchi di lavoro dell'app web, come il [Laboratorio biochimico](Web-Laboratorio-biochimico). Qui si stampa il cartellino di ogni prodotto e lo si consegna al giocatore, che mostra un [codice di ritiro](Glossario#codice-di-ritiro).
+Che cosa hanno creato i personaggi ai banchi di lavoro dell'app web, come il [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) e il [Laboratorio biochimico](Web-Laboratorio-biochimico). Qui si stampa il cartellino di ogni prodotto e lo si consegna al giocatore, che mostra un [codice di ritiro](Glossario#codice-di-ritiro).
 
 Da preparare prima: le [Sostanze](Gestione-Sostanze) con una ricetta, e un'abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) giusto.
 

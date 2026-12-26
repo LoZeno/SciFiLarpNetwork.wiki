@@ -2,7 +2,7 @@
 
 # Sostanze
 
-Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR e il proprio codice da digitare. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco, come il [Laboratorio biochimico](Web-Laboratorio-biochimico).
+Le **sostanze** sono i materiali chimici del gioco: gli ingredienti, e i medicinali, le tossine e le droghe che se ne ricavano. Come per gli [oggetti](Gestione-Oggetti), ogni sostanza si stampa come **cartellini**, e ogni cartellino è una **copia** con il proprio codice QR e il proprio codice da digitare. I giocatori identificano le sostanze e ne creano di nuove ai banchi di lavoro del gioco, come il [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) e il [Laboratorio biochimico](Web-Laboratorio-biochimico).
 
 La schermata funziona come quella degli [Oggetti](Gestione-Oggetti). Questa pagina spiega le differenze; per stampare, ristampare e disattivare le copie, vedi la pagina degli Oggetti.
 
@@ -87,7 +87,7 @@ Regole per le ricette:
 
 ## Livello ricetta
 
-Un medicinale, una tossina o una droga con una ricetta ha un **Livello ricetta**, un numero intero da 0 a 99. È il livello che serve a un personaggio per crearlo al banco di lavoro. Il livello del personaggio è il numero delle sue abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) giusto, per esempio **Migliora la biochimica** per tossine e droghe. Lasciare il livello a 0 se il gioco non usa i livelli: così ogni personaggio che può usare il banco di lavoro può crearlo.
+Un medicinale, una tossina o una droga con una ricetta ha un **Livello ricetta**, un numero intero da 0 a 99. È il livello che serve a un personaggio per crearlo al banco di lavoro. Il livello del personaggio è il numero delle sue abilità con l'[indicatore di gioco](Gestione-Attitudini-e-abilita#indicatori-di-gioco) giusto, **Migliora la chimica medica** per i medicinali e **Migliora la biochimica** per tossine e droghe. Lasciare il livello a 0 se il gioco non usa i livelli: così ogni personaggio che può usare il banco di lavoro può crearlo.
 
 Fare clic su **Modifica** per cambiare il livello. La casella c'è solo quando c'è una ricetta, e una ricetta senza ingredienti torna al livello 0. **Clona** copia il livello.
 

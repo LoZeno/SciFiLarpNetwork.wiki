@@ -4,7 +4,7 @@
 
 Le regole del gioco che si possono cambiare durante un evento: quanto aspettano i giocatori per un risultato, se un tentativo fallito consuma i cartellini scansionati e quali funzioni non richiedono un'abilità.
 
-Il laboratorio di chimica medica e il banco tecnico sono ancora in costruzione. I loro valori si possono già impostare: iniziano a contare quando la funzione è pronta.
+Il banco tecnico è ancora in costruzione. I suoi valori si possono già impostare: iniziano a contare quando è pronto.
 
 La schermata si apre con **Impostazioni di gioco** nell'elenco di navigazione. I [lettori](Glossario#lettore) vedono tutti i valori ma non possono cambiare nulla.
 
@@ -51,7 +51,7 @@ Un interruttore per ognuna delle funzioni qui sotto. Sono tutti disattivi all'in
 | **Identificazione delle sostanze** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione chimica |
 | **Identificazione delle tossine** (vedi [Identifica sostanza](Web-Identifica-sostanza)) | Consente l'identificazione delle tossine |
 | **Analisi medica** (vedi [Analisi medica](Web-Analisi-medica)) | Consente analisi medica |
-| **Laboratorio di chimica medica** | Accesso al laboratorio di chimica medica |
+| **Laboratorio di chimica medica** (vedi [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica)) | Accesso al laboratorio di chimica medica |
 | **Laboratorio biochimico** (vedi [Laboratorio biochimico](Web-Laboratorio-biochimico)) | Accesso al laboratorio biochimico |
 | **Banco tecnico** | Accesso al banco tecnico |
 

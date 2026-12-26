@@ -4,7 +4,7 @@
 
 The web app is what players use during the event. It runs in a browser, on the computers, tablets and phones that the organisers set up at the venue. A player chooses an in-game network and signs a character in with its access card, or with a username and password.
 
-The web app is still being built. Device registration, network selection, network sign-in, sign-in credentials, the character home, the messages, the news, the contacts, the Storage, the datapads, the item identification and the About page are ready. More features a character opens from its home are still being built.
+The web app is still being built. Device registration, network selection, network sign-in, sign-in credentials, the character home, the messages, the news, the contacts, the Storage, the datapads, the item identification, the medical chemistry lab, the biochemistry lab and the About page are ready. More features a character opens from its home are still being built.
 
 Like the [Management app](Management-App), the web app talks to the **backend** (the server), so the backend must be running.
 
@@ -27,6 +27,7 @@ Like the [Management app](Management-App), the web app talks to the **backend** 
 | [Identify item](Web-Identify-Item) | Players | Scan the card of an item to see what it is |
 | [Identify substance](Web-Identify-Substance) | Players | Scan the card of an ingredient, a medicine, a toxin or a drug to see what it is, with the right skill |
 | [Medical analysis](Web-Medical-Analysis) | Players | Scan a character card or a sample, or type the code of a sample, to see its conditions, with the right skill |
+| [Medical chemistry lab](Web-Medical-Chemistry-Lab) | Players | Make medicines from ingredient cards, with the right skill |
 | [Biochemistry lab](Web-Biochemistry-Lab) | Players | Make toxins and drugs from ingredient cards, with the right skill |
 | [My products](Web-My-Products) | Players | See what the character made, with the codes to collect it |
 | [About](Web-About) | Anyone | See the versions of the web app and the server, the copyright and the licence |

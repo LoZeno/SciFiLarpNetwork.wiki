@@ -86,6 +86,6 @@ Game masters can choose that a failed attempt uses up the cards too. The bench t
 
 - The bench keeps its cards while you look at another page, until you sign out or load the page again.
 - A card past its expiry date still works.
-- Medicines are not made here: ingredients that make a medicine give **These parts don't make anything.**
+- Medicines are made in the [Medical chemistry lab](Web-Medical-Chemistry-Lab), not here: ingredients that make a medicine give **These parts don't make anything.**
 - The recipes are made up for the game. Nothing on this page is real chemistry or medical advice.
 - The organisers write the recipes and their levels in the Management app: see [Substances](Management-Substances#create-a-substance).

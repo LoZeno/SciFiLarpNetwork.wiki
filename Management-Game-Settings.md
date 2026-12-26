@@ -4,7 +4,7 @@
 
 The rules of the game that you can change while an event is running: how long players wait for a result, whether a failed attempt uses up the scanned cards, and which features need no skill.
 
-The medical chemistry lab and the technical workbench are still being built. You can already set their values: they start to count when the feature is ready.
+The technical workbench is still being built. You can already set its values: they start to count when it is ready.
 
 Open the screen with **Game settings** in the navigation list. [Readers](Glossary#reader) see every value but cannot change anything.
 
@@ -51,7 +51,7 @@ One switch for each feature below. All are off by default. When a switch is on, 
 | **Substance identification** (see [Identify substance](Web-Identify-Substance)) | Gives Chemical Identification |
 | **Toxin identification** (see [Identify substance](Web-Identify-Substance)) | Gives Toxin Identification |
 | **Medical analysis** (see [Medical analysis](Web-Medical-Analysis)) | Gives Medical Analysis |
-| **Medical chemistry lab** | Access Medical Chemistry Lab |
+| **Medical chemistry lab** (see [Medical chemistry lab](Web-Medical-Chemistry-Lab)) | Access Medical Chemistry Lab |
 | **Biochemistry lab** (see [Biochemistry lab](Web-Biochemistry-Lab)) | Access Biochemistry Lab |
 | **Technical workbench** | Access Technical Workbench |
 

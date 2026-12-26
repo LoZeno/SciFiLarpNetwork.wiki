@@ -2,7 +2,7 @@
 
 # Workbench products
 
-What the characters made at the workbenches of the web app, such as the [Biochemistry lab](Web-Biochemistry-Lab). Here you print the card of each product and hand it over to the player, who shows you a [pickup code](Glossary#pickup-code).
+What the characters made at the workbenches of the web app, such as the [Medical chemistry lab](Web-Medical-Chemistry-Lab) and the [Biochemistry lab](Web-Biochemistry-Lab). Here you print the card of each product and hand it over to the player, who shows you a [pickup code](Glossary#pickup-code).
 
 Set up first: [Substances](Management-Substances) with a recipe, and a skill with the right [game flag](Management-Talents-and-Skills#game-flags).
 

@@ -2,7 +2,7 @@
 
 # Substances
 
-**Substances** are the chemical materials of the game: ingredients, and the medicines, toxins and drugs made from them. Like [items](Management-Items), each substance is printed as **cards**, and each card is a **copy** with its own QR code and its own code to type. Players identify substances and make new ones at the workbenches of the game, such as the [Biochemistry lab](Web-Biochemistry-Lab).
+**Substances** are the chemical materials of the game: ingredients, and the medicines, toxins and drugs made from them. Like [items](Management-Items), each substance is printed as **cards**, and each card is a **copy** with its own QR code and its own code to type. Players identify substances and make new ones at the workbenches of the game, such as the [Medical chemistry lab](Web-Medical-Chemistry-Lab) and the [Biochemistry lab](Web-Biochemistry-Lab).
 
 The screen works like the [Items](Management-Items) screen. This page explains what is different; see the Items page for printing, reprinting and deactivating copies.
 
@@ -87,7 +87,7 @@ Rules for recipes:
 
 ## Recipe level
 
-A medicine, toxin or drug with a recipe has a **Recipe level**, a whole number from 0 to 99. It is the level a character needs at the workbench to make it. The character's level is the number of its skills with the matching [game flag](Management-Talents-and-Skills#game-flags), for example **Improves Biochemistry** for toxins and drugs. Leave the level at 0 if your game does not use levels: then every character who can use the workbench can make it.
+A medicine, toxin or drug with a recipe has a **Recipe level**, a whole number from 0 to 99. It is the level a character needs at the workbench to make it. The character's level is the number of its skills with the matching [game flag](Management-Talents-and-Skills#game-flags), **Improves Medical Chemistry** for medicines and **Improves Biochemistry** for toxins and drugs. Leave the level at 0 if your game does not use levels: then every character who can use the workbench can make it.
 
 Click **Edit** to change the level. The box is there only when there is a recipe, and a recipe without ingredients goes back to level 0. **Clone** copies the level.
 
