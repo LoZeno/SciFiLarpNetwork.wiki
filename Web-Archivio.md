@@ -2,6 +2,8 @@
 
 # Archivio
 
+![L'aggiunta di un file](images/it/storage-happy-path.webp)
+
 I file personali di un personaggio che ha fatto l'accesso: note e copie tenute in cartelle. Aprilo con il pulsante **Archivio** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 Ogni personaggio ha un [Archivio](Glossario#archivio) su ciascuna rete che ha, senza preparare nulla. Un personaggio che ha fatto l'accesso a una rete vede solo l'Archivio di quella rete.

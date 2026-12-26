@@ -2,6 +2,8 @@
 
 # Storage
 
+![Adding a file](images/en/storage-happy-path.webp)
+
 The personal files of a signed-in character: notes and copies kept in folders. Open it with the **Storage** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Every character has a [Storage](Glossary#storage) on each network it has, with no setup. A character signed in to a network sees only that network's Storage.
