@@ -2,6 +2,8 @@
 
 # Laboratorio di chimica medica
 
+![La creazione di un medicinale da due ingredienti](images/it/web-medical-chemistry-lab-happy-path.webp)
+
 Crea medicinali dai cartellini degli ingredienti. Scansiona i cartellini, avvia la lavorazione e aspetta. Se gli ingredienti corrispondono a una [ricetta](Glossario#ricetta), ricevi un [codice di ritiro](Glossario#codice-di-ritiro): mostralo a un game master per ritirare il cartellino del tuo medicinale. Apri la pagina con il pulsante **Laboratorio di chimica medica** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 Funziona come il [Laboratorio biochimico](Web-Laboratorio-biochimico), che crea tossine e droghe.

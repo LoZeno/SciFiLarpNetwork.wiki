@@ -2,6 +2,8 @@
 
 # Medical chemistry lab
 
+![Making a medicine from two ingredients](images/en/web-medical-chemistry-lab-happy-path.webp)
+
 Make medicines from ingredient cards. Scan the cards, start the work and wait. If the ingredients match a [recipe](Glossary#recipe), you get a [pickup code](Glossary#pickup-code): show it to a game master to collect the card of your medicine. Open the page with the **Medical chemistry lab** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 It works like the [Biochemistry lab](Web-Biochemistry-Lab), which makes toxins and drugs.
