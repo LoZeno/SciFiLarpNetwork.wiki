@@ -2,6 +2,8 @@
 
 # Analisi medica
 
+![L'analisi del campione di sangue di un personaggio](images/it/web-medical-analysis-happy-path.webp)
+
 Scopri quali [condizioni](Glossario#condizione) ha un personaggio scansionando il suo cartellino, che vale come campione di sangue. Oppure scansiona o digita il [codice campione](Glossario#codice-campione) su un oggetto di scena, per vedere quale condizione mostra. Apri la pagina con il pulsante **Analisi medica** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 ## Chi la può usare

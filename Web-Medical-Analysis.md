@@ -2,6 +2,8 @@
 
 # Medical analysis
 
+![Analysing the blood sample of a character](images/en/web-medical-analysis-happy-path.webp)
+
 Find out which [conditions](Glossary#condition) a character has by scanning their card, which stands for a blood sample. Or scan or type the [sample code](Glossary#sample-code) on a prop, to see which condition it shows. Open the page with the **Medical analysis** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 ## Who can use it
