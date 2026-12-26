@@ -2,6 +2,8 @@
 
 # Contacts
 
+![Adding a contact](images/en/contacts-happy-path.webp)
+
 The address book of a signed-in character: the [inbox addresses](Glossary#inbox-address) of other people, each with a name and notes. Open it with the **Contacts** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Set up first: an open [inbox](Management-Players-and-Characters#inboxes) for the character on this network. Without one, the **Contacts** button is missing.

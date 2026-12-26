@@ -2,6 +2,8 @@
 
 # Contatti
 
+![L'aggiunta di un contatto](images/it/contacts-happy-path.webp)
+
 La rubrica di un personaggio che ha fatto l'accesso: gli [indirizzi delle caselle](Glossario#indirizzo-della-casella) di altre persone, ognuno con un nome e delle note. Si apre con il pulsante **Contatti** nella [home del personaggio](Web-Home-del-personaggio), o da [**Navigazione**](App-web#spostarsi-nellapp).
 
 Da preparare prima: una [casella](Gestione-Giocatori-e-personaggi#caselle) aperta per il personaggio su questa rete. Senza, il pulsante **Contatti** non compare.
