@@ -2,6 +2,8 @@
 
 # Messaggi
 
+![La lettura di un messaggio e l'invio di una risposta](images/it/messages-happy-path.webp)
+
 La posta di un personaggio che ha fatto l'accesso: i messaggi che arrivano nella sua [casella](Glossario#casella) su questa rete e quelli che invia da lì. Si apre con il pulsante **Messaggi** nella [home del personaggio](Web-Home-del-personaggio), che mostra anche quanti messaggi sono da leggere, o da [**Navigazione**](App-web#spostarsi-nellapp). In ogni pagina, un [avviso](App-web#lavviso-di-nuovi-messaggi-e-notizie) in alto dice quando arriva un messaggio.
 
 Da preparare prima: una [casella](Gestione-Giocatori-e-personaggi#caselle) aperta per il personaggio su questa rete. Senza, il pulsante **Messaggi** non compare. Per scegliere i destinatari da un elenco, aggiungerli ai [Contatti](Web-Contatti). Per inviare dei file, metterli nell'[Archivio](Web-Archivio).
