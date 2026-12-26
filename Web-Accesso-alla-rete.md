@@ -2,6 +2,8 @@
 
 # Accesso alla rete
 
+![L'accesso con la scansione di una tessera](images/it/network-sign-in-happy-path.webp)
+
 Come un giocatore fa accedere un personaggio a una [rete](Gestione-Reti) su un [dispositivo registrato](Web-Registrazione-del-dispositivo), con il codice di accesso della [tessera di accesso alla rete](Gestione-Eventi#stampare-le-tessere-di-accesso) del personaggio, oppure con il [nome utente e la password](Web-Credenziali-di-accesso) creati dal personaggio.
 
 Da preparare prima: [Selezione della rete](Web-Selezione-della-rete) e, per ogni personaggio, un [evento](Gestione-Eventi) con il [giorno](Gestione-Eventi#aggiungere-i-giorni) di oggi, il personaggio [iscritto](Gestione-Eventi#iscrivere-i-personaggi) a quel giorno e una [tessera di accesso stampata](Gestione-Eventi#stampare-le-tessere-di-accesso).

@@ -2,6 +2,8 @@
 
 # Network sign-in
 
+![Signing in by scanning an access card](images/en/network-sign-in-happy-path.webp)
+
 How a player signs a character in to one [network](Management-Networks) on a [registered device](Web-Device-Registration), with the access code of the character's [network access card](Management-Events#print-network-access-cards), or with the [username and password](Web-Sign-In-Credentials) the character created.
 
 Set up first: [Network selection](Web-Network-Selection), and for each character an [event](Management-Events) with today's [day](Management-Events#add-the-days), the character [registered](Management-Events#register-characters) for it, and a [printed access card](Management-Events#print-network-access-cards).
