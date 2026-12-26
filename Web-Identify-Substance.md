@@ -2,6 +2,8 @@
 
 # Identify substance
 
+![Scanning a substance card](images/en/web-identify-substance-happy-path.webp)
+
 Find out what an [ingredient](Glossary#ingredient), a medicine, a toxin or a drug is by scanning its card or typing the code on it. Open the page with the **Identify substance** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 ## Who can use it

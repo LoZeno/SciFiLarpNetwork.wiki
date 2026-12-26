@@ -2,6 +2,8 @@
 
 # Identifica sostanza
 
+![La scansione del cartellino di una sostanza](images/it/web-identify-substance-happy-path.webp)
+
 Scopri che cos'è un [ingrediente](Glossario#ingrediente), un medicinale, una tossina o una droga scansionando il suo cartellino o digitando il codice che c'è sopra. Apri la pagina con il pulsante **Identifica sostanza** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 ## Chi la può usare
