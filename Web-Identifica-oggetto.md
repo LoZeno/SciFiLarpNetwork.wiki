@@ -2,6 +2,8 @@
 
 # Identifica oggetto
 
+![La scansione del cartellino di un oggetto](images/it/web-identify-item-happy-path.webp)
+
 Scopri che cos'è un [oggetto](Glossario#oggetto) di gioco scansionando il suo cartellino o digitando il codice che c'è sopra. Apri la pagina con il pulsante **Identifica oggetto** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 La possono usare tutti i personaggi.

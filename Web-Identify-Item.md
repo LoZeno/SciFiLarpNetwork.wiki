@@ -2,6 +2,8 @@
 
 # Identify item
 
+![Scanning an item card](images/en/web-identify-item-happy-path.webp)
+
 Find out what an in-game [item](Glossary#item) is by scanning its card or typing the code on it. Open the page with the **Identify item** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Every character can use it.
