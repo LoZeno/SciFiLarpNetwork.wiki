@@ -2,6 +2,8 @@
 
 # Guida all'app web
 
+![Il passaggio da una pagina all'altra con Navigazione](images/it/web-overview-happy-path.webp)
+
 L'app web è quella che i giocatori usano durante l'evento. Funziona in un browser, sui computer, tablet e telefoni che gli organizzatori preparano sul luogo dell'evento. Un giocatore sceglie una rete di gioco e fa accedere un personaggio con la sua tessera di accesso, oppure con un nome utente e una password.
 
 L'app web è ancora in costruzione. La registrazione del dispositivo, la selezione della rete, l'accesso alla rete, le credenziali di accesso, la home del personaggio, i messaggi, le notizie, i contatti, l'Archivio, i datapad, l'identificazione degli oggetti, il laboratorio di chimica medica, il laboratorio biochimico e la pagina Informazioni sono pronti. Altre funzioni che un personaggio apre dalla sua home sono ancora in costruzione.

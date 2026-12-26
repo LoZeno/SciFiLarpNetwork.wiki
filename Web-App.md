@@ -2,6 +2,8 @@
 
 # Web app user guide
 
+![Moving between the pages with Navigation](images/en/web-overview-happy-path.webp)
+
 The web app is what players use during the event. It runs in a browser, on the computers, tablets and phones that the organisers set up at the venue. A player chooses an in-game network and signs a character in with its access card, or with a username and password.
 
 The web app is still being built. Device registration, network selection, network sign-in, sign-in credentials, the character home, the messages, the news, the contacts, the Storage, the datapads, the item identification, the medical chemistry lab, the biochemistry lab and the About page are ready. More features a character opens from its home are still being built.
