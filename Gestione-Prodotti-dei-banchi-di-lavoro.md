@@ -77,6 +77,7 @@ Il codice di ritiro smette di funzionare, e così il cartellino se era stampato.
 | Messaggio | Che cosa vuol dire |
 | --- | --- |
 | **Uno di questi prodotti è già stato stampato. Ricarica l'elenco.** | Un altro amministratore l'ha stampato nel frattempo. |
+| **La stampa non è terminata. I cartellini potrebbero essere già stati creati…** | Non è arrivata una risposta chiara. Spuntare **Mostra tutti i prodotti**. Se i prodotti sono **Stampato**, selezionarli e fare clic su **Ristampa**. |
 | **Stampa il cartellino prima di consegnarlo.** | Il prodotto è ancora in attesa. |
 | **Questo prodotto è già stato consegnato.** | Un altro amministratore l'ha consegnato nel frattempo. |
 | **Questo prodotto è stato annullato.** | Un altro amministratore l'ha annullato nel frattempo. |

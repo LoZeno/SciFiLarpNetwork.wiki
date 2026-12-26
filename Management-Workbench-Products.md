@@ -77,6 +77,7 @@ The pickup code stops working, and so does the card if it was printed. The ingre
 | Message | What it means |
 | --- | --- |
 | **One of these products is already printed. Reload the list.** | Another administrator printed it in the meantime. |
+| **The print did not finish. The cards may already be made…** | No clear answer came back. Tick **Show all products**. If your products are **Printed**, select them and click **Reprint**. |
 | **Print the card before handing it over.** | The product is still waiting. |
 | **This product was already handed over.** | Another administrator handed it over in the meantime. |
 | **This product was cancelled.** | Another administrator cancelled it in the meantime. |
