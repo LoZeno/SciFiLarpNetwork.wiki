@@ -2,6 +2,8 @@
 
 # Sign-in credentials
 
+![Creating a username and password](images/en/sign-in-credentials-happy-path.webp)
+
 How a player creates a username and password for a character, to sign in without scanning the [network access card](Management-Events#print-network-access-cards). This helps when the camera does not work, when the light is too low, or when the player prefers to type.
 
 Set up first: the character needs a valid access card for today, as for the [network sign-in](Web-Network-Sign-In). The card proves who the character is; after that the username and password are enough.

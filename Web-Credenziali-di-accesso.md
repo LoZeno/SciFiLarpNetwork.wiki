@@ -2,6 +2,8 @@
 
 # Credenziali di accesso
 
+![La creazione di un nome utente e di una password](images/it/sign-in-credentials-happy-path.webp)
+
 Come un giocatore crea un nome utente e una password per un personaggio, per accedere senza scansionare la [tessera di accesso alla rete](Gestione-Eventi#stampare-le-tessere-di-accesso). È utile quando la fotocamera non funziona, quando c'è poca luce o quando il giocatore preferisce digitare.
 
 Da preparare prima: al personaggio serve una tessera di accesso valida per oggi, come per l'[accesso alla rete](Web-Accesso-alla-rete). La tessera dimostra chi è il personaggio; dopo bastano il nome utente e la password.
