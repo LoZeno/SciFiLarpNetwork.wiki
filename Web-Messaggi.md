@@ -14,7 +14,7 @@ Da preparare prima: una [casella](Gestione-Giocatori-e-personaggi#caselle) apert
 | --- | --- |
 | **In arrivo** | Mostra i messaggi arrivati, dal più recente. Se ce ne sono da leggere, dice quanti, per esempio **In arrivo · 2 da leggere**. |
 | **Inviati** | Mostra i messaggi inviati da questa casella, dal più recente |
-| I messaggi | Il titolo, chi l'ha inviato (**Da:**) o a chi è andato (**A:**), e la data e l'ora. **Da leggere** segna un messaggio non ancora aperto. Fare clic su un messaggio per aprirlo. |
+| I messaggi | Il titolo, chi l'ha inviato (**Da:**) o a chi è andato (**A:**), e la data e l'ora. **Da leggere** segna un messaggio non ancora aperto. Un lucchetto segna un messaggio cifrato, con il suo [livello](Glossario#livello-di-cifratura). Fare clic su un messaggio per aprirlo. |
 | **Pagina precedente** / **Pagina successiva** | Ogni pagina mostra 20 messaggi. I pulsanti compaiono quando ce ne sono di più, con **Pagina 1 di 3** in mezzo. |
 | **Scrivi messaggio** | Apre un nuovo messaggio. Se c'è un messaggio non inviato, il pulsante dice **Continua il messaggio** e lo riapre. |
 
@@ -65,7 +65,7 @@ L'elenco dice **Il messaggio è stato nascosto.** Un messaggio nascosto sparisce
 3. Scrivere il **Titolo**, fino a 128 caratteri.
 4. Scrivere il **Testo**, fino a 10.000 caratteri. I pulsanti sopra formattano il testo, come nei [Contatti](Web-Contatti#formattare-le-note). Non si possono aggiungere immagini e video.
 5. Se serve, [allegare dei file](#allegare-file) dell'Archivio.
-6. Fare clic su **Invia**.
+6. Fare clic su **Invia**, o su **Cifra e invia** per [cifrare il messaggio](#cifrare-un-messaggio).
 
 ![Un nuovo messaggio con un contatto e un allegato](images/it/messages-3-compose.png)
 
@@ -93,6 +93,27 @@ Un messaggio può portare fino a 5 file. Le cartelle non si possono allegare.
 
 Finché non si fa clic su **Invia**, il messaggio indica solo il file, che quindi parte com'è in quel momento. Poi il messaggio conserva una sua copia: modificare o eliminare il file nell'Archivio in seguito non cambia niente nel messaggio. I destinatari possono leggere ogni file e salvarlo nel proprio Archivio.
 
+Quando un file è cifrato, o si trova in una cartella cifrata, **Invia** avvisa: nel messaggio gli hacker potrebbero leggerlo più facilmente. Fare clic su **Invia comunque**, o su **Torna al messaggio** per cambiarlo.
+
+![L'avviso su un file protetto](images/it/messages-10-protected-file.png)
+
+## Cifrare un messaggio
+
+Un messaggio cifrato è più difficile da hackerare. Chi lo riceve lo legge come sempre. Serve l'aiuto di un personaggio esperto di sicurezza informatica, sul suo dispositivo, sulla stessa rete.
+
+1. Scrivere il messaggio e fare clic su **Cifra e invia**.
+2. Mostrare il codice QR a chi aiuta, o dirgli il **Codice di richiesta**. Lo apre nella sua pagina [Computer](Web-Computer-it). Chi ha un'abilità con **Accesso alla sicurezza informatica** fa invece clic su **Approva da solo**.
+3. Quando ha finito, la pagina dice il livello del messaggio, e nomina i file allegati più protetti di così.
+4. Fare clic su **Cifra e invia**.
+
+![Il livello del messaggio, prima dell'invio](images/it/messages-11-encrypt-and-send.png)
+
+**Torna al messaggio** permette di cambiare il messaggio e conserva l'aiuto ricevuto, per 5 minuti. **Chiudi** vi rinuncia. In entrambi i casi il messaggio resta com'era scritto, e non parte niente.
+
+Chi invia e chi riceve il messaggio vede un lucchetto con il suo livello. Non cambia mai.
+
+![Un messaggio cifrato in arrivo](images/it/messages-12-encrypted.png)
+
 ## Rispondere a un messaggio
 
 1. Aprire un messaggio ricevuto e fare clic su **Rispondi**. Si apre **Rispondi al messaggio**.
@@ -119,6 +140,10 @@ Un messaggio non inviato resta solo su questo dispositivo, e solo finché il per
 - **Salva in Archivio** dentro un allegato salva solo quel file.
 
 L'app dice **Una copia è stata salvata all'inizio del tuo Archivio.** La copia va all'inizio dell'[Archivio](Web-Archivio) di questa rete e conserva le immagini e i video dell'originale. Se c'è già un file con lo stesso nome, la copia prende un numero, per esempio `Cargo manifest (2)`. Ogni clic fa una copia in più.
+
+Quando il messaggio è cifrato, l'app prima avvisa: la copia non è cifrata. Fare clic su **Salva comunque** per continuare.
+
+![L'avviso prima di copiare un messaggio cifrato](images/it/messages-13-copy-warning.png)
 
 Quando l'Archivio è pieno, l'app dice **Il tuo Archivio è pieno. Elimina qualcosa per fare spazio.**
 

@@ -23,7 +23,7 @@ Before you start, you need:
 | **Storage** | Chooses which Storage to show. There is one for each network the character has, sorted by network name, each with its label (see [Storage labels](#storage-labels)). A Storage marked **(closed)** belongs to a network the character no longer has (see [Closed Storages](#closed-storages)). When the character has only one Storage, it is chosen at once and the list is switched off. |
 | **Order** | Sorts the tree **By name**, A to Z, or **By creation**, oldest first. Folders always come before files. |
 | **Folders and files** | The tree of the chosen Storage. Click the arrow next to a folder to open or close it. Click a folder or a file to see it on the right. |
-| **Selected item** | The name of the folder or file, when it was created, when it last changed, and its [encryption level](Glossary#encryption-level). For a file, its text, with its pictures and videos. |
+| **Selected item** | The name of the folder or file, when it was created, when it last changed, and its [encryption level](Glossary#encryption-level). When it was encrypted, its **Encryption history**. For a file, its text, with its pictures and videos. |
 | **Reload** | Loads the Storages again, to see the latest changes of the character. The chosen Storage, the open folders and the selected item stay. |
 
 ## See the files of a character
@@ -60,7 +60,7 @@ A network the character no longer has is listed only if its Storage holds someth
 
 The screen shows every folder and file, whatever its level. A folder or file with a level other than 0 shows it in the tree, for example "Contacts (level 2)". A [gate](Glossary#gate) is also marked **[own hack]**, and the **Selected item** pane says why it needs its own hack.
 
-For now, every folder and file in a Storage is at level 0, so no level and no gate appear yet. Levels in a Storage come with a later update.
+Players encrypt their files with the help of a character skilled in cybersecurity: see [Storage](Web-Storage#encrypt-a-file-or-a-folder). The **Encryption history** lists every encryption of the selected item, newest first: the level, who helped, and when. You cannot change a level here.
 
 ## Good to know
 

@@ -14,7 +14,7 @@ Set up first: an open [inbox](Management-Players-and-Characters#inboxes) for the
 | --- | --- |
 | **Inbox** | Shows the messages that arrived, newest first. While some are unread, it says how many, for example **Inbox · 2 unread**. |
 | **Sent** | Shows the messages sent from this inbox, newest first |
-| The messages | The title, who sent it (**From:**) or whom it went to (**To:**), and the date and time. **Unread** marks a message that was not opened yet. Click a message to open it. |
+| The messages | The title, who sent it (**From:**) or whom it went to (**To:**), and the date and time. **Unread** marks a message that was not opened yet. A lock marks an encrypted one, with its [level](Glossary#encryption-level). Click a message to open it. |
 | **Previous page** / **Next page** | Each page shows 20 messages. The buttons appear when there are more, with **Page 1 of 3** between them. |
 | **Write message** | Opens a new message. When a message is waiting unsent, the button says **Continue your message** and opens it again. |
 
@@ -65,7 +65,7 @@ The list says **The message was hidden.** A hidden message disappears from this 
 3. Type the **Title**, up to 128 characters.
 4. Write the **Text**, up to 10,000 characters. The buttons above it format the text, as in [Contacts](Web-Contacts#format-the-notes). Pictures and videos cannot be added.
 5. If you like, [attach files](#attach-files) from your Storage.
-6. Click **Send**.
+6. Click **Send**, or **Encrypt and send** to [encrypt the message](#encrypt-a-message).
 
 ![A new message with a contact and an attachment](images/en/messages-3-compose.png)
 
@@ -93,6 +93,27 @@ A message can carry up to 5 files. Folders cannot be attached.
 
 Until you click **Send**, the message only points to the file, so it goes as it is at that moment. The message then keeps its own copy: editing or removing the file in your Storage afterwards changes nothing in the message. Recipients can read each file and save it to their own Storage.
 
+When a file is encrypted, or is in an encrypted folder, **Send** warns you: hackers could read it more easily in the message. Click **Send anyway**, or **Back to message** to change it.
+
+![The warning about a protected file](images/en/messages-10-protected-file.png)
+
+## Encrypt a message
+
+An encrypted message is harder to hack. The people who get it read it as usual. A character skilled in cybersecurity must help you, on their own device, on the same network.
+
+1. Write the message and click **Encrypt and send**.
+2. Show the QR code to your helper, or tell them the **Request code**. They open it on their [Computer](Web-Computer) page. If you have a skill with **Access Cybersecurity**, click **Approve it myself** instead.
+3. When they are done, the page says the level of the message, and names the attached files that are more protected than that.
+4. Click **Encrypt and send**.
+
+![The level of the message, before it is sent](images/en/messages-11-encrypt-and-send.png)
+
+**Back to message** lets you change the message and keeps the help you got, for 5 minutes. **Close** gives it up. Either way the message stays as you wrote it, and nothing is sent.
+
+You and the people who get the message see a lock with its level. It never changes.
+
+![An encrypted message in the inbox](images/en/messages-12-encrypted.png)
+
 ## Reply to a message
 
 1. Open a received message and click **Reply**. A **Reply to message** opens.
@@ -119,6 +140,10 @@ An unsent message stays only on this device, and only while the character is sig
 - **Save to Storage** inside an attachment saves only that file.
 
 The app says **A copy was saved at the top of your Storage.** The copy goes to the top of the [Storage](Web-Storage) of this network and keeps the pictures and videos of the original. If a file with the same name is already there, the copy gets a number, such as `Cargo manifest (2)`. Each click makes one more copy.
+
+When the message is encrypted, the app warns you first: the copy is not encrypted. Click **Save anyway** to go on.
+
+![The warning before a copy of an encrypted message](images/en/messages-13-copy-warning.png)
 
 When the Storage is full, the app says **Your Storage is full. Remove something to make room.**
 

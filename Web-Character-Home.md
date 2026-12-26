@@ -33,6 +33,7 @@ Set up first: [Network sign-in](Web-Network-Sign-In).
 | [**Medical chemistry lab**](Web-Medical-Chemistry-Lab) | Makes medicines from ingredient cards | Characters with a skill that has **Access Medical Chemistry Lab** |
 | [**Biochemistry lab**](Web-Biochemistry-Lab) | Makes toxins and drugs from ingredient cards | Characters with a skill that has **Access Biochemistry Lab** |
 | [**Technical workbench**](Web-Technical-Workbench) | Builds items from item cards | Characters with a skill that has **Access Technical Workbench** |
+| [**Computer**](Web-Computer) | Encrypts files, folders and messages for others | Characters with a skill that has **Access Cybersecurity** |
 | [**My products**](Web-My-Products) | Shows what the character made at the workbenches, with the codes to collect it | Characters with a product to collect |
 
 More features are still being built and will appear here as they become ready. A character that can open none sees **No features are available yet.**

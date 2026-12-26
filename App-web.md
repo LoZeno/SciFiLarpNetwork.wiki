@@ -30,6 +30,7 @@ Come l'[app di gestione](App-di-gestione), l'app web comunica con il **backend**
 | [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica) | I giocatori | Creare medicinali dai cartellini degli ingredienti, con l'abilità giusta |
 | [Laboratorio biochimico](Web-Laboratorio-biochimico) | I giocatori | Creare tossine e droghe dai cartellini degli ingredienti, con l'abilità giusta |
 | [Banco tecnico](Web-Banco-tecnico) | I giocatori | Costruire oggetti dai cartellini di altri oggetti, con l'abilità giusta |
+| [Computer](Web-Computer-it) | I giocatori | Cifrare file, cartelle e messaggi per altri, con l'abilità giusta |
 | [I miei prodotti](Web-I-miei-prodotti) | I giocatori | Vedere che cosa ha creato il personaggio, con i codici per ritirarlo |
 | [Informazioni](Web-Informazioni) | Chiunque | Vedere le versioni dell'app web e del server, il copyright e la licenza |
 

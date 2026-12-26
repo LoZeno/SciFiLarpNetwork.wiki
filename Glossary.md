@@ -117,9 +117,9 @@ See: [Device registration](Web-Device-Registration) · [Registered devices](Mana
 
 ### Encryption level
 
-The protection level of a folder or file in a datapad. A level higher than the level of what contains it makes the folder or file a [gate](#gate).
+The protection level of a folder, a file or a message. In datapads the game masters choose it; in a [Storage](#storage) and in messages it comes from the skills of the character who helps to encrypt. A level higher than the level of what contains it makes a folder or file a [gate](#gate).
 
-See: [Datapads](Management-Datapads#encryption-levels-and-hacking)
+See: [Datapads](Management-Datapads#encryption-levels-and-hacking) · [Storage](Web-Storage#encrypt-a-file-or-a-folder) · [Messages](Web-Messages#encrypt-a-message) · [Computer](Web-Computer)
 
 ### Event
 

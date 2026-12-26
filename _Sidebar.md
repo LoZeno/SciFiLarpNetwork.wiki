@@ -44,6 +44,7 @@
 - [Medical chemistry lab](Web-Medical-Chemistry-Lab)
 - [Biochemistry lab](Web-Biochemistry-Lab)
 - [Technical workbench](Web-Technical-Workbench)
+- [Computer](Web-Computer)
 - [My products](Web-My-Products)
 - [About](Web-About)
 
@@ -93,6 +94,7 @@
 - [Laboratorio di chimica medica](Web-Laboratorio-di-chimica-medica)
 - [Laboratorio biochimico](Web-Laboratorio-biochimico)
 - [Banco tecnico](Web-Banco-tecnico)
+- [Computer](Web-Computer-it)
 - [I miei prodotti](Web-I-miei-prodotti)
 - [Informazioni](Web-Informazioni)
 

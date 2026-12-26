@@ -255,9 +255,9 @@ Vedi: [Stampe eventi](Gestione-Stampe-eventi#preparare-la-lista-di-stampa)
 
 ### Livello di cifratura
 
-Il livello di protezione di una cartella o di un file di un datapad. Un livello più alto di quello di ciò che lo contiene richiede un [hack a parte](#hack-a-parte).
+Il livello di protezione di una cartella, di un file o di un messaggio. Nei datapad lo scelgono i master; in un [Archivio](#archivio) e nei messaggi dipende dalle abilità del personaggio che aiuta a cifrare. Per una cartella o un file, un livello più alto di quello di ciò che lo contiene richiede un [hack a parte](#hack-a-parte).
 
-Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking)
+Vedi: [Datapad](Gestione-Datapad#livelli-di-cifratura-e-hacking) · [Archivio](Web-Archivio#cifrare-un-file-o-una-cartella) · [Messaggi](Web-Messaggi#cifrare-un-messaggio) · [Computer](Web-Computer-it)
 
 ### Livello ricetta
 

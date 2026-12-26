@@ -23,7 +23,7 @@ Prima di iniziare servono:
 | **Archivio** | Sceglie quale Archivio mostrare. Ce n'è uno per ogni rete che il personaggio ha, in ordine di nome della rete, ognuno con la sua etichetta (vedi [Etichette degli Archivi](#etichette-degli-archivi)). Un Archivio indicato con **(chiuso)** appartiene a una rete che il personaggio non ha più (vedi [Archivi chiusi](#archivi-chiusi)). Se il personaggio ha un solo Archivio, viene scelto subito e l'elenco è disattivato. |
 | **Ordine** | Ordina l'albero **Per nome**, dalla A alla Z, o **Per creazione**, dal più vecchio. Le cartelle vengono sempre prima dei file. |
 | **Cartelle e file** | L'albero dell'Archivio scelto. Fare clic sulla freccia accanto a una cartella per aprirla o chiuderla. Fare clic su una cartella o su un file per vederlo a destra. |
-| **Elemento selezionato** | Il nome della cartella o del file, quando è stato creato, quando è stato modificato l'ultima volta e il suo [livello di cifratura](Glossario#livello-di-cifratura). Per un file, il suo testo, con immagini e video. |
+| **Elemento selezionato** | Il nome della cartella o del file, quando è stato creato, quando è stato modificato l'ultima volta e il suo [livello di cifratura](Glossario#livello-di-cifratura). Se è stato cifrato, la **Cronologia delle cifrature**. Per un file, il suo testo, con immagini e video. |
 | **Ricarica** | Carica di nuovo gli Archivi, per vedere le ultime modifiche del personaggio. L'Archivio scelto, le cartelle aperte e l'elemento selezionato restano. |
 
 ## Vedere i file di un personaggio
@@ -60,7 +60,7 @@ Una rete che il personaggio non ha più compare solo se il suo Archivio contiene
 
 La schermata mostra ogni cartella e ogni file, qualunque sia il suo livello. Una cartella o un file con un livello diverso da 0 lo mostra nell'albero, per esempio "Contatti (livello 2)". Un elemento che richiede un [hack a parte](Glossario#hack-a-parte) è indicato anche con **[hack a parte]**, e il riquadro **Elemento selezionato** spiega perché.
 
-Per ora ogni cartella e ogni file di un Archivio è al livello 0, quindi non compaiono ancora livelli né hack a parte. I livelli negli Archivi arrivano con un aggiornamento successivo.
+I giocatori cifrano i loro file con l'aiuto di un personaggio esperto di sicurezza informatica: vedi [Archivio](Web-Archivio#cifrare-un-file-o-una-cartella). La **Cronologia delle cifrature** elenca ogni cifratura dell'elemento selezionato, dalla più recente: il livello, chi ha aiutato e quando. Qui i livelli non si possono cambiare.
 
 ## Da sapere
 

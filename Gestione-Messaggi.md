@@ -36,7 +36,7 @@ Un destinatario non raggiunto resta sul messaggio, segnato **Non recapitato**. G
 | **Nuovo** | Scrive un nuovo messaggio. |
 | **Rispondi** | Risponde al messaggio selezionato. |
 | **Libreria multimediale** | Apre la [Libreria multimediale](Gestione-Libreria-multimediale), le immagini e i video che i messaggi possono mostrare. |
-| **Messaggio** (lato destro) | Il messaggio selezionato: titolo, mittente, ora, l'amministratore che l'ha inviato (oppure **Inviato dal giocatore**), i destinatari, il testo e gli eventuali **Allegati**. Un destinatario non raggiunto mostra il suo indirizzo seguito da **Non recapitato**. |
+| **Messaggio** (lato destro) | Il messaggio selezionato: titolo, mittente, ora, l'amministratore che l'ha inviato (oppure **Inviato dal giocatore**), i destinatari, il **Livello di cifratura** se un giocatore [l'ha cifrato](Web-Messaggi#cifrare-un-messaggio), il testo e gli eventuali **Allegati**. Un destinatario non raggiunto mostra il suo indirizzo seguito da **Non recapitato**. |
 | **Apri l'originale** | Compare quando il messaggio è una risposta: apre il messaggio a cui risponde. |
 
 L'elenco si aggiorna da solo quando qualcuno invia un nuovo messaggio. Se la connessione si interrompe, una nota lo segnala mentre l'app si ricollega.

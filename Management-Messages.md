@@ -36,7 +36,7 @@ A recipient that is not reached is kept on the message, marked **Not delivered**
 | **New** | Writes a new message. |
 | **Reply** | Answers the selected message. |
 | **Media library** | Opens the [Media library](Management-Media-Library), the pictures and videos that messages can show. |
-| **Message** (right side) | The selected message: title, sender, time, the administrator who sent it (or **Sent by the player**), the recipients, the text and any **Attachments**. A recipient that was not reached shows its address followed by **Not delivered**. |
+| **Message** (right side) | The selected message: title, sender, time, the administrator who sent it (or **Sent by the player**), the recipients, the **Encryption level** when a player [encrypted it](Web-Messages#encrypt-a-message), the text and any **Attachments**. A recipient that was not reached shows its address followed by **Not delivered**. |
 | **Open original** | Shown when the message is a reply: opens the message it answers. |
 
 The list updates by itself when someone sends a new message. If the connection is lost, a note says so while the app reconnects.
