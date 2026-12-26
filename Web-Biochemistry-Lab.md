@@ -2,6 +2,8 @@
 
 # Biochemistry lab
 
+![Making a toxin from two ingredients](images/en/web-biochemistry-lab-happy-path.webp)
+
 Make toxins and drugs from ingredient cards. Scan the cards, start the work and wait. If the ingredients match a [recipe](Glossary#recipe), you get a [pickup code](Glossary#pickup-code): show it to a game master to collect the card of what you made. Open the page with the **Biochemistry lab** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 ## Who can use it

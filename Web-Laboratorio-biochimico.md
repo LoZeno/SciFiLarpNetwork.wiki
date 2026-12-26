@@ -2,6 +2,8 @@
 
 # Laboratorio biochimico
 
+![La creazione di una tossina da due ingredienti](images/it/web-biochemistry-lab-happy-path.webp)
+
 Crea tossine e droghe dai cartellini degli ingredienti. Scansiona i cartellini, avvia la lavorazione e aspetta. Se gli ingredienti corrispondono a una [ricetta](Glossario#ricetta), ricevi un [codice di ritiro](Glossario#codice-di-ritiro): mostralo a un game master per ritirare il cartellino di ciò che hai creato. Apri la pagina con il pulsante **Laboratorio biochimico** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 ## Chi lo può usare
