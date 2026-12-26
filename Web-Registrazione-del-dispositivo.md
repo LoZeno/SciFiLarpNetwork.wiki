@@ -2,6 +2,8 @@
 
 # Registrazione del dispositivo
 
+![La registrazione di un dispositivo con un codice](images/it/device-registration-happy-path.webp)
+
 I giocatori usano l'app web sui **dispositivi** preparati sul luogo dell'evento: computer, tablet e telefoni, in un browser. Prima che un browser possa mostrare l'app web, deve essere **registrato** come dispositivo con un **codice di registrazione**. Il codice decide quali [reti](Gestione-Reti) apre il dispositivo. Un dispositivo apre solo le reti del suo elenco, così il terminale di una fazione non può mostrare la rete di un'altra fazione.
 
 Ogni pagina dell'app web controlla prima il dispositivo. Un browser non registrato va direttamente alla schermata **Registra questo dispositivo**.

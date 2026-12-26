@@ -2,6 +2,8 @@
 
 # Device registration
 
+![Registering a device with a code](images/en/device-registration-happy-path.webp)
+
 Players use the web app on the **devices** you set up at the venue: computers, tablets and phones in a browser. Before a browser can show the web app, it must be **registered** as a device with a **registration code**. The code decides which [networks](Management-Networks) the device opens. A device opens only the networks on its list, so a faction's terminal cannot show another faction's network.
 
 Every page of the web app first checks the device. A browser that is not registered goes straight to the **Register this device** screen.
