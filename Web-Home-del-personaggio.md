@@ -2,6 +2,8 @@
 
 # Home del personaggio
 
+![L'apertura delle notizie dalla home del personaggio](images/it/character-home-happy-path.webp)
+
 La prima pagina di un personaggio che ha fatto l'accesso. Si apre dopo l'[accesso alla rete](Web-Accesso-alla-rete), nei colori della rete, e mostra chi è collegato e che cosa può fare il personaggio.
 
 Da preparare prima: [Accesso alla rete](Web-Accesso-alla-rete).

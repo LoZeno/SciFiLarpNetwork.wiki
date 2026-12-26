@@ -2,6 +2,8 @@
 
 # Character home
 
+![Opening the news from the character home](images/en/character-home-happy-path.webp)
+
 The first page of a signed-in character. It opens after the [network sign-in](Web-Network-Sign-In), in the colours of the network, and shows who is signed in and what the character can do.
 
 Set up first: [Network sign-in](Web-Network-Sign-In).
