@@ -2,6 +2,8 @@
 
 # Datapads
 
+![Scanning a datapad and reading a file](images/en/web-datapads-happy-path.webp)
+
 Read the files of an in-game [datapad](Glossary#datapad) by scanning its card or typing the access code printed on it. Open the page with the **Datapads** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 Every character can use it.

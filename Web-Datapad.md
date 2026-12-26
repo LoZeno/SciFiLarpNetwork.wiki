@@ -2,6 +2,8 @@
 
 # Datapad
 
+![La scansione di un datapad e la lettura di un file](images/it/web-datapads-happy-path.webp)
+
 Leggi i file di un [datapad](Glossario#datapad) di gioco scansionando il suo cartellino o digitando il codice di accesso stampato sopra. Apri la pagina con il pulsante **Datapad** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 La possono usare tutti i personaggi.
