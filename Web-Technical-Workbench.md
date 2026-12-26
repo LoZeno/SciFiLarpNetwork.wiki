@@ -2,6 +2,8 @@
 
 # Technical workbench
 
+![Building an item from two parts](images/en/web-technical-workbench-happy-path.webp)
+
 Build items from the cards of other items. Scan the cards, start the work and wait. If the parts match a [recipe](Glossary#recipe), you get a [pickup code](Glossary#pickup-code): show it to a game master to collect the card of your item. Open the page with the **Technical workbench** button on the [character home](Web-Character-Home), or from [**Navigation**](Web-App#move-around).
 
 It works like the [Biochemistry lab](Web-Biochemistry-Lab), but with items instead of ingredients.

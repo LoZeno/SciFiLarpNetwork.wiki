@@ -2,6 +2,8 @@
 
 # Banco tecnico
 
+![La costruzione di un oggetto da due parti](images/it/web-technical-workbench-happy-path.webp)
+
 Costruisci oggetti dai cartellini di altri oggetti. Scansiona i cartellini, avvia la lavorazione e aspetta. Se le parti corrispondono a una [ricetta](Glossario#ricetta), ricevi un [codice di ritiro](Glossario#codice-di-ritiro): mostralo a un game master per ritirare il cartellino del tuo oggetto. Apri la pagina con il pulsante **Banco tecnico** nella [home del personaggio](Web-Home-del-personaggio), oppure da [**Navigazione**](App-web#spostarsi-nellapp).
 
 Funziona come il [Laboratorio biochimico](Web-Laboratorio-biochimico), ma con gli oggetti al posto degli ingredienti.
