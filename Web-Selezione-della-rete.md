@@ -2,6 +2,8 @@
 
 # Selezione della rete
 
+![La scelta di una rete](images/it/network-selection-happy-path.webp)
+
 La prima schermata che i giocatori vedono su un [dispositivo registrato](Web-Registrazione-del-dispositivo). Mostra le [reti](Gestione-Reti) che questo dispositivo apre, così il giocatore può sceglierne una.
 
 Da preparare prima: [Reti](Gestione-Reti) e [Registrazione del dispositivo](Web-Registrazione-del-dispositivo).

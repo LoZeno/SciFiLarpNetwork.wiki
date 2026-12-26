@@ -2,6 +2,8 @@
 
 # Network selection
 
+![Choosing a network](images/en/network-selection-happy-path.webp)
+
 The first screen players see on a [registered device](Web-Device-Registration). It shows the [networks](Management-Networks) this device opens, so the player can pick one.
 
 Set up first: [Networks](Management-Networks) and [Device registration](Web-Device-Registration).
