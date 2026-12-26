@@ -2,6 +2,8 @@
 
 # News
 
+![Reading a story](images/en/web-news-happy-path.webp)
+
 The news of the network the character is signed in to. Open it with the **News** button on the [character home](Web-Character-Home), which also shows how many stories are unread, or from [**Navigation**](Web-App#move-around). On every page, a [notice](Web-App#the-notice-of-new-messages-and-news) at the top tells when a story comes in or is changed.
 
 Set up first: write the [stories](Management-News#write-a-new-story) in the Management app. A story appears here between its start and end time. Every signed-in character can read the news; it needs no skill and no inbox.
