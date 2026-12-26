@@ -2,6 +2,8 @@
 
 # My products
 
+![The products to collect, then all of them](images/en/web-my-products-happy-path.webp)
+
 What your character made at the workbenches, with the [pickup codes](Glossary#pickup-code) to collect it. Make something first, for example in the [Medical chemistry lab](Web-Medical-Chemistry-Lab), the [Biochemistry lab](Web-Biochemistry-Lab) or the [Technical workbench](Web-Technical-Workbench).
 
 Open the page with the **My products** button on the [character home](Web-Character-Home). The button is there only while you have something to collect. The **My products** button of a workbench is always there.
