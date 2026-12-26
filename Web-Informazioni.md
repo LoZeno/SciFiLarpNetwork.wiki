@@ -2,6 +2,8 @@
 
 # Informazioni
 
+![L'apertura della pagina Informazioni](images/it/about-happy-path.webp)
+
 Mostra quale versione dell'app web è in uso, chi ha il copyright e la licenza. Gli organizzatori la usano per controllare che un dispositivo usi la stessa versione del server.
 
 Da preparare prima: niente. Chiunque può aprirla, su qualsiasi dispositivo, con o senza accesso.

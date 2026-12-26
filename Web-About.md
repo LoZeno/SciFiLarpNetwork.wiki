@@ -2,6 +2,8 @@
 
 # About
 
+![Opening the About page](images/en/about-happy-path.webp)
+
 Shows which version of the web app is running, who holds the copyright, and the licence. Organisers use it to check that a device runs the same release as the server.
 
 Set up first: nothing. Anyone can open it, on any device, signed in or not.
